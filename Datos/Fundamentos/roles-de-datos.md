@@ -46,7 +46,7 @@ data».
 | Científico de datos | «use analytical tools and techniques to extract meaningful insights from data»; limpia, construye y prueba modelos de machine learning, visualiza y recomienda (BLS) | modelos sobre el dato servido, con [Estadística](../Estadistica/estadistica.md) como base |
 
 Gobierno y calidad no tiene un rol propio en la tabla porque, a criterio de la base, cruza a todos (ninguna fuente leída lo asigna a un rol).
-El machine learning del científico de datos queda fuera de este tema.
+El machine learning del científico de datos tiene [tema propio](../../Machine-learning/machine-learning.md).
 
 ## El analytics engineer, un rol nombrado por un proveedor
 

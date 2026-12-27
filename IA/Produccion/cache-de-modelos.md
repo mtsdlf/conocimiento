@@ -45,7 +45,8 @@ reutiliza en la consulta siguiente, que se cobra más barata y tarda menos. Huye
 pasa con la [KV cache](../Modelos/transformer.md), "prompt cache size can be quite large and require significant
 engineering effort". Hoy lo ofrecen los proveedores, y a la aplicación le toca aprovecharlo. Del
 lado del servidor, el libro trata la optimización del servicio de inferencia en el cap. 9 (p. 440),
-y su versión autoalojada (*prefix caching*) se cuenta en [Inferencia](inferencia.md).
+y su versión autoalojada (*prefix caching*) se cuenta en [Inferencia](inferencia.md); cómo se aprovecha con varias réplicas y
+cómo se aísla entre clientes, en [Ruteo por caché de prefijo](Servir-modelos/ruteo-por-cache-de-prefijo.md).
 
 Los tres grandes proveedores lo ofrecen con diseños distintos: uno exige marcar qué se cachea,
 otros lo activan solos; algunos cobran la escritura en la cache además de descontar la lectura. Lo

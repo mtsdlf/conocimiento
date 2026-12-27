@@ -93,7 +93,8 @@ ser aproximada, que "trades some recall for speed": encuentra casi siempre los m
 rápido.
 
 Hay dos índices. HNSW da mejor relación entre velocidad y precisión, pero tarda más en construirse y
-usa más memoria; IVFFlat se construye más rápido y consulta peor. Un vector admite hasta 16.000
+usa más memoria; IVFFlat se construye más rápido y consulta peor. Cómo busca cada uno, y cómo se mide
+lo que pierde, está en [índice vectorial](../../IA/Contexto/indice-vectorial.md). Un vector admite hasta 16.000
 dimensiones, pero para indexar el tipo `vector` el tope es 2.000. El argumento del proyecto es que
 los vectores quedan con "ACID compliance, point-in-time recovery, JOINs, and all of the other great
 features of Postgres".

@@ -104,6 +104,7 @@ no aguanta (lectura de la base).
 - Si tenés que saber si los clientes vuelven: [análisis de cohortes](Analitica-de-producto/Cohortes/analisis-de-cohortes.md) y [retención y churn](Analitica-de-producto/Retencion-y-churn/retencion-y-churn.md).
 - Si tenés que ver dónde se pierden las compras en una tienda: [embudo](Analitica-de-producto/embudo.md), y para el checkout en sí, [Comercio electrónico](../Comercio-electronico/comercio-electronico.md).
 - Si tenés que agrupar clientes para tratarlos distinto: [segmentación](Analisis/segmentacion-de-clientes.md).
+- Si tenés que predecir algo de cada cliente o de cada caso (quién se va a ir, qué pago es fraude): [Machine learning](../Machine-learning/machine-learning.md), que empieza por probar si una regla alcanza.
 - Si te llegó una planilla sucia: [limpieza de datos](Analisis/limpieza-de-datos.md), y para ordenarla dentro de Excel o Sheets, [datos ordenados](../Planillas-de-calculo/Datos-en-la-planilla/datos-ordenados.md) de Planillas.
 - Si tenés que escribir una consulta SQL: [SQL para análisis](Analisis/sql-para-analisis.md) para el grano y las trampas que cambian un número sin error, y [SQL](../Bases-de-datos/SQL/sql.md) de Bases de datos para el lenguaje, con su [ruta de ejercicios](../Bases-de-datos/Fundamentos/ruta-de-sql.md).
 - Si tenés que contar un hallazgo a alguien que no es de datos: [contar con datos](Visualizacion-y-BI/contar-con-datos.md) y [elegir un gráfico](Visualizacion-y-BI/elegir-un-grafico.md).

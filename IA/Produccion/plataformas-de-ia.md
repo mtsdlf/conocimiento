@@ -2,7 +2,8 @@
 resumen: >-
   Ejemplos de productos por categoría para armar un sistema con modelos (gateways, vector stores,
   orquestación, evals y observabilidad), los valores del prompt cache por proveedor y el estado del
-  finetuning por proveedor, copiados el 2026-11-27.
+  finetuning por proveedor, copiados el 2026-11-27, y cómo cuentan los límites de uso dos APIs, leído el
+  2026-12-26.
 estado: vigente
 estabilidad: volatil
 fuentes:
@@ -18,6 +19,8 @@ fuentes:
   - https://developers.openai.com/api/docs/guides/distillation
   - https://developers.openai.com/api/docs/guides/model-optimization
   - https://www.anthropic.com/news/fine-tune-claude-3-haiku-ga
+  - "Anthropic, Rate limits, pasajes (leído el 2026-12-26): https://platform.claude.com/docs/en/api/rate-limits"
+  - "OpenAI, Rate limits, pasajes (leído el 2026-12-26): https://developers.openai.com/api/docs/guides/rate-limits"
 creado: 2026-11-27
 revisado: 2026-11-27
 ---
@@ -26,7 +29,8 @@ revisado: 2026-11-27
 
 Ejemplos de productos por categoría para armar un sistema con modelos (gateways, vector stores,
 orquestación, evals y observabilidad), los valores del prompt cache por proveedor y el estado del
-finetuning por proveedor, copiados el 2026-11-27.
+finetuning por proveedor, copiados el 2026-11-27, y cómo cuentan los límites de uso dos APIs, leído el
+2026-12-26.
 
 Implementa las capas de [Sistemas con modelos](sistemas-con-modelos.md). Los productos son
 ejemplos, no un ranking: la fuente viva de cada uno es su documentación y su registro de paquetes.
@@ -77,6 +81,19 @@ sobre el precio de entrada normal. Copiado de las tres documentaciones el 2026-1
 | Lectura | 0,1x; 0,05x en Opus 5.5 y Sonnet 5.5; 0,025x en Fable/Mythos 5.1 y 5.2 | 0,1x; 0,05x en algunos modelos | la página no lo dice |
 | Mínimo cacheable | de 512 a 4.096 tokens según modelo | 1.024 tokens (GPT-5.6 y posteriores) | de 2.048 a 4.096 tokens según modelo |
 | Qué invalida | cualquier cambio en el prefijo (orden `tools`, `system`, `messages`); cambiar herramientas invalida todo; cambiar `tool_choice` invalida system y tools | contenido distinto al comienzo; guarda el estado KV, no el texto | — |
+
+## Cómo cuentan los límites de uso
+
+Implementa los límites en tokens de [Memoria y concurrencia](Servir-modelos/memoria-y-concurrencia.md).
+Leído en las dos documentaciones el 2026-12-26.
+
+| | Anthropic | OpenAI |
+|---|---|---|
+| Qué se limita | pedidos, tokens de entrada y tokens de salida por minuto, cada uno por separado; el cupo se rellena de forma continua | pedidos y tokens, por minuto y por día, entre otras medidas |
+| Tokens leídos de caché | no cuentan en el límite de entrada, por defecto | no se encontró en la página |
+| Pedir un máximo de salida alto | "has no rate limit downside": cuenta lo generado | "can cause rate limit errors" |
+| Intentos fallidos | no se encontró en la página | "Each unsuccessful request can count toward your per-minute limit" |
+| Fuente | [rate limits](https://platform.claude.com/docs/en/api/rate-limits) | [rate limits](https://developers.openai.com/api/docs/guides/rate-limits) |
 
 ## Estado del finetuning por proveedor
 

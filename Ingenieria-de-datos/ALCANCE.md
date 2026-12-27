@@ -102,7 +102,7 @@ Arquitectura/Sistemas-distribuidos/      componentes nuevos en una vertical que 
 - El interior del motor había quedado fuera de Bases de datos por pedido (2026-11-27). Se suma con el
   sí del 2026-12-26, y se corrige su `ALCANCE.md`.
 - Los productos se nombran solo en las fichas y como fuente; las notas hablan del mecanismo.
-- Machine learning, IA y gobierno van en PR siguientes.
+- Gobierno va en un PR siguiente.
 - Tras la investigación (2026-12-26): `union-distribuida` pasó a `join-distribuido`, porque en SQL
   `UNION` es otra operación; la durabilidad del log quedó en `log-de-eventos`; la idempotencia de
   las cargas se explica una sola vez, en `reproceso-de-datos`; y `lote-o-flujo` es dueña de la

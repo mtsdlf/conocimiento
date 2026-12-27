@@ -61,6 +61,8 @@ cambia cuando sale un modelo nuevo.
   qué se hace más, la pila en tres capas, de dónde sale el rol y el sesgo de comunidad del campo.
 - [Bibliografía de IA](bibliografia-de-ia.md) — libros, cursos abiertos, ensayos y papers, cada uno
   con qué parte leer y en qué fijarse, y la evidencia en contra para leer al lado.
+- [Regulación de IA](regulacion-de-ia.md) — qué exigen las normas según el riesgo del uso, con las
+  fechas del reglamento europeo, los marcos voluntarios y lo que hay en Argentina.
 
 El mercado laboral del oficio (qué roles piden los avisos y cómo se leen) no está acá: vive en
 [Presentación profesional](../../Presentacion-profesional/Posicionamiento/caso-roles-de-ai-engineering.md).

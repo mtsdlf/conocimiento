@@ -57,6 +57,9 @@ previa a la técnica: "whether you should build it", que en este tema trata
 [planificar una aplicación](../planificar-una-aplicacion.md). La tabla es una síntesis de esta base
 a partir de esas citas.
 
+La columna de la izquierda, entrenar un modelo con datos propios, medirlo y operarlo, tiene su tema:
+[Machine learning](../../Machine-learning/machine-learning.md).
+
 ## La pila en tres capas
 
 Huyen divide el oficio en tres capas, de la más cercana al usuario a la más cercana al hardware.

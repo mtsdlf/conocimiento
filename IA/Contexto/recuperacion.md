@@ -34,7 +34,8 @@ reranking y con la partición en fragmentos, y se mide antes de tocar el modelo 
 [Contexto y RAG](contexto-y-rag.md) da la visión de conjunto y la escalera de técnicas, de la más
 barata a la más precisa. Acá se detalla cada escalón: qué dice la evidencia, cómo se combinan los
 resultados y cómo se mide si el recuperador trajo lo que hacía falta. Qué es un embedding como
-representación se explica en [Token y embedding](../Modelos/token-y-embedding.md).
+representación se explica en [Token y embedding](../Modelos/token-y-embedding.md), y cómo se buscan los
+vectores más cercanos sin recorrerlos todos, en [Índice vectorial](indice-vectorial.md).
 
 ## Léxica o densa: depende de si hay datos del dominio
 
@@ -99,9 +100,10 @@ método para medir con datos propios, no como receta.
 La recuperación se mide aparte de la respuesta: si el fragmento correcto no llegó, ningún prompt lo
 arregla. Las fuentes leídas usan dos medidas:
 
-- **Tasa de fallas o recall en los primeros k**: si el fragmento que hacía falta estaba entre los k
-  que se trajeron (definición en lectura de esta base, a falta de una fuente primaria). Anthropic
-  reporta la tasa de fallas en los 20 primeros, y Chroma, recall.
+- **Tasa de fallas o exhaustividad (*recall*) en los primeros k**: si el fragmento que hacía falta
+  estaba entre los k que se trajeron (definición en lectura de esta base, a falta de una fuente
+  primaria). Anthropic reporta la tasa de fallas en los 20 primeros, y Chroma, recall. La
+  exhaustividad de un [índice vectorial](indice-vectorial.md) es otra: se mide contra la búsqueda exacta.
 - **nDCG**: suma la relevancia de cada resultado dividida por el logaritmo de su posición, y la
   normaliza contra el orden ideal para que quede entre 0 y 1. Premia que lo relevante aparezca
   arriba. Según Wikipedia, "Normalized DCG does not penalize missing documents in the result" si no se

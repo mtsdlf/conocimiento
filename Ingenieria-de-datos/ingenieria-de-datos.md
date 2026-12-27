@@ -100,6 +100,7 @@ cuando los datos viven en varias máquinas: [replicación](../Arquitectura/Siste
 - Si alguien promete «exactamente una vez»: [estado y checkpoints](Eventos/estado-y-checkpoints.md), para ver dónde empieza y dónde termina esa garantía.
 - Si los usuarios encuentran los errores antes que el equipo: [confiabilidad de datos](Pipelines/confiabilidad-de-datos.md) y [calidad de datos](../Datos/Gobierno-y-calidad/calidad-de-datos.md).
 - Si tenés que repartir la responsabilidad de los datos entre áreas: [dominios y federación](Arquitectura-de-datos/dominios-y-federacion.md).
+- Si un equipo va a entrenar modelos con tus tablas: [variables correctas en el tiempo](../Machine-learning/Variables/variables-correctas-en-el-tiempo.md), para guardar qué se sabía en cada fecha.
 - Si tenés que cambiar de plataforma: [migración y recuperación](Arquitectura-de-datos/migracion-y-recuperacion.md).
 
 Todavía sin nota, con lo más cercano:
