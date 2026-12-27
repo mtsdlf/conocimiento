@@ -3,7 +3,7 @@ resumen: >-
   El control y ciclo de vida del dato hace cumplir las reglas del gobierno en los sistemas: anota qué dato
   es y para qué se juntó, limita quién lo lee, registra quién lo leyó y lo borra o lo transforma cuando
   ya no hace falta.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "NIST SP 800-162, Guide to Attribute Based Access Control, pasajes: https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-162.pdf"
@@ -13,7 +13,7 @@ fuentes:
   - "Datos/.investigacion/borrado-y-anonimizacion.md"
 aliases: [control de datos, ciclo de vida del dato, data lifecycle, gobierno técnico de datos, protección de datos en la plataforma]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Control y ciclo de vida del dato

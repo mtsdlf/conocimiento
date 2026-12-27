@@ -2,7 +2,7 @@
 resumen: >-
   Clasificar es anotar qué tipo de dato guarda cada columna y cuánto cuidado pide; la finalidad anota
   para qué se juntó y, por lo tanto, para qué se puede usar.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Ley 25.326, art. 4, Infoleg: https://servicios.infoleg.gob.ar/infolegInternet/anexos/60000-64999/64790/norma.htm"
@@ -18,7 +18,7 @@ fuentes:
   - "Datos/.investigacion/simulaciones-gobierno-acceso.md (detector.py)"
 aliases: [clasificación de datos, data classification, descubrimiento de datos personales, PII, etiquetado de datos, data tagging, limitación de finalidad, purpose limitation, propósito]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Clasificación y finalidad

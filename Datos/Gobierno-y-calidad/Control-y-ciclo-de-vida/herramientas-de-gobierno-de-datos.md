@@ -2,7 +2,7 @@
 resumen: >-
   Versiones, límites y valores por defecto de las herramientas con que se clasifica, limita, audita, borra y
   anonimiza un dato, leídos en sus fuentes el 2026-12-26.
-estado: borrador
+estado: vigente
 estabilidad: volatil
 fuentes:
   - "PostgreSQL, versiones con soporte y avisos de seguridad: https://www.postgresql.org/support/versioning/ y https://www.postgresql.org/support/security/"
@@ -26,7 +26,7 @@ fuentes:
   - "Datos/.investigacion/acceso-y-auditoria.md y Datos/.investigacion/borrado-y-anonimizacion.md (secciones volátiles)"
 aliases: [herramientas de gobierno, data governance tools, Presidio, Apache Ranger, OPA, Open Policy Agent, OpenMetadata, pgAudit, OpenDP, ARX]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Herramientas de gobierno de datos

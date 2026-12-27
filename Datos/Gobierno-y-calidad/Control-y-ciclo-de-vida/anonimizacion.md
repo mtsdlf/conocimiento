@@ -3,7 +3,7 @@ resumen: >-
   Anonimizar es transformar los datos hasta que nadie, con medios razonables, pueda volver a una
   persona; seudonimizar solo cambia el nombre por un código, y quien tenga la clave u otros datos para
   cruzar todavía puede volver.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Grupo de Trabajo del Artículo 29, Opinión 05/2014 (WP216), en parte: https://ec.europa.eu/justice/article-29/documentation/opinion-recommendation/files/2014/wp216_en.pdf"
@@ -22,7 +22,7 @@ fuentes:
   - "Datos/.investigacion/simulaciones-gobierno-borrado.md"
 aliases: [anonimizar, seudonimizar, seudonimización, pseudonimización, disociación, reidentificación, cuasi-identificador, k-anonimato, k-anonymity, l-diversidad, privacidad diferencial, differential privacy, datos sintéticos]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Anonimización

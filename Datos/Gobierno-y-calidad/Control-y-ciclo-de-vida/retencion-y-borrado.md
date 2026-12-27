@@ -3,7 +3,7 @@ resumen: >-
   La retención fija hasta cuándo se guarda cada conjunto de datos y lo borra al vencer; el borrado a
   pedido busca a una persona en todas las copias, la elimina o deja escrito por qué algo se conserva,
   y prueba que se hizo.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "CEPD, informe de la acción coordinada 2025 sobre el derecho de supresión (adoptado el 10-2-2026), resumen, recomendaciones y problemas 6 y 7: https://www.edpb.europa.eu/system/files/documents/2026-02/edpb_cef-report_2025_right-to-erasure_en.pdf"
@@ -23,7 +23,7 @@ fuentes:
   - "Datos/.investigacion/simulaciones-gobierno-borrado.md"
 aliases: [retención de datos, borrado de datos personales, derecho de supresión, derecho al olvido, right to erasure, borrado criptográfico, crypto-shredding, legal hold, bloqueo de datos]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Retención y borrado

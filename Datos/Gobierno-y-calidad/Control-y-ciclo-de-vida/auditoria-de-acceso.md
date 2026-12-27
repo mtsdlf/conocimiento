@@ -2,7 +2,7 @@
 resumen: >-
   La auditoría de acceso deja un registro de quién leyó qué dato, cuándo y para qué, guardado donde el
   auditado no pueda cambiarlo, y alguien que lo revise.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "NIST SP 800-53 r5, controles AU-3, AU-8, AU-9 y AU-11: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf"
@@ -20,7 +20,7 @@ fuentes:
   - "Datos/.investigacion/simulaciones-gobierno-acceso.md (el registro y los intentos de saltearlo)"
 aliases: [audit log, registro de acceso, log de auditoría, access log, trazabilidad de accesos, quién vio el dato, pgaudit, access history]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Auditoría de acceso
