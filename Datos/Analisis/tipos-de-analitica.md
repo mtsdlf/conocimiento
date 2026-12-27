@@ -90,7 +90,8 @@ Para afirmar una causa hace falta otra cosa: un [experimento A/B](../../Producto
 con grupos al azar, una prueba de [incrementalidad](../../Marketing/Medicion/incrementalidad.md), o
 al menos el razonamiento de [correlación y causalidad](../Estadistica/correlacion-y-causalidad.md).
 La predictiva y la prescriptiva dependen de modelos estadísticos, que se apoyan en
-[Estadística](../Estadistica/estadistica.md); el machine learning queda fuera de este tema.
+[Estadística](../Estadistica/estadistica.md); entrenar un modelo que prediga caso por caso es de
+[Machine learning](../../Machine-learning/machine-learning.md).
 
 ## Para un comercio
 

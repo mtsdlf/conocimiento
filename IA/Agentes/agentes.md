@@ -138,6 +138,10 @@ En orden de lectura:
   si un modelo puede planificar y el horizonte de tiempo de las tareas largas.
 - [Fallas de agentes](fallas-de-agentes.md) — modos de falla, cómo se evalúa un agente (resultado,
   trayectoria y pass^k, que pide que salgan bien todos los intentos) y cómo se limitan sus acciones.
+- [Ejecución durable](ejecucion-durable.md) — cómo retoma una tarea después de una caída sin volver
+  a ejecutar los pasos ya registrados, y cómo espera una aprobación.
+- [Identidad delegada](identidad-delegada.md) — cómo se logra que el agente vea solo lo que puede ver
+  el usuario que pregunta.
 - [Benchmarks de agentes](benchmarks-de-agentes.md) — ficha con qué mide cada benchmark público de
   agentes y sus resultados fechados.
 

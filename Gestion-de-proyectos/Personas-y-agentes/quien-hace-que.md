@@ -54,6 +54,6 @@ La forma clásica de repartir papeles es la matriz RACI: quién hace (responsibl
 
 Con agentes, una RACI agrega una columna por agente y deja la "A" siempre en una persona. Es una lectura de esta base. La rendición de cuentas a nivel de empresa, con sus límites, está en [rendición de cuentas](../../Liderazgo-y-direccion/Ejecucion/rendicion-de-cuentas.md); quién aprueba y con qué tolerancias en un proyecto, en [gobierno del proyecto](../Gobierno-y-cierre/gobierno-del-proyecto.md).
 
-> [!NOTE] Sin fuente todavía: marcos de responsabilidad de IA (NIST AI RMF, ISO 42001, la supervisión humana del reglamento europeo de IA) aplicados a proyectos; no se consultaron.
+> [!NOTE] Sin fuente todavía: marcos de responsabilidad de IA (NIST AI RMF, ISO 42001, la supervisión humana del reglamento europeo de IA) aplicados a proyectos. Qué exigen en general está en [Regulación de IA](../../IA/Fundamentos/regulacion-de-ia.md).
 
 Ver también: [Personas y agentes](personas-y-agentes.md).

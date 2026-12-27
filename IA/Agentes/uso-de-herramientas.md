@@ -54,6 +54,7 @@ da y en qué orden lo decide el modelo; en un [workflow](patrones-de-flujo.md) l
 Que la ejecución quede del lado de la aplicación es lo que permite poner controles en el paso 3:
 validar los argumentos, pedir aprobación humana o negar la acción (ver
 [Fallas de agentes](fallas-de-agentes.md#qué-puede-romper-un-agente-que-actúa)).
+Para usar los permisos del usuario está la [identidad delegada](identidad-delegada.md).
 
 Las dos documentaciones ofrecen además un parámetro para forzar el comportamiento: que el modelo
 elija solo, que tenga que usar alguna herramienta, que use una en particular o que no use ninguna.
@@ -95,7 +96,7 @@ De ese texto y de "Building effective agents" (2024-12) salen estas reglas de di
 | Nombres agrupados | "Namespacing (grouping related tools under common prefixes) can help delineate boundaries between lots of tools" |
 | Respuestas cortas y legibles | paginar, filtrar y truncar, con un tope de tokens por respuesta de herramienta |
 | Errores que dicen qué corregir | que "clearly communicate specific and actionable improvements, rather than opaque error codes or tracebacks" |
-| Parámetros que no se pueden malinterpretar | "instead of a parameter named `user`, try a parameter named `user_id`" |
+| Parámetros que no se pueden malinterpretar | "instead of a parameter named `user`, try a parameter named `user_id`"; vale para señalar a un tercero: quién pregunta sale de la sesión, nunca de un parámetro ([identidad delegada](identidad-delegada.md)) |
 | Diseño a prueba de errores (*poka-yoke*) | en SWE-bench, cambiar la herramienta para que "always require absolute filepaths" eliminó los errores con rutas relativas |
 
 Cuántas herramientas son demasiadas no tiene un número firme. Las guías de los proveedores dan

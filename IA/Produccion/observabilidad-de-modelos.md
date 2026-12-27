@@ -77,8 +77,9 @@ y la traza completa los guarda. El post de Huyen no trata cómo redactarlos; sob
 "There's no airtight way to eliminate potential leaks when using third-party APIs."
 
 > [!NOTE]
-> Sin fuente todavía: cómo se redactan datos personales en logs y trazas de un sistema con modelos,
-> cuánto tiempo se retienen y cómo se pide consentimiento. Ninguna fuente primaria leída lo trata.
+> Sin fuente todavía: cómo se redactan datos personales en logs y trazas de un sistema con modelos y
+> cómo se pide consentimiento. Ninguna fuente primaria leída lo trata. Sobre cuánto tiempo se guardan,
+> para usos de alto riesgo en la UE hay un mínimo: [Regulación de IA](../Fundamentos/regulacion-de-ia.md).
 
 ## Qué leer para instrumentar
 

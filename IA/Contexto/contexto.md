@@ -101,6 +101,8 @@ Leé en este orden: el prompt primero, porque todo lo demás se suma a él.
   contexto largo o RAG.
 - [Recuperación](recuperacion.md) — búsqueda léxica, por embeddings e híbrida, reranking, partición en
   fragmentos, métricas y búsqueda agentiva.
+- [Índice vectorial](indice-vectorial.md) — encontrar los vectores más parecidos sin comparar contra
+  todos, qué se pierde, y qué pasa al filtrar.
 - [Memoria](memoria.md) — lo que persiste entre pasos, turnos y sesiones, y cómo vuelve a la ventana.
 - [Herramientas de memoria](herramientas-de-memoria.md) — ficha fechada: cómo la implementan una API,
   un producto de memoria y dos asistentes de chat (2026-11-27).

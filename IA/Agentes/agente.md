@@ -48,7 +48,8 @@ Huyen separa las herramientas en tres clases, y la tercera cambia el riesgo del 
 ejecutarlo: Huyen propone validarlo con heurísticas o con un modelo juez, y admite que una persona intervenga en cualquier etapa; los [guardrails](../Produccion/guardrails.md) también pueden validarlo (lectura de esta base). Una
 acción que el agente puede repetir necesita una
 [clave de idempotencia](../../Arquitectura/Sistemas-distribuidos/clave-de-idempotencia.md), y una que toca varios
-sistemas, una [saga](../../Arquitectura/Sistemas-distribuidos/saga.md) (lectura de esta base).
+sistemas, una [saga](../../Arquitectura/Sistemas-distribuidos/saga.md) (lectura de esta base). Para
+retomar la tarea tras una caída sin volver a ejecutar los pasos ya registrados está la [ejecución durable](ejecucion-durable.md).
 El plan se desarrolla en [Planificación](planificacion.md).
 
 ## Las tres fallas de un agente

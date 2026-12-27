@@ -92,6 +92,8 @@ base). Por eso la observabilidad no es una capa más sino la que cierra el bucle
   la semántica puede devolver una respuesta equivocada.
 - [Inferencia](inferencia.md) — prefill y decode, las métricas del servidor y las optimizaciones del
   modelo y del servicio.
+- [Servir modelos](Servir-modelos/servir-modelos.md) — operar un modelo propio: cuántos pedidos entran en
+  la GPU, cómo se reparte entre varias y a qué réplica va cada pedido.
 - [Observabilidad](observabilidad-de-modelos.md) — métricas, logs y trazas de cada consulta, y el
   vocabulario común de OpenTelemetry.
 - [Plataformas de IA](plataformas-de-ia.md) — ficha fechada: gateways, vector stores, orquestación
@@ -99,4 +101,5 @@ base). Por eso la observabilidad no es una capa más sino la que cierra el bucle
 - [Herramientas de guardrails](herramientas-de-guardrails.md) — ficha fechada: clasificadores,
   frameworks y APIs de moderación, con cifras de latencia.
 - [APIs de batch y motores de inferencia](apis-de-batch-y-motores-de-inferencia.md) — ficha fechada:
-  descuentos y límites del batch por proveedor y lo que soporta un motor de código abierto.
+  descuentos y límites del batch por proveedor, lo que soporta un motor de código abierto y valores
+  por defecto de motores e índices vectoriales.

@@ -119,7 +119,8 @@ fragmentación de memoria limita cuántos pedidos entran en un batch. PagedAtten
 bloques, como la memoria virtual de un sistema operativo, y según su abstract logra "near-zero waste
 in KV cache memory" y de 2 a 4 veces más throughput que FasterTransformer y Orca a igual latencia.
 Reutilizar la KV cache de un prefijo común entre pedidos (*prefix caching*) es la versión
-autoalojada del prompt cache de [Cache de modelos](cache-de-modelos.md).
+autoalojada del prompt cache de [Cache de modelos](cache-de-modelos.md). Cuántos pedidos entran en una
+GPU, con la cuenta hecha, está en [Memoria y concurrencia](Servir-modelos/memoria-y-concurrencia.md).
 
 Separar prefill y decode. Como las dos fases tienen cuellos distintos, mezclarlas en la misma
 GPU hace que una frene a la otra. DistServe las corre en GPU distintas y ajusta cada una a su
@@ -127,8 +128,9 @@ objetivo de TTFT o de TPOT; reporta "7.4x more requests" servidos, o un objetivo
 veces más estricto, con más del 90 % de los pedidos dentro del objetivo.
 
 > [!NOTE]
-> Sin fuente todavía: evidencia independiente de prefill y decode separados en producción, y el
-> costo de mover la KV cache entre máquinas.
+> Sin fuente todavía: evidencia independiente de prefill y decode separados en producción. El costo de
+> mover la KV cache y las mediciones que discuten la ventaja están en
+> [Paralelismo de inferencia](Servir-modelos/paralelismo-de-inferencia.md).
 
 ## Batch: cambiar urgencia por precio
 

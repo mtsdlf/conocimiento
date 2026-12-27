@@ -4,7 +4,7 @@ para: aprender Data Analytics y medir comercios y productos digitales; lo leen M
 nivel: se da por sabido usar una planilla; no se dan por sabidos SQL, estadística ni bases de datos
 escuela:
 fuera:
-  - "Machine learning y modelos predictivos: IA/ o más adelante"
+  - "Machine learning y modelos predictivos, que viven en Machine-learning/"
   - "Bases de la aplicación en Azure: Cloud/Datos-operacionales/"
   - "North Star, activación y experimento A/B: Producto/Medicion/"
   - "Atribución, incrementalidad y economía unitaria: Marketing/Medicion/"

@@ -65,6 +65,8 @@ Las competencias de Makridakis comparan métodos sobre miles de series reales, y
 
 Lo que no cambió en las cinco: «combining improves forecasting accuracy». La lectura de la base: el método simple es el piso de comparación, no el techo, y qué método rinde depende de cuántas series hay, de si hay variables externas (precio, eventos) y de la jerarquía.
 
+Qué modelos hay detrás del aprendizaje automático, y cuándo le ganan a uno simple, está en [familias de modelos](../../Machine-learning/Aprendizaje/familias-de-modelos.md), de Machine learning.
+
 ## Pronóstico por juicio y su ajuste
 
 FPP3 avisa que «Judgmental forecasts are subjective, and therefore do not come free of bias or limitations». El sesgo típico es el anclaje: los pronósticos siguientes «tend to converge or be close to an initial familiar reference point». Para un grupo de expertos propone Delphi, que busca «consensus forecasts from a group of experts in a structured iterative manner», anónimo y en dos o tres rondas. Y pide separar roles: «Forecasters and users should be clearly segregated».

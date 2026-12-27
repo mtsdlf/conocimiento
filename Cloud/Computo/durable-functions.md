@@ -25,7 +25,8 @@ funciones sin estado resuelven mal.
 Una función de [Azure Functions](azure-functions.md) no recuerda nada entre ejecuciones. Para encadenar pasos,
 esperar a una persona o juntar resultados en paralelo, sin esta extensión hay que coordinar colas,
 tablas de estado y timeouts a mano. Durable Functions guarda el progreso del flujo y lo retoma
-después de un reinicio o de una espera larga.
+después de un reinicio o de una espera larga. El mecanismo general, y qué pasa si la caída llega entre
+el efecto y su registro, está en [ejecución durable](../../IA/Agentes/ejecucion-durable.md).
 
 ## Orquestador, actividad y entidad
 

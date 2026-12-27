@@ -40,7 +40,8 @@ Todo lo demás (el contexto, las herramientas, el ajuste, los guardrails, la eva
 para acercar lo probable a lo que el producto necesita, y para saber cuánto se acercó.
 
 Dónde termina: cómo se entrena un modelo desde cero se explica solo lo necesario para entender por
-qué emite lo que emite. La arquitectura general de software sobre la que se monta todo esto
+qué emite lo que emite. Entrenar uno propio con datos de la empresa, para predecir algo que después se
+comprueba, es de [Machine learning](../Machine-learning/machine-learning.md). La arquitectura general de software sobre la que se monta todo esto
 (características, estilos, sistemas distribuidos) está en [Arquitectura](../Arquitectura/arquitectura.md);
 las herramientas para programar con agentes, en [Desarrollo](../Desarrollo/desarrollo.md), y el
 mercado laboral del oficio, en [Presentación profesional](../Presentacion-profesional/presentacion-profesional.md).
@@ -78,9 +79,10 @@ flowchart LR
 - [Evaluación](Evaluacion/evaluacion.md) — cómo se mide algo cuya salida cambia en cada corrida, y
   cómo se elige un modelo; es la vertical que decide.
 - [Producción](Produccion/produccion.md) — las capas que se suman alrededor del modelo (guardrails,
-  router, cache), la inferencia y la observabilidad.
+  router, cache), la inferencia, [servir un modelo propio](Produccion/Servir-modelos/servir-modelos.md)
+  y la observabilidad.
 - [Fundamentos](Fundamentos/fundamentos-de-ia.md) — de dónde viene el campo, en qué se diferencia de
-  ML engineering y qué leer.
+  ML engineering, qué exige la [regulación](Fundamentos/regulacion-de-ia.md) y qué leer.
 
 Dos notas cruzan las verticales y viven acá arriba:
 
@@ -142,12 +144,22 @@ afirmaciones centrales se sostienen como criterio razonado, no como hecho medido
 - Si el sistema tiene que actuar (abrir un ticket, mandar un mail, cobrar):
   [Agente](Agentes/agente.md), [Patrones de flujo](Agentes/patrones-de-flujo.md) y
   [Uso de herramientas](Agentes/uso-de-herramientas.md).
+- Si el agente ve datos distintos según quién le pregunta:
+  [Identidad delegada](Agentes/identidad-delegada.md).
+- Si la tarea dura horas o espera una aprobación: [Ejecución durable](Agentes/ejecucion-durable.md).
+- Si vas a vender en la Unión Europea o el sistema decide sobre personas:
+  [Regulación de IA](Fundamentos/regulacion-de-ia.md).
 - Si el sistema lee contenido que no controlás (mails, páginas, documentos de terceros):
   [Inyección de prompt](Contexto/inyeccion-de-prompt.md).
 - Si cuesta caro o tarda: [Inferencia](Produccion/inferencia.md),
   [Cache de modelos](Produccion/cache-de-modelos.md),
   [Router y gateway de modelos](Produccion/router-y-gateway-de-modelos.md) y, para pasar a un
   modelo más chico, [Destilación](Ajuste/destilacion.md).
+- Si vas a correr un modelo propio, o el que tenés no da abasto:
+  [Servir modelos](Produccion/Servir-modelos/servir-modelos.md) y
+  [Memoria y concurrencia](Produccion/Servir-modelos/memoria-y-concurrencia.md).
+- Si la búsqueda por embeddings es lenta o devuelve pocos resultados al filtrar:
+  [Índice vectorial](Contexto/indice-vectorial.md).
 - Si pensás en ajustar un modelo: [Finetuning](Ajuste/finetuning.md) y
   [Datos para ajustar](Ajuste/datos-para-ajustar.md).
 

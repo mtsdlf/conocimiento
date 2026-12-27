@@ -104,8 +104,9 @@ estas medidas:
 | Registrar entradas, salidas y llamadas a herramientas | (no en lo leído) | sí |
 
 Anthropic, para la inyección indirecta, pide poner el contenido no confiable solo en los resultados
-de herramientas y limitar el acceso a datos y acciones. Cómo se limitan las herramientas de un agente se ve en
-[Uso de herramientas](../Agentes/uso-de-herramientas.md).
+de herramientas y limitar el acceso a datos y acciones. Cómo se limita un agente:
+[Uso de herramientas](../Agentes/uso-de-herramientas.md) e
+[Identidad delegada](../Agentes/identidad-delegada.md).
 
 ### La trifecta letal
 

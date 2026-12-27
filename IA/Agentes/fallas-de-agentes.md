@@ -110,9 +110,11 @@ alto impacto sin control). Sus mitigaciones son concretas:
    como ejemplo que una herramienta que solo tiene que leer no reciba credenciales de escritura.
 2. **Aprobación humana en lo que importa**: "Utilise human-in-the-loop control to require a human
    to approve high-impact actions before they are taken". La aprobación va en las acciones de
-   escritura de alto impacto, no en cada paso (lectura de esta base).
+   escritura de alto impacto, no en cada paso (lectura de esta base). Cómo se espera sin perder la
+   tarea, y cuánto frena una persona, en [Ejecución durable](ejecucion-durable.md).
 3. **Autorización afuera del modelo**: "Implement authorization in downstream systems rather than
-   relying on an LLM to decide if an action is allowed or not."
+   relying on an LLM to decide if an action is allowed or not." Para eso, la identidad del usuario
+   tiene que llegar hasta el destino ([Identidad delegada](identidad-delegada.md)).
 
 A esas tres se suma el entorno aislado: Anthropic recomienda "extensive testing in sandboxed
 environments". De la arquitectura vienen otras dos (lectura de esta base): dar a cada acción
@@ -142,5 +144,5 @@ seguridad: fijarse en que la autorización vive en el sistema de destino.
 > [!NOTE]
 > Sin fuente todavía: tasas de falla por modo en agentes de un solo hilo con modelos de 2026,
 > incidentes reales documentados con fuente primaria (agentes que borraron datos o filtraron
-> información) y estudios sobre la fatiga de aprobación cuando una persona tiene que confirmar
+> información) y estudios independientes sobre la fatiga de aprobación cuando una persona tiene que confirmar
 > muchas acciones.
