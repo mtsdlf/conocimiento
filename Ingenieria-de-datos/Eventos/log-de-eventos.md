@@ -90,7 +90,8 @@ Hay dos políticas, que se pueden combinar.
 **Retención**: se descarta lo que supera una edad o un tamaño. La documentación de Kafka la llama un
 «SLA on how soon consumers must read their data». Se borra de a archivos enteros (segmentos), así
 que un registro puede vivir más que el plazo configurado. Si hay una obligación de borrar datos
-personales en fecha, el plazo del tópico no alcanza como prueba (lectura de la base).
+personales en fecha, el plazo del tópico no alcanza como prueba (lectura de la base); qué hacer en cada copia
+está en [retención y borrado](../../Datos/Gobierno-y-calidad/Control-y-ciclo-de-vida/retencion-y-borrado.md).
 
 **Compactación**: se conserva al menos el último valor de cada clave. Sirve cuando el tópico
 representa el estado actual de algo. Un registro con clave y valor nulo, el **tombstone**, marca que

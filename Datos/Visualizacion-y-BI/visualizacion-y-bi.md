@@ -68,6 +68,10 @@ y qué errores deforman la lectura está en [elegir un gráfico](elegir-un-grafi
 cada gráfico dentro de Excel o Sheets, en
 [gráficos en la planilla](../../Planillas-de-calculo/Analisis/graficos-en-la-planilla.md).
 
+Un tablero también da acceso a los datos que tiene debajo. Quién puede ver qué filas y columnas, y
+por qué tapar un valor no alcanza si el tablero deja filtrar por él, está en [control de acceso a
+datos](../Gobierno-y-calidad/Control-y-ciclo-de-vida/control-de-acceso-a-datos.md).
+
 ## Qué se sabe de si un tablero mejora las decisiones
 
 Poco, y no para comercios chicos. El estudio que la base encontró a favor de decidir con datos, el de

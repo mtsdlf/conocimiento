@@ -32,7 +32,7 @@ volver.
 ## Primera mitad: cambiar de plataforma con la vieja en pie
 
 Es un [strangler fig](../../Arquitectura/Estilos/strangler-fig.md), reemplazar de a partes, con años de
-filas que tienen que dar lo mismo.
+filas.
 
 ### Cinco pasos y un punto de no retorno
 
@@ -43,7 +43,7 @@ filas que tienen que dar lo mismo.
 5. **Mover la escritura y retirar.** Desde que lo nuevo tiene datos que lo viejo no, volver exige
    copiarlos hacia atrás o reprocesarlos.
 
-El punto de no retorno está en el paso 5 (inferencia de esta base). Conviene ponerle fecha y seguir
+El punto de no retorno está en el paso 5 (inferencia de esta base). Ponele fecha y seguí
 alimentando lo viejo hasta entonces.
 
 ### Comparar en capas, de lo barato a lo caro
@@ -58,8 +58,8 @@ plataforma asignó mal dos montos:
 | 3 | 02 | 80 | 90 |
 | 4 | 02 | 120 | 110 |
 
-Las dos tienen 4 filas y suman 550. También coinciden por día: 350 y 200. Solo la comparación fila a
-fila encuentra los ids 3 y 4.
+Las dos tienen 4 filas, suman 550 y coinciden por día: 350 y 200. Solo la comparación fila a fila
+encuentra los ids 3 y 4.
 
 ```sql
 SELECT v.id, v.monto, n.monto
@@ -67,12 +67,12 @@ FROM vieja v JOIN nueva n USING (id)
 WHERE v.monto <> n.monto;
 ```
 
-Esa consulta no ve filas ausentes ni nulos, que se buscan aparte. El orden útil es esquema, conteos,
+Las filas ausentes y los nulos se buscan aparte. El orden útil es esquema, conteos,
 sumas por partición y, al final, hash por fila, un resumen corto de sus valores. Si una capa difiere,
 sobra la siguiente. Uber describe algo parecido en una migración entre motores: primero el conteo y
 después «row-level checksums».
 
-También hay diferencias que no son errores. El mismo relato nombra funciones no deterministas, como
+Hay diferencias que no son errores. El mismo relato nombra funciones no deterministas, como
 `ROW_NUMBER` y `RAND`, y sumas de punto flotante. En Python, `(0.1+0.2)+0.3` da
 `0.6000000000000001` y `0.1+(0.2+0.3)` da `0.6`: cambiar el orden de suma cambia el resultado. Antes
 de empezar se acuerda la tolerancia y qué columnas se excluyen. Y las dos corridas leen el mismo
@@ -91,13 +91,13 @@ nuevo solo cuando la tabla ya no está en el anterior, o como parte de moverla.
 
 ### La migración que no termina
 
-El modo de falla típico es quedarse con las dos plataformas, porque la parte difícil nunca se mueve
-(lectura de la base). Se diagnostica con una lista de lo que queda, con dueño y fecha. Si a la vez
+Lo típico es quedarse con las dos plataformas, porque la parte difícil nunca se mueve (lectura de la
+base). Se diagnostica con una lista de lo que queda, con dueño y fecha. Si a la vez
 se corrigen cálculos, las diferencias no se pueden explicar: primero se iguala y después se corrige.
 
 ## Segunda mitad: volver a un estado bueno después de una falla
 
-Hay tres formas de volver:
+Hay tres formas:
 
 - **Volver a una versión** de la tabla, si los datos están mal y la versión buena existe. Es rápido y
   vence con la retención.
@@ -119,7 +119,7 @@ La versión tampoco protege de quien borra el depósito entero. En el incidente 
 un proveedor de nube borró por error la nube privada de un cliente; ayudaron los respaldos en otro
 servicio y el software de terceros. En el de GitLab de 2017, «both finding and using backups failed
 completely»: el respaldo fallaba en silencio y los avisos no llegaban. Ninguno era una plataforma
-analítica, pero la lección se traslada (inferencia): una copia fuera del alcance de la misma orden de
+analítica; la lección se traslada (inferencia): una copia fuera del alcance de la misma orden de
 borrado, y una restauración ensayada.
 
 ### Volver la tabla no vuelve al que la escribe
@@ -142,10 +142,10 @@ que lo posterior a 300 está mal, se arregla el código y se reanuda:
 El modelo supone una carga que solo agrega filas y confía en el offset. El documento de diseño de un
 conector de Kafka hacia Iceberg cuenta que volver la tabla a un snapshot viejo también retrocede unas
 posiciones internas que guarda en ella. Por eso el conector podría volver a confirmar los archivos
-revertidos, y las posiciones del tópico fuente se corrigen aparte. El documento lo resume así, para la
+revertidos, y las posiciones del tópico fuente se corrigen aparte. El documento dice, de la
 versión que describe: «For now, it is up to the user to manage how to proceed».
 
-Con varias tablas hay otro problema. Cada una versiona sola, y revertirlas a la misma hora puede mezclar
+Con varias tablas, cada una versiona sola, y revertirlas a la misma hora puede mezclar
 estados de cargas distintas (lectura de la base). La mezcla aparece también sin revertir nada: según los
 autores de LakeVilla, un preprint, con transacciones multitabla en curso un lector puede ver una
 «inconsistent combination of table versions». Y quien lee los cambios de la tabla se entera: en Delta,
@@ -154,9 +154,9 @@ restaurar «might result in duplicate data for downstream workloads».
 ### Una secuencia para volver a un corte coherente
 
 > [!WARNING]
-> **Inferencia de esta base, sin probar en un sistema real.** Ninguna fuente leída trata tablas,
-> catálogo y posiciones como una unidad. Los pasos salen de unir documentación de cada pieza. Hay que
-> ensayarlos en un entorno de prueba, con los conectores propios, antes de usarlos como runbook.
+> **Inferencia de esta base, sin probar en un sistema real.** Los pasos unen documentación de cada pieza:
+> ninguna fuente leída trata tablas, catálogo y posiciones como una unidad. Hay que ensayarlos, con los
+> conectores propios, antes de usarlos como runbook.
 
 1. **Frená los escritores y la limpieza.** Un mantenimiento en curso puede borrar la versión buena.
 2. **Anotá el estado.** Por tabla: versión vigente, última buena y cuándo vence. Por carga: offsets y
@@ -171,8 +171,10 @@ restaurar «might result in duplicate data for downstream workloads».
    En Kafka, las herramientas piden que los consumidores estén inactivos.
 8. **Revisá lo que el conector guarda por su cuenta** y lo que leyeron los consumidores de esas
    tablas.
-9. **Reanudá una carga** y compará conteos y duplicados con la fuente, por partición. Después, el resto.
-10. **Medí cuánto tardó** y cuánto se perdió, contra el RTO (tiempo de vuelta) y el RPO (pérdida
+9. **Aplicá la [lista de supresiones](../../Datos/Gobierno-y-calidad/Control-y-ciclo-de-vida/restaurar-sin-resucitar-borrados.md)** antes
+   de abrir tráfico: el corte trae de vuelta a las personas que se borraron después.
+10. **Reanudá una carga** y compará conteos y duplicados con la fuente, por partición. Después, el resto.
+11. **Medí cuánto tardó** y cuánto se perdió, contra el RTO (tiempo de vuelta) y el RPO (pérdida
     tolerada) de los [requisitos](requisitos-de-una-plataforma.md).
 
 Si la escritura es idempotente, es decir, si repetirla da el mismo resultado, el paso 7 admite
@@ -183,7 +185,7 @@ retroceder de más sin dejar duplicados.
 La replicación se confunde con el respaldo, pero copia también los borrados, como explica
 [replicación](../../Arquitectura/Sistemas-distribuidos/replicacion.md). Una base con un solo
 [registro de escrituras](../../Bases-de-datos/Interior-del-motor/registro-de-escrituras.md) es el
-contraste útil: volver a un punto mueve todas sus tablas juntas. El análisis posterior sigue la forma de
+contraste útil: volver a un punto mueve todas sus tablas juntas. El análisis posterior es
 un [postmortem sin culpa](../../DevOps/Cultura-y-medicion/postmortem-sin-culpa.md).
 
 > [!NOTE]

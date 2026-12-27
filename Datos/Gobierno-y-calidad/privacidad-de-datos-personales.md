@@ -17,7 +17,10 @@ fuentes:
   - "Ley 27.699 (Convenio 108+), argentina.gob.ar (leída en parte): https://www.argentina.gob.ar/normativa/nacional/norma-375738/texto"
   - "Ley 27.483 (Convenio 108), copia de tercero según el buscador: https://cijur.mpba.gov.ar/files/auctions/resolutions/Ley_N__27483.pdf"
   - "Diario Judicial, Protección de datos personales: ¿sigue siendo suficiente la Ley 25.326 en 2026? (07/04/2026): https://www.diariojudicial.com/news-103126-proteccion-de-datos-personales-sigue-siendo-suficiente-la-ley-25326-en-2026"
+  - "Bruchou & Funes de Rioja, Aumento sustancial de las multas (22-12-2026): https://bruchoufunes.com/aumento-sustancial-de-las-multas-por-infracciones-a-la-ley-de-proteccion-de-datos-personales/"
+  - "Palabras del Derecho, sanción del Presupuesto 2027 (23-12-2026): https://www.palabrasdelderecho.com.ar/articulo/7189/El-Congreso-sanciono-el-Presupuesto-2027-con-un-acuerdo-universitario-de-$9,3-billones-y-superavit-financiero-proyectado"
   - "Datos/.investigacion/gobierno-y-privacidad.md"
+  - "Datos/.investigacion/borrado-y-anonimizacion.md (sección 6)"
 aliases: [Ley 25.326, protección de datos personales, datos personales, privacidad, habeas data, hábeas data, AAIP, transferencia internacional de datos, datos sensibles]
 creado: 2026-11-27
 revisado:
@@ -43,12 +46,13 @@ Los datos sensibles son los que revelan «origen racial y étnico, opiniones pol
 | Qué pide | Dónde | Segunda fuente |
 |---|---|---|
 | Datos «ciertos, adecuados, pertinentes y no excesivos» para la finalidad con que se juntaron | Art. 4 inc. 1 | Una sola (la misma ley en dos portales) |
+| No usarlos para otra cosa: «Los datos objeto de tratamiento no pueden ser utilizados para finalidades distintas o incompatibles con aquellas que motivaron su obtención.» Cómo se hace cumplir en los sistemas: [clasificación y finalidad](Control-y-ciclo-de-vida/clasificacion-y-finalidad.md) | Art. 4 inc. 3 (Infoleg, leído el 2026-12-26) | Una sola |
 | Destruirlos «cuando hayan dejado de ser necesarios o pertinentes» | Art. 4 inc. 7 | Una sola |
 | El tratamiento es ilícito sin consentimiento «libre, expreso e informado» | Art. 5 inc. 1 | Decreto 1558/2001, art. 5 |
-| Informar antes, «en forma expresa y clara», la finalidad, los destinatarios, quién es el responsable, si responder es obligatorio y los derechos del titular | Art. 6 | AAIP, obligaciones de los responsables |
+| Informar antes, «en forma expresa y clara», la finalidad, los destinatarios, quién es el responsable, si responder es obligatorio y los derechos del titular, la persona de los datos | Art. 6 | AAIP, obligaciones de los responsables |
 | Medidas «técnicas y organizativas» de seguridad y confidencialidad | Art. 9 | AAIP, obligaciones de los responsables |
 | Dar acceso a los datos «dentro de los diez días corridos» de la intimación | Art. 14 inc. 2 | Decreto 1558/2001, art. 14 (el pedido no requiere fórmulas, solo identificar al titular) |
-| Rectificar, actualizar o suprimir «en el plazo máximo de cinco días hábiles» | Art. 16 inc. 2 | Una sola |
+| Rectificar, actualizar o suprimir «en el plazo máximo de cinco días hábiles». Si los datos se cedieron, avisar a quien los recibió «dentro del quinto día hábil». No se suprime si hay «una obligación legal de conservar los datos» o si perjudica derechos o intereses legítimos de terceros. Cómo se hace: [retención y borrado](Control-y-ciclo-de-vida/retencion-y-borrado.md) | Art. 16 incs. 2, 4 y 5 (los dos últimos, Infoleg, leídos el 2026-12-26) | Una sola |
 
 Si el responsable no contesta, el titular puede «promover sin más la acción de protección de los datos personales o de hábeas data» (art. 16 inc. 3): el hábeas data es el juicio para que un juez ordene ver, corregir o borrar los propios datos. El art. 4 es donde la ley y la [calidad de datos](calidad-de-datos.md) se tocan: exactitud, actualización y no guardar de más son obligaciones.
 
@@ -70,20 +74,23 @@ Lectura de la base: mandar los datos de clientes a una herramienta de analítica
 
 ## Qué arriesga quien no cumple
 
-El art. 31 prevé apercibimiento, suspensión, multa, clausura o cancelación del archivo. La escala vigente es la de la Resolución AAIP 126/2024, en vigor «a partir del 1 de junio de 2024», con un máximo de «CIEN MIL PESOS ($ 100.000.-)» para las infracciones muy graves; la tabla completa vive en [tratamiento de datos por cuenta de otro](../../Emprender/Legal-e-impuestos/tratamiento-de-datos-por-cuenta-de-otro.md#quién-controla-y-qué-arriesga). Derogó la 244/2022, que fijaba hasta $ 15.000.000 y todavía aparece citada. La resolución se leyó dos veces, el 2026-11-24 y el 2026-11-27, con el mismo resultado, y los arts. 7 y 8 y el Anexo II se comprobaron de nuevo contra el texto oficial; sigue siendo una sola fuente.
+El art. 31 prevé apercibimiento, suspensión, multa, clausura o cancelación del archivo. La última escala publicada que se encontró es la de la Resolución AAIP 126/2024, en vigor «a partir del 1 de junio de 2024», con un máximo de «CIEN MIL PESOS ($ 100.000.-)» para las infracciones muy graves; la tabla completa vive en [tratamiento de datos por cuenta de otro](../../Emprender/Legal-e-impuestos/tratamiento-de-datos-por-cuenta-de-otro.md#quién-controla-y-qué-arriesga). Derogó la 244/2022, que fijaba hasta $ 15.000.000 y todavía aparece citada. La resolución se leyó dos veces, el 2026-11-24 y el 2026-11-27, con el mismo resultado, y los arts. 7 y 8 y el Anexo II se comprobaron de nuevo contra el texto oficial; sigue siendo una sola fuente.
+
+> [!WARNING] Al 2026-12-26 hay un aumento grande sancionado, pendiente de publicación.
+> Los montos y qué falta confirmar están en [tratamiento de datos por cuenta de otro](../../Emprender/Legal-e-impuestos/tratamiento-de-datos-por-cuenta-de-otro.md#quién-controla-y-qué-arriesga). Antes de usar la escala de 2024, verificá si la nueva ya se publicó y desde cuándo rige.
 
 El art. 32 agregó al Código Penal los arts. 117 bis y 157 bis: insertar a sabiendas datos falsos, acceder sin derecho o revelar datos de un banco de datos personales. Una sola fuente, por resumen; el texto del Código Penal no se leyó.
 
 ## Convenio 108+ y la reforma de la ley
 
-Argentina aprobó el Convenio 108 del Consejo de Europa por la Ley 27.483, publicada en el Boletín Oficial el 2/1/2019 (una fuente sitúa su entrada en vigor en junio de 2019), y su Protocolo, el Convenio 108+, por la Ley 27.699, publicada el 30/11/2022. Las obligaciones de un comercio salen de la ley interna, no del tratado (lectura de la base).
+Argentina aprobó el Convenio 108 del Consejo de Europa, un tratado de protección de datos, por la Ley 27.483, publicada en el Boletín Oficial el 2/1/2019 (una fuente sitúa su entrada en vigor en junio de 2019), y su Protocolo, el Convenio 108+, por la Ley 27.699, publicada el 30/11/2022. Las obligaciones de un comercio salen de la ley interna, no del tratado (lectura de la base).
 
 La Ley 25.326 sigue vigente. Diario Judicial (07/04/2026) dice que «Los proyectos de reforma buscan modernizar el sistema y alinearlo con estándares internacionales», con «sanciones más altas vinculadas a la capacidad económica», sin nombrar proyectos ni etapa.
 
 ## Lo que no está confirmado
 
 - Inscribir la base de clientes de un comercio. El art. 21 obliga a inscribir toda base «privado destinado a proporcionar informes»; el art. 24, a los particulares con bases que no sean «para un uso exclusivamente personal». El art. 24 del decreto figura «Sin reglamentar», y la AAIP dice que las bases «deben estar inscriptos en el Registro Nacional de Bases de Datos Personales». Lo prudente es suponer que una base de clientes se inscribe, pero no está confirmado.
-- Seudonimizar o agregar. Si mandar datos sin nombre ni email deja de ser transferir datos «determinables» es una cuestión que ninguna fuente leída resuelve.
-- Actualización de las multas. No se verificó si hubo una escala posterior a la Resolución 126/2024.
-- La reforma a 2026. Según el buscador, el 16/07/2026 se presentó el expediente 3397-D-2026 para derogar la Ley 25.326, y hay otros proyectos y un anteproyecto de la AAIP de 2023. Nada de eso se verificó en el sitio de la Cámara de Diputados; no se encontró dictamen ni aprobación.
+- Seudonimizar o agregar. Si mandar datos sin nombre ni email deja de ser transferir datos «determinables» es una cuestión que ninguna fuente leída resuelve para la Argentina. Qué protege cada técnica está en [anonimización](Control-y-ciclo-de-vida/anonimizacion.md).
+- Actualización de las multas. No se encontró una resolución de la AAIP posterior a la 126/2024 que cambie la escala, sin revisar el Boletín Oficial número por número.
+- La reforma a 2026. Según el buscador, el 16/07/2026 se presentó el expediente 3397-D-2026 para derogar la Ley 25.326, y hay otros proyectos y un anteproyecto de la AAIP de 2023. Nada de eso se verificó en el sitio de la Cámara de Diputados; no se encontró dictamen ni aprobación, tampoco al 2026-12-26. Lo sancionado en el Presupuesto 2027 cambia el art. 31, no reemplaza la ley.
 - Medidas mínimas de seguridad. La ley no las fija. Según [tratamiento de datos por cuenta de otro](../../Emprender/Legal-e-impuestos/tratamiento-de-datos-por-cuenta-de-otro.md#qué-medidas-de-seguridad), la Resolución AAIP 47/2018 las dejó como recomendadas.

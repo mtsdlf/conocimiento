@@ -10,6 +10,9 @@ fuentes:
   - "Resolución AAIP 47/2018, medidas de seguridad recomendadas (anexos leídos en parte): https://www.argentina.gob.ar/normativa/nacional/resolución-47-2018-312662/texto"
   - "Marval O'Farrell Mairal, Nueva resolución sobre medidas de seguridad y datos personales (según resumen): https://www.marval.com/Publicacion/nueva-resolucion-sobre-medidas-de-seguridad-y-datos-personales-13216"
   - "Resolución AAIP 126/2024, clasificación de infracciones y graduación de sanciones, argentina.gob.ar (leída el 2026-11-24): https://www.argentina.gob.ar/normativa/nacional/norma-399750/texto"
+  - "Proyecto de Presupuesto 2027, art. 70 (proyecto oficial, no el texto sancionado; leído el 2026-12-26): https://www.mecon.gob.ar/onp/documentos/presutexto/proy2027/ley/pdf/proy2027.pdf"
+  - "Bruchou & Funes de Rioja, Aumento sustancial de las multas (22-12-2026): https://bruchoufunes.com/aumento-sustancial-de-las-multas-por-infracciones-a-la-ley-de-proteccion-de-datos-personales/"
+  - "Palabras del Derecho, sanción del Presupuesto 2027 (23-12-2026): https://www.palabrasdelderecho.com.ar/articulo/7189/El-Congreso-sanciono-el-Presupuesto-2027-con-un-acuerdo-universitario-de-$9,3-billones-y-superavit-financiero-proyectado"
   - "IAPP, Últimas sanciones de la autoridad de protección de datos personales en Argentina (2022-01-11): https://iapp.org/news/a/ultimas-sanciones-de-la-autoridad-de-proteccion-de-datos-personales-en-argentina"
   - "Shopify, Data Processing Addendum (actualizado en julio de 2026): https://www.shopify.com/legal/dpa"
   - "Tiendanube, Términos de uso (modificados el 29-07-2026): https://www.tiendanube.com/terminos-de-uso"
@@ -63,11 +66,11 @@ Para quien cuida tiendas, la parte que más pesa es, a criterio de la base, el c
 
 ## Qué pasa con los datos al terminar
 
-Los datos se destruyen cuando termina el trabajo. El art. 25, inciso 2, dice: «Una vez cumplida la prestación contractual los datos personales tratados deberán ser destruidos». La excepción exige dos condiciones: «autorización expresa» del comercio y que «razonablemente se presuma la posibilidad de ulteriores encargos». En ese caso se pueden guardar «con las debidas condiciones de seguridad por un período de hasta dos años». Para quien muda una tienda, la exportación de clientes y pedidos que queda en una computadora después de la mudanza es lo que la ley manda destruir (inferencia de la base).
+Los datos se destruyen cuando termina el trabajo. El art. 25, inciso 2, dice: «Una vez cumplida la prestación contractual los datos personales tratados deberán ser destruidos». La excepción exige dos condiciones: «autorización expresa» del comercio y que «razonablemente se presuma la posibilidad de ulteriores encargos». En ese caso se pueden guardar «con las debidas condiciones de seguridad por un período de hasta dos años». Para quien muda una tienda, la exportación de clientes y pedidos que queda en una computadora después de la mudanza es lo que la ley manda destruir (inferencia de la base). Dónde más quedan copias: [retención y borrado](../../Datos/Gobierno-y-calidad/Control-y-ciclo-de-vida/retencion-y-borrado.md).
 
 ## Datos que viajan fuera del país
 
-Shopify dice en su acuerdo de tratamiento que puede procesar los datos en cualquier país donde operen ella o sus proveedores; de Tiendanube no se encontró nada. Que eso cuente como transferencia internacional es inferencia de la base. El art. 12 prohíbe transferir datos a países «que no propocionen niveles de protección adecuados» (así en el texto oficial). La Disposición 60-E/2016 lista los países considerados adecuados: la Unión Europea y el Espacio Económico Europeo, Suiza, Guernsey, Jersey, Isla de Man, Islas Feroe, Canadá (solo el sector privado), Andorra, Nueva Zelanda, Uruguay e Israel (solo datos con tratamiento automatizado). Estados Unidos no está en la lista.
+Shopify dice en su acuerdo de tratamiento que puede procesar los datos en cualquier país donde operen ella o sus proveedores; de Tiendanube no se encontró nada. Que eso cuente como transferencia internacional es inferencia de la base. El art. 12 prohíbe transferir datos a países «que no propocionen niveles de protección adecuados» (así en el texto oficial). La Disposición 60-E/2016 lista los países considerados adecuados, y Estados Unidos no está; la lista al día está en [privacidad de datos personales](../../Datos/Gobierno-y-calidad/privacidad-de-datos-personales.md#mandar-datos-a-un-servicio-en-el-exterior).
 
 La misma disposición aprueba cláusulas contractuales tipo. Su Anexo II es el modelo para el caso en que el encargado está fuera del país. El responsable que transfiere a un país sin legislación adecuada con un contrato distinto de los modelos tiene que pedir aprobación a la autoridad «dentro de los TREINTA (30) días corridos de su firma». El decreto agrega otra salida: la prohibición no rige si el titular de los datos consintió expresamente la cesión. Ninguna fuente leída resuelve cómo encaja esto con plataformas que procesan datos en Estados Unidos con sus propios acuerdos. Es un tema del comercio y la plataforma más que del prestador, salvo que el prestador copie datos a un servicio propio en el exterior.
 
@@ -75,7 +78,10 @@ La misma disposición aprueba cláusulas contractuales tipo. Su Anexo II es el m
 
 La autoridad es la Agencia de Acceso a la Información Pública (AAIP) desde 2017. Las fuentes que lo dicen son una copia del decreto y un estudio jurídico, leídos por resumen. El art. 31 de la ley prevé apercibimiento, suspensión, multa, clausura o cancelación del archivo, sin perjuicio de la responsabilidad por daños.
 
-Las multas son bajas. La Resolución AAIP 126/2024, vigente desde el 1 de junio de 2024, derogó las anteriores y fijó la escala:
+> [!WARNING] Al 2026-12-26 hay un aumento sancionado, pendiente de publicación.
+> El Presupuesto 2027, sancionado el 22-12-2026, reforma el art. 31 en su art. 67 (era el 70 del proyecto): multas de $ 100.000 a $ 20.000 millones. La ley las cuenta en unidades móviles, una unidad de cuenta que arranca en $ 20.000 y se actualiza cada año por IPC: de 5 a 1.000.000. Lo dicen dos fuentes secundarias, y el proyecto oficial trae las mismas cifras. No se encontró la promulgación ni la publicación en el Boletín Oficial, y el texto sancionado no se pudo abrir. Si ya se publicó, la tabla y el juicio de más abajo sobre los montos quedan viejos.
+
+Las multas son bajas en la escala de la Resolución AAIP 126/2024, la última publicada que se encontró. Vigente desde el 1 de junio de 2024, derogó las anteriores y fijó estos montos:
 
 | Infracción | Multa |
 |---|---|
@@ -86,7 +92,7 @@ Las multas son bajas. La Resolución AAIP 126/2024, vigente desde el 1 de junio 
 «Incumplir el deber de confidencialidad y seguridad sobre los datos de carácter personal» figura entre las graves. Entre los criterios de gradación, la resolución dice que ante incidentes de seguridad «se considerará como atenuante la colaboración con la Autoridad de Aplicación» y las medidas preventivas y correctivas del «responsable o encargado de tratamiento». Una nota de IAPP de 2022 contó seis organizaciones multadas a fines de 2021 y dijo que en más de 20 años «no se ha registrado un elevado número de sanciones». No se encontró un conteo oficial más reciente.
 
 > [!IMPORTANT]
-> A juicio de la base, la multa no es el motivo principal para cumplir. Con montos así, presentarla como un riesgo alto exagera lo que muestran las fuentes. La autoridad, sin embargo, no está quieta: según un resumen, abrió una investigación de oficio el 19-12-2025 por una filtración masiva. Lo que sí pesa es la responsabilidad por daños que el art. 31 deja a salvo. Cuánto responde el encargado frente al comprador, y no solo frente al comercio, lo afirma un estudio jurídico citado por resumen (que responde si incumple el contrato o el art. 25), sin fallo ni criterio oficial que lo confirme.
+> A juicio de la base, la multa no es el motivo principal para cumplir. Con la escala de 2024, y hasta que rija la reforma, presentarla como un riesgo alto exagera lo que muestran las fuentes. La autoridad, sin embargo, no está quieta: según un resumen, abrió una investigación de oficio el 19-12-2025 por una filtración masiva. Lo que sí pesa es la responsabilidad por daños que el art. 31 deja a salvo. Cuánto responde el encargado frente al comprador, y no solo frente al comercio, lo afirma un estudio jurídico citado por resumen (que responde si incumple el contrato o el art. 25), sin fallo ni criterio oficial que lo confirme.
 
 ## Lo que viene y lo que no está claro
 

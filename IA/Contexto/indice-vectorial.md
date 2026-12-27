@@ -177,7 +177,9 @@ conviene hacerlo en una réplica o fuera del pico. Con las dos listas (lectura d
 Cambiar el modelo de embedding obliga a recalcular todos los vectores, porque los de dos modelos no se comparan. Armá un
 índice nuevo al lado, medilo y recién entonces pasale las consultas (lectura de la base).
 
-Repetí la prueba por filtro frecuente, por cliente grande y después de cargas o borrados masivos. Un promedio
+Repetí la prueba por filtro frecuente, por cliente grande y después de cargas o borrados masivos. Si se
+borró a una persona, comprobá además que sus fragmentos ya no estén ([retención y
+borrado](../../Datos/Gobierno-y-calidad/Control-y-ciclo-de-vida/retencion-y-borrado.md)). Un promedio
 alto puede tapar a un cliente que recibe la mitad.
 
 No hay una garantía que reemplace esa medición. Indyk y Xu construyeron casos donde HNSW necesita un tiempo

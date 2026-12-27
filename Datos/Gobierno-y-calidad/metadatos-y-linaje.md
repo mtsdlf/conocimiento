@@ -33,7 +33,7 @@ Los metadatos crecen con el negocio, y cada forma sirve en su tamaño (lectura d
 
 El diccionario es lo primero que conviene escribir, y lo más barato. Lo que hay que anotar sobre todo es el significado: que `fecha` es la de pago y no la de pedido, que `total` incluye el envío, que un pedido cancelado sigue en la tabla con otro estado. Esos detalles son los que hacen que dos personas lleguen a números distintos. El significado de una métrica (no de una columna) va un paso más arriba, en la [definición de métrica](../Analitica-de-producto/definicion-de-metrica.md) y la [capa semántica](../Visualizacion-y-BI/capa-semantica.md).
 
-Los metadatos también dicen de quién es cada dato. La columna «quién la mantiene» del diccionario es donde queda escrito el dueño o el cuidador del que habla la [entrada de la vertical](gobierno-y-calidad.md#un-dueño-y-un-cuidador-por-conjunto-de-datos).
+Los metadatos también dicen de quién es cada dato. La columna «quién la mantiene» del diccionario es donde queda escrito el dueño o el cuidador del que habla la [entrada de la vertical](gobierno-y-calidad.md#un-dueño-y-un-cuidador-por-conjunto-de-datos). Ahí mismo se anota si la columna es un dato personal y para qué se juntó, que es de lo que parte el [control y ciclo de vida del dato](Control-y-ciclo-de-vida/control-y-ciclo-de-vida.md).
 
 > [!NOTE]
 > Sin fuente todavía: una definición canónica de metadatos, catálogo y linaje en una fuente primaria general. Está en el capítulo de gestión de metadatos del DMBOK2, que no se leyó. La tabla de formas es una propuesta de la base.
@@ -52,7 +52,7 @@ El linaje sirve en las dos direcciones. Hacia atrás, para encontrar la causa: e
 
 Los procesos que el linaje registra son los que arma [Ingesta y transformación](../Ingesta-y-transformacion/ingesta-y-transformacion.md), y el orden en que corren lo lleva la [orquestación](../Ingesta-y-transformacion/orquestacion.md). Muchas herramientas de transformación y de orquestación generan el linaje solas, porque ya saben qué lee y qué escribe cada paso (lectura de la base).
 
-## Cómo falla
+## Un diccionario viejo engaña y un paso a mano corta el linaje
 
 Un diccionario que nadie actualiza es peor que no tenerlo, porque se le cree. La regla práctica es que el diccionario se cambia en el mismo momento que la tabla, por la misma persona (lectura de la base). El linaje falla por los huecos: el paso que alguien hace a mano en una planilla y vuelve a subir no deja rastro, y es justo el que suele introducir el error.
 

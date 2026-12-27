@@ -116,12 +116,15 @@ Contá archivos reescritos contra filas cambiadas.
 
 **Lo borrado sigue estando.** Un `DELETE` deja de mostrar la fila, pero sus bytes siguen en el archivo
 viejo o en un archivo con vector. Para eliminarla de verdad hay que reescribir los archivos, vencer las
-versiones que nombran a los anteriores y limpiar. La documentación de Delta Lake pide los dos pasos,
+versiones que nombran a los anteriores y limpiar. Hay que forzar la reescritura de los archivos afectados,
+porque la compactación por defecto puede saltear los que tienen pocos borrados
+([ficha](formatos-de-tabla-y-catalogos.md)). La documentación de Delta Lake pide los dos pasos,
 reescritura y limpieza. En Iceberg revisá también las ramas y las etiquetas, que son nombres fijados a una
-versión: retienen los archivos viejos y pueden no vencer solas ([ficha](formatos-de-tabla-y-catalogos.md)).
+versión: retienen los archivos viejos y pueden no vencer solas.
 Si el pedido viene de una persona que ejerce su derecho sobre sus
 [datos personales](../../Datos/Gobierno-y-calidad/privacidad-de-datos-personales.md), decir «ya corrí el
-DELETE» no alcanza.
+DELETE» no alcanza: faltan las otras copias, que recorre [retención y
+borrado](../../Datos/Gobierno-y-calidad/Control-y-ciclo-de-vida/retencion-y-borrado.md).
 
 ## Qué estrategia conviene según los cambios
 

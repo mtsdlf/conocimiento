@@ -140,7 +140,8 @@ no hay partición cerrada: compactá seguido y en tandas chicas, contando con qu
 (lectura de la base).
 
 La retención de versiones es una decisión con dueño. Más días permiten volver atrás ante un error; menos
-días cuestan menos y cumplen antes un pedido de borrado. Tampoco es una copia de seguridad: las versiones
+días cuestan menos y cumplen antes un [pedido de borrado](../../Datos/Gobierno-y-calidad/Control-y-ciclo-de-vida/retencion-y-borrado.md).
+Tampoco es una copia de seguridad: las versiones
 viven en la misma carpeta y con los mismos permisos que la tabla, y de eso trata
 [migración y recuperación](../Arquitectura-de-datos/migracion-y-recuperacion.md).
 

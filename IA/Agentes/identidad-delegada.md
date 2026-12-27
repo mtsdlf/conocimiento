@@ -15,6 +15,7 @@ fuentes:
   - "PostgreSQL, Row Security Policies, pasajes: https://www.postgresql.org/docs/current/ddl-rowsecurity.html"
   - "PostgreSQL, funciones de configuración (set_config): https://www.postgresql.org/docs/current/functions-admin.html"
   - "PostgreSQL, CREATE VIEW (security_invoker) y CREATE FUNCTION (SECURITY DEFINER), notas: https://www.postgresql.org/docs/current/sql-createview.html y https://www.postgresql.org/docs/current/sql-createfunction.html"
+  - "PostgreSQL, avisos CVE-2026-120154 y CVE-2026-116327: https://www.postgresql.org/support/security/"
   - "PostgreSQL, User Name Maps: https://www.postgresql.org/docs/current/auth-username-maps.html"
   - "Hardy, The Confused Deputy, pasajes: https://css.csail.mit.edu/6.858/2015/readings/confused-deputy.html"
   - "Microsoft, Azure AI Search, filtros de seguridad y acceso por documento, pasajes: https://learn.microsoft.com/en-us/azure/search/search-security-trimming-for-azure-search"
@@ -36,9 +37,9 @@ La identidad delegada hace que un agente llame a cada sistema en nombre del usua
 permiso corto y acotado, para que el sistema de destino decida qué puede ver y un modelo engañado no
 alcance más que ese usuario.
 
-El atajo habitual es darle al [agente](agente.md) una cuenta de servicio que lee todo y pedirle en el prompt que
-muestre solo lo del usuario. El único freno es el modelo, y se lo puede engañar con una
-[inyección de prompt](../Contexto/inyeccion-de-prompt.md).
+El atajo habitual es darle al [agente](agente.md) una cuenta que lee todo y pedirle en el prompt que muestre
+solo lo del usuario. El único freno es el modelo, y se lo puede engañar con una [inyección de
+prompt](../Contexto/inyeccion-de-prompt.md).
 
 ## De la sesión de Ana a las filas que devuelve la base
 
@@ -64,9 +65,9 @@ sequenceDiagram
   G->>M: resultado, ya filtrado
 ```
 
-1. **Ana inicia sesión.** La aplicación sabe quién es por el proveedor de identidad, el sistema que verifica a las personas al entrar, y no por lo que escriba en el chat.
-2. **El modelo pide la herramienta sin decir para quién.** `listar_tickets` no tiene un parámetro `usuario`. Si lo tuviera, un texto hostil podría hacer que el modelo pusiera otro nombre.
-3. **La aplicación cambia la credencial.** Le presenta al servidor de autorización la de Ana y la propia, y recibe un **token de acceso** nuevo: una credencial firmada que dice quién pide y qué puede hacer. Vale unos minutos y solo para el servicio de tickets.
+1. **Ana inicia sesión.** La aplicación sabe quién es por el proveedor de identidad, el sistema que verifica a las personas, y no por lo que escriba en el chat.
+2. **El modelo pide la herramienta sin decir para quién.** `listar_tickets` no tiene un parámetro `usuario`. Si lo tuviera, un texto hostil podría cambiarlo.
+3. **La aplicación cambia la credencial.** Le presenta al servidor de autorización la de Ana y la propia, y recibe un **token de acceso** nuevo: una credencial firmada que dice quién pide y qué puede hacer, por unos minutos y solo en el servicio de tickets.
 4. **El servicio valida** emisor, firma, vencimiento, destinatario y alcance. Si algo no coincide, rechaza el pedido. Ana es el par `iss` y `sub`: otro emisor puede tener su propia «ana».
 5. **El servicio busca ese par en una tabla propia, que da el rol de base de Ana, y se conecta con ese rol.** No arma el nombre del rol con el texto del token. La base aplica su regla por fila.
 6. **Al modelo llegan solo las filas de Ana.** Lo prohibido no entra en su contexto.
@@ -89,7 +90,7 @@ El contenido del token de acceso del paso 3, en un ejemplo armado sobre la estru
 ## La última barrera está en la base
 
 En PostgreSQL, el paso 5 se escribe con seguridad por fila (*row-level security*): una condición que la base agrega a
-toda consulta. Cada persona tiene un rol, y la condición lo compara con el responsable del ticket:
+toda consulta. Cada persona tiene un rol, y la condición lo compara con el responsable:
 
 ```sql
 -- como administrador
@@ -117,7 +118,7 @@ local  soporte  +usuarios_agente  peer  map=servicio
 servicio  tickets  +usuarios_agente
 ```
 
-Se probó en PostgreSQL 18, con los tickets 1 y 3 de Ana, el 2 de Beto y el 4 con el responsable vacío. La
+Se probó en PostgreSQL 18.4, con los tickets 1 y 3 de Ana, el 2 de Beto y el 4 con el responsable vacío. La
 columna del medio es el diseño habitual: una cuenta común y una variable de sesión, `app.usuario`, que la
 política lee. Cada celda dice qué tickets se vieron. Lo correcto es 1 y 3, o ninguno; en negrita, las fugas.
 
@@ -129,10 +130,11 @@ política lee. Cada celda dice qué tickets se vieron. Lo correcto es 1 y 3, o n
 | vista común, vista materializada o función `SECURITY DEFINER` del dueño | **los cuatro** | ninguno |
 | conexión reutilizada, sin usuario | **el 4** | no hay conexión sin persona |
 
-Tres condiciones sostienen la última columna:
+Cuatro condiciones sostienen la última columna:
 
-- **El rol de Ana no es miembro del dueño.** Si lo fuera, heredaría el derecho de apagar la regla. En la prueba, un rol así la apagó y vio todo.
-- **El grupo recibe solo tablas con esta regla y vistas revisadas.** Los superusuarios y los roles con `BYPASSRLS` saltean la regla siempre, y sus vistas y funciones también: devolvieron las cuatro filas. Las vistas se crean `WITH (security_invoker = true)`, que aplica los permisos de quien consulta. Las materializadas no se comparten. A las funciones `SECURITY DEFINER` se les quita la ejecución, que por defecto tienen todos.
+- **El motor tiene los parches: 18.7, 17.12, 16.16 o 15.20 como mínimo** (al 2026-12-26). En 18.4, con permiso de insertar y actualizar, que acá el grupo no tiene, un `INSERT … ON CONFLICT` leyó filas de otro pese a la regla (CVE-2026-120154). También falló `security_barrier` (CVE-2026-116327). La 18.7 no se probó; el resto de los avisos está en la [ficha](../../Datos/Gobierno-y-calidad/Control-y-ciclo-de-vida/herramientas-de-gobierno-de-datos.md#parches-que-cambian-quién-ve-qué).
+- **El rol de Ana no es miembro del dueño.** En la prueba, un rol que sí lo era apagó la regla y vio todo.
+- **El grupo recibe solo tablas con esta regla y vistas revisadas.** Los superusuarios y los roles con `BYPASSRLS` saltean la regla siempre, y sus vistas y funciones también: devolvieron las cuatro filas. Las vistas se crean `WITH (security_invoker = true)`, que aplica los permisos de quien consulta. La excepción es la que calcula algo con una columna prohibida, como un tramo de sueldo: corre con los permisos de su dueño, repite el filtro de filas y lleva `security_barrier`; con `FORCE`, además, el dueño necesita una política propia ([las dos variantes, probadas](../../Datos/Gobierno-y-calidad/Control-y-ciclo-de-vida/control-de-acceso-a-datos.md)). Las materializadas no se comparten. A las funciones `SECURITY DEFINER` se les quita la ejecución, que por defecto tienen todos.
 - **El mantenimiento usa otro rol.** Con `FORCE`, el dueño tampoco ve filas; las copias de respaldo necesitan uno con `BYPASSRLS`, que el agente nunca recibe.
 
 Si un rol por persona no es viable, la variable sirve **solo cuando todas las consultas las escribe el servicio, con
@@ -144,10 +146,10 @@ redacta SQL, no sirve: un `set_config` dentro del `WHERE` alcanzó para ver el t
 
 El RFC 8693 distingue dos formas. En la **suplantación**, quien actúa es «indistinguishable from B»: el destino
 ve a Ana y nada más. En la **delegación**, el agente «still has its own identity separate from B». Para auditar
-conviene la segunda. La norma no obliga al servidor de autorización a emitir las dos identidades: hay que
-comprobar que el propio lo haga.
+conviene la segunda. La norma no obliga a emitir las dos identidades: hay que comprobar que el servidor propio
+lo haga.
 
-Tres controles se suman, y ninguno reemplaza a otro:
+Tres controles se suman:
 
 | Control | Pregunta | Ejemplo |
 |---|---|---|
@@ -161,21 +163,20 @@ Si el servicio de tickets llama a otro, no reenvía el token de acceso que recib
 especificación de [MCP](uso-de-herramientas.md#mcp-escribir-la-herramienta-una-vez) lo exige: el servidor «MUST
 NOT pass through the token it received from the MCP client», y tampoco acepta los emitidos para otros.
 
-MCP llega hasta ahí: la autorización es opcional, y los permisos por objeto quedan a cargo de cada servidor (lectura
-de la base).
+En MCP la autorización es opcional, y los permisos por objeto quedan a cargo de cada servidor (lectura de la base).
 
-El problema de fondo se llama *confused deputy*, el diputado confundido. Hardy cuenta el caso de un compilador con
-permiso para escribir en su directorio: un usuario le pasó como archivo de salida el de facturación, y lo pisó.
-Un agente con cuenta amplia que lee textos de terceros está en ese lugar.
+El problema de fondo se llama *confused deputy*, el diputado confundido. En el caso de Hardy, un compilador con
+permiso sobre su directorio recibió como archivo de salida el de facturación, y lo pisó. Un agente con cuenta
+amplia que lee textos de terceros está en ese lugar.
 
 ## Documentos, índices y cachés también llevan permisos
 
-Cuando el agente busca en documentos, el permiso va **en la consulta de recuperación**. Filtrar la respuesta ya
-escrita llega tarde: el modelo leyó lo prohibido. Cómo se filtra dentro de un índice aproximado, y por qué puede devolver
-menos resultados, está en [índice vectorial](../Contexto/indice-vectorial.md).
+Cuando el agente busca en documentos, el permiso va **en la consulta de recuperación**. Filtrar la respuesta
+llega tarde: el modelo ya leyó lo prohibido. Cómo se filtra dentro de un índice aproximado, y por qué puede
+devolver menos resultados, está en [índice vectorial](../Contexto/indice-vectorial.md).
 
-Hay dos descuidos (lectura de la base). El índice guarda una copia de los permisos, y una baja en el sistema
-original no rige hasta que se sincroniza. El otro es la clave de lo guardado. Una caché, un resumen o una
+Hay dos descuidos (lectura de la base). El índice copia los permisos, y una baja en el original no rige hasta
+que se sincroniza. El otro es la clave de lo guardado. Una caché, un resumen o una
 [memoria](../Contexto/memoria.md) armados con datos de Ana no se le pueden servir a Beto: la clave incluye al
 usuario. Un grupo sirve de clave solo si todos sus miembros ven exactamente lo mismo; Ana y Beto son de soporte
 y no lo ven. Los tokens de acceso ya cambiados se guardan por usuario, destino y alcance, y nunca más allá de su
@@ -190,12 +191,12 @@ La prueba: hacer la misma pregunta como dos usuarios y comparar en la
 |---|---|---|
 | Supabase MCP, 2025 | **Demostración** con datos ficticios: un ticket hostil hizo que el asistente, con un rol que saltea la seguridad por fila, copiara secretos a una respuesta. La empresa dice no conocer clientes afectados | credencial amplia más texto ajeno |
 | GitHub MCP, 2025 | **Demostración** de una empresa que vende defensas: un issue público hizo publicar datos de repositorios privados | un permiso para todos los repositorios |
-| EchoLeak, 2025 | **Vulnerabilidad corregida** en un asistente de oficina: un correo podía hacerle filtrar datos internos | respetar los permisos no alcanza |
+| EchoLeak, 2025 | **Vulnerabilidad corregida** en un asistente de oficina: un correo podía hacerle filtrar datos | respetar los permisos no alcanza |
 | Salesloft Drift, 2025 | **Incidente real**: con tokens OAuth robados a una integración se extrajeron datos de muchas empresas. No fue un ataque a un modelo | credenciales de integración amplias |
 | Asana MCP, 2025 | **Incidente real**, según la prensa: un error pudo exponer datos entre organizaciones; no se leyó un informe técnico | aislar clientes también en la capa nueva |
 
-EchoLeak marca el límite. La delegación acota el daño a lo que Ana puede ver, pero un atacante todavía puede
-llevarse eso. Para esa parte hay que cortar la salida, como explica la [trifecta
+La delegación acota el daño a lo que Ana puede ver, pero un atacante todavía puede llevarse eso, como en
+EchoLeak. Para esa parte hay que cortar la salida, como explica la [trifecta
 letal](../Contexto/inyeccion-de-prompt.md#la-trifecta-letal).
 
 ## Qué identidad usar en cada caso
@@ -206,14 +207,12 @@ Es una guía de la base:
 - **Datos que cambian según quién pregunta**: delegación.
 - **Acciones**: delegación, alcance estrecho y, si son de alto impacto, aprobación humana.
 - **Tareas sin usuario**: una cuenta propia por agente y tarea, con el mínimo permiso, y no la de quien la programó.
-- **Tareas que esperan días**: el token de acceso vence. Se guarda la intención y, al reanudar, se consigue otro con un *refresh token* guardado para eso (una credencial más larga, que solo sirve para pedir tokens de acceso) o volviendo a autenticar al usuario, nunca con la cuenta del agente ([ejecución durable](ejecucion-durable.md)).
+- **Tareas que esperan días**: el token de acceso vence. Al reanudar se consigue otro con un *refresh token* (una credencial más larga, que solo sirve para pedir tokens de acceso) o volviendo a autenticar al usuario, nunca con la cuenta del agente ([ejecución durable](ejecucion-durable.md)).
 
-Se paga con un servidor de autorización que sepa cambiar credenciales, una llamada más por destino, conexiones que no se
-comparten entre personas, y roles y reglas que alguien mantiene.
+Se paga con un servidor de autorización que cambie credenciales, una llamada más por destino, conexiones que no
+se comparten y roles que alguien mantiene.
 
 > [!NOTE]
 > Sin fuente todavía: un caso real y documentado de *confused deputy* explotado en un servidor MCP. No se leyeron los
 > borradores del IETF sobre identidad de agentes.
 
-Para seguir: las secciones 1.1 y 4.1 del [RFC 8693](https://www.rfc-editor.org/rfc/rfc8693.html) y
-[Hardy](https://css.csail.mit.edu/6.858/2015/readings/confused-deputy.html), muy corto.

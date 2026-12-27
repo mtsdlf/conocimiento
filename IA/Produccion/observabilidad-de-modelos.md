@@ -76,6 +76,12 @@ herramienta que las entienda, sin atarse a una.
 y la traza completa los guarda. El post de Huyen no trata cómo redactarlos; sobre privacidad solo dice
 "There's no airtight way to eliminate potential leaks when using third-party APIs."
 
+La salida es tratar la traza como una copia más de esos datos (lectura de la base): se
+[clasifica](../../Datos/Gobierno-y-calidad/Control-y-ciclo-de-vida/clasificacion-y-finalidad.md) lo
+que puede traer, se [registra quién la
+lee](../../Datos/Gobierno-y-calidad/Control-y-ciclo-de-vida/auditoria-de-acceso.md) y se le pone
+[plazo de borrado](../../Datos/Gobierno-y-calidad/Control-y-ciclo-de-vida/retencion-y-borrado.md).
+
 > [!NOTE]
 > Sin fuente todavía: cómo se redactan datos personales en logs y trazas de un sistema con modelos y
 > cómo se pide consentimiento. Ninguna fuente primaria leída lo trata. Sobre cuánto tiempo se guardan,

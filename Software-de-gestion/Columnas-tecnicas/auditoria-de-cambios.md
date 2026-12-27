@@ -9,7 +9,7 @@ fuentes:
   - "Documentación de un ERP de código abierto, mixins (seguimiento de campos): https://raw.githubusercontent.com/odoo/documentation/19.0/content/developer/reference/backend/mixins.rst"
   - "Documentación de otro ERP de código abierto, Customize Form (Track Changes): https://docs.frappe.io/erpnext/user/manual/en/customize-form"
   - "Software-de-gestion/.investigacion/columnas-tecnicas-97.md (2026-11-27)"
-aliases: [auditoría, rastro de auditoría, pista de auditoría, audit trail, audit log, registro de cambios, historial de cambios, change log, seguimiento de cambios, track changes, field tracking]
+aliases: [auditoría, rastro de auditoría, pista de auditoría, audit trail, registro de cambios, historial de cambios, change log, seguimiento de cambios, track changes, field tracking]
 creado: 2026-11-27
 revisado: 2026-11-27
 ---
@@ -54,4 +54,4 @@ En nómina, un sueldo cargado mal y corregido al día siguiente cambia lo que se
 - Auditar todo. Un registro de cada cambio de cada campo crece rápido y nadie lo lee; conviene elegir los campos que importan, empezando por los que mueven plata.
 - Una auditoría que se puede apagar. Si el administrador desactiva el seguimiento o borra el registro sin dejar rastro, la pista no prueba nada. Según controles sobre los sistemas, el sistema tiene que registrar también quién desactivó un control.
 - El registro en una tabla que se edita. La auditoría tiene que ser, ella misma, un registro de solo agregar.
-- Confundirla con otras trazas. La historia de los cambios al código del sistema es de [trazabilidad de cambios](../../DevOps/Repositorios/trazabilidad-de-cambios.md); de dónde viene cada dato de un análisis, de [metadatos y linaje](../../Datos/Gobierno-y-calidad/metadatos-y-linaje.md).
+- Confundirla con otras trazas. La historia de los cambios al código del sistema es de [trazabilidad de cambios](../../DevOps/Repositorios/trazabilidad-de-cambios.md); de dónde viene cada dato de un análisis, de [metadatos y linaje](../../Datos/Gobierno-y-calidad/metadatos-y-linaje.md); quién leyó un dato sin cambiarlo, de [auditoría de acceso](../../Datos/Gobierno-y-calidad/Control-y-ciclo-de-vida/auditoria-de-acceso.md).

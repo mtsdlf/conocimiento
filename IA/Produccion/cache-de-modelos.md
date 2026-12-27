@@ -82,6 +82,12 @@ seguridad una respuesta a otra pregunta. Huyen lo dice así: "If the system mist
 query as being similar to another query", la respuesta es errónea; y su calidad depende de
 "high-quality embeddings, functional vector search, and a trustworthy similarity metric".
 
+También puede entregarle a una persona la respuesta armada con datos de otra. La búsqueda se limita
+a lo guardado para el mismo usuario, o para un grupo cuyos miembros ven exactamente lo mismo
+([identidad
+delegada](../Agentes/identidad-delegada.md#documentos-índices-y-cachés-también-llevan-permisos)).
+Vale igual para la cache exacta.
+
 La evidencia sobre ese riesgo es poca y floja, pero apunta al mismo lado:
 
 - vCache (preprint sin revisión por pares, según su resumen) encuentra que los aciertos correctos e
