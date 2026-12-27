@@ -75,7 +75,7 @@ Cada una promete algo más chico de lo que el nombre sugiere.
 | Atomicidad | "either all its operations complete as a single unit or none do", y tras una caída "no partial results are visible after recovery" | Que el resultado sea el que la aplicación quería: un pedido entero mal calculado se guarda entero |
 | Consistencia | Que los datos cumplen las restricciones de integridad; si al hacer COMMIT alguna no se cumple, la transacción "is automatically rolled back" | Que se cumplan reglas que la base no conoce: si `stock` no tiene un `CHECK (stock >= 0)`, la base deja guardar −1 |
 | Aislamiento | "the effects of a transaction are not visible to concurrent transactions before it commits" | Que dos transacciones no se pisen: lo que ve cada una de las ya confirmadas depende del [nivel de aislamiento](nivel-de-aislamiento.md) |
-| Durabilidad | "once a transaction has been committed, the changes remain even after a system failure or crash" | Que los datos sobrevivan a perder el disco: eso es respaldo y réplica, requisitos al [elegir una base administrada](../Elegir-una-base/base-administrada.md) |
+| Durabilidad | "once a transaction has been committed, the changes remain even after a system failure or crash" | Que los datos sobrevivan a perder el disco: el [registro de escrituras](../Interior-del-motor/registro-de-escrituras.md) protege de caídas y no reemplaza al respaldo ni a la réplica, requisitos al [elegir una base administrada](../Elegir-una-base/base-administrada.md) |
 
 La C es la única letra que depende de quien diseña las tablas. Las reglas que la base hace cumplir
 son las que se declaran con `NOT NULL`, `UNIQUE`, claves foráneas y `CHECK`, como explica

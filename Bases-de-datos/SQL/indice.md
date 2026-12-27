@@ -27,8 +27,8 @@ recorrer la tabla entera; acelera las lecturas que filtran u ordenan por esas co
 cada escritura. EXPLAIN muestra si el motor lo usa.
 
 Funciona como el índice alfabético de un libro: para encontrar un tema no se lee el libro entero,
-se busca en una lista ordenada que dice en qué página está. Cómo está hecho por dentro (el árbol B)
-queda fuera del tema; acá importa cuándo se usa y cómo se ve.
+se busca en una lista ordenada que dice en qué página está. Cómo está hecho por dentro lo explica
+[árbol B](../Interior-del-motor/arbol-b.md); acá importa cuándo se usa y cómo se ve.
 
 ## Qué mirar primero cuando una consulta tarda
 
@@ -85,7 +85,8 @@ los tiempos y las filas reales. Algunas claves para leerlo, de la documentación
 - **`cost`** está en "arbitrary units", no en milisegundos. El primer número es el costo hasta la
   primera fila y el segundo, hasta la última. Sirve para comparar planes entre sí.
 - **`rows`** en la parte de `cost` es la estimación; en la parte de `actual`, lo que pasó. Una
-  diferencia grande entre las dos indica que el planificador estimó mal.
+  diferencia grande entre las dos indica que el planificador estimó mal; por qué pasa y cómo se
+  corrige está en [optimizador de consultas](../Interior-del-motor/optimizador-de-consultas.md).
 - **Se lee de adentro hacia afuera**: las líneas con más sangría se ejecutan primero y le pasan
   filas a la de arriba.
 - **`EXPLAIN ANALYZE` ejecuta de verdad**: "With this option, EXPLAIN actually executes the query".

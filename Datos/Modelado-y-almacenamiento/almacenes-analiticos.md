@@ -86,7 +86,8 @@ performance features such as ACID transactions, data versioning, auditing, index
 query optimization». ACID son las garantías de una base transaccional: que una escritura entre
 entera o no entre, y que dos escrituras a la vez no se pisen. DBMS es el sistema que administra la
 base. La idea es tener los datos en archivos abiertos y baratos, como en el lago, y
-encima las garantías de un warehouse.
+encima las garantías de un warehouse. Cómo se logra por dentro lo explica
+[Tablas abiertas](../../Ingenieria-de-datos/Tablas-abiertas/tablas-abiertas.md), en Ingeniería de datos.
 
 > [!IMPORTANT]
 > El paper sostiene que la arquitectura de warehouse «will wither in the coming years and be
@@ -99,5 +100,7 @@ La introducción y la sección 2 del paper de Armbrust y otros cuentan las dos g
 (el warehouse y el lago) y por qué proponen una tercera; conviene leerlo sabiendo que es un paper que
 vende una arquitectura. Para el lago, la entrada de Dixon es corta y la de Fowler suma la crítica.
 Los motores concretos, con licencia y precio, están en la ficha de
-[motores analíticos](motores-analiticos.md). En Azure, el lago y los reportes aparecen como una de
+[motores analíticos](motores-analiticos.md). Cómo se elige entre un warehouse integrado
+y un lakehouse abierto, según quién gobierna el catálogo y quién puede escribir, está en
+[warehouse o lakehouse](../../Ingenieria-de-datos/Arquitectura-de-datos/warehouse-o-lakehouse.md). En Azure, el lago y los reportes aparecen como una de
 las [arquitecturas de referencia](../../Cloud/arquitecturas-de-referencia-en-azure.md) de Cloud.

@@ -19,7 +19,7 @@ por área.
 
 Cómo se escribe y se mantiene cada nota: [Convenciones de esta base](CONVENCIONES.md) y la skill `documentar`.
 
-Para una tarea concreta (una propuesta, un precio, un canal, la competencia, un checkout, un proyecto para un cliente), abrí la entrada del tema: Marketing, Producto, Desarrollo, Emprender, UX, Estrategia competitiva, Ventas, Comercio electrónico, Software de gestión, Contabilidad, Arquitectura, IA, Gestión de proyectos y los cinco temas de Pedagogía tienen una sección «Qué leer según…» que dice qué notas leer y en qué orden.
+Para una tarea concreta (una propuesta, un precio, un canal, la competencia, un checkout, un proyecto para un cliente), abrí la entrada del tema: Marketing, Producto, Desarrollo, Emprender, UX, Estrategia competitiva, Ventas, Comercio electrónico, Software de gestión, Contabilidad, Arquitectura, Ingeniería de datos, IA, Gestión de proyectos y los cinco temas de Pedagogía tienen una sección «Qué leer según…» que dice qué notas leer y en qué orden.
 
 ## Plataforma y entrega
 
@@ -57,6 +57,8 @@ Para una tarea concreta (una propuesta, un precio, un canal, la competencia, un 
 
 - [Datos](Datos/datos.md) — el recorrido del dato hasta una decisión: modelado y almacenamiento, ingesta, gobierno y calidad
   (con privacidad en Argentina), análisis, estadística, analítica de producto y visualización, con el BI sobre el software de gestión; con rutas para aprender Data Analytics.
+- [Ingeniería de datos](Ingenieria-de-datos/ingenieria-de-datos.md) — construir y operar la plataforma que otros usan para analizar: procesamiento
+  distribuido, tablas abiertas, pipelines, eventos y arquitectura de datos, con las posiciones en conflicto y su evidencia; con Ruta.
 
 ## Idiomas
 

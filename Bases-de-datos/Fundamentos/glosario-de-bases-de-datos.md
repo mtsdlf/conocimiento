@@ -85,3 +85,24 @@ término de la primera columna.
 | Bloqueo optimista | Optimistic locking | No bloquear al leer y detectar el conflicto al escribir, por ejemplo con una columna de versión | [Concurrencia](../Transacciones/concurrencia.md) |
 | Deadlock | Deadlock | Dos transacciones que se esperan mutuamente; la base aborta una de las dos | [Concurrencia](../Transacciones/concurrencia.md) |
 | Falla de serialización | Serialization failure | El error con que la base aborta una transacción que chocó con otra en Repeatable Read o Serializable; en PostgreSQL, SQLSTATE `40001`. Se reintenta la transacción entera | [Concurrencia](../Transacciones/concurrencia.md) |
+
+## El motor por dentro
+
+Las definiciones resumen las notas de [Interior del motor](../Interior-del-motor/interior-del-motor.md). Las versiones de
+fila son el MVCC de la tabla anterior.
+
+| Término | Inglés | Qué es | Dónde vive |
+|---|---|---|---|
+| Página | Page | El bloque de tamaño fijo, con muchas filas, que la base lee y escribe entero | [Página y buffer pool](../Interior-del-motor/pagina-y-buffer-pool.md) |
+| Buffer pool | Buffer pool, shared buffers | La memoria donde el motor guarda las páginas que más usa | [Página y buffer pool](../Interior-del-motor/pagina-y-buffer-pool.md) |
+| Registro de escrituras | Write-ahead log, WAL | El archivo donde se anota cada cambio, en orden, antes de modificar las tablas | [Registro de escrituras](../Interior-del-motor/registro-de-escrituras.md) |
+| Checkpoint | Checkpoint | El momento en que las páginas modificadas bajan al disco; la recuperación arranca desde el último | [Registro de escrituras](../Interior-del-motor/registro-de-escrituras.md) |
+| Recuperación a un punto | Point-in-time recovery, PITR | Volver la base a una hora elegida con una copia base y el registro posterior | [Registro de escrituras](../Interior-del-motor/registro-de-escrituras.md) |
+| Slot de replicación | Replication slot | La marca de hasta dónde leyó un consumidor del registro; la base conserva lo que le falta | [Registro de escrituras](../Interior-del-motor/registro-de-escrituras.md) |
+| Árbol B | B-tree | El índice ordenado, hecho de páginas en niveles, que encuentra una clave leyendo unas pocas | [Árbol B](../Interior-del-motor/arbol-b.md) |
+| Árbol LSM | Log-structured merge-tree | Una estructura que junta escrituras en memoria, las baja ordenadas y las fusiona después | [Árbol LSM](../Interior-del-motor/arbol-lsm.md) |
+| Amplificación | Amplification | Cuánto más se escribe, se lee o se ocupa en disco que lo pedido | [Árbol LSM](../Interior-del-motor/arbol-lsm.md) |
+| Limpieza de versiones | Vacuum | El proceso que recupera el lugar de las versiones de fila que ya nadie puede ver | [Versiones de fila](../Interior-del-motor/versiones-de-fila.md) |
+| Optimizador | Query optimizer, planner | La parte del motor que elige el plan que estima más barato | [Optimizador de consultas](../Interior-del-motor/optimizador-de-consultas.md) |
+| Cardinalidad estimada | Cardinality estimate | Cuántas filas cree el optimizador que saldrán de cada paso | [Optimizador de consultas](../Interior-del-motor/optimizador-de-consultas.md) |
+| Ejecución vectorizada | Vectorized execution | Correr un plan con lotes de valores por columna en lugar de una fila por vez | [Ejecución vectorizada](../Interior-del-motor/ejecucion-vectorizada.md) |

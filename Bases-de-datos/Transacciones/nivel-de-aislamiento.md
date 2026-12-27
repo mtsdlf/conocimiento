@@ -67,7 +67,8 @@ isolation level in PostgreSQL".
 PostgreSQL implementa esto con versiones de las filas (MVCC): cada sentencia ve "a snapshot of data
 (a database version) as it was some time ago", y por eso "reading never blocks writing and writing
 never blocks reading". En Read Committed la foto se toma en cada sentencia; en Repeatable Read, una
-sola vez para toda la transacción.
+sola vez para toda la transacción. Dónde se guardan esas versiones y quién las limpia está en
+[versiones de fila](../Interior-del-motor/versiones-de-fila.md).
 
 El nivel se cambia por transacción:
 

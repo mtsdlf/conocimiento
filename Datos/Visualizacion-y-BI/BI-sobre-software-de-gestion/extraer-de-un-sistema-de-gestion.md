@@ -83,7 +83,7 @@ La regla (lectura de esta base): extraer por fecha de modificación, nunca por f
 
 ## Cada cuánto hay que extraer
 
-Fowler sostiene que «many reporting needs work perfectly well with yesterday's data». En un BI de gestión suele ser cierto: el margen del mes o la antigüedad de saldos no cambian de decisión por unas horas (lectura de esta base). La copia de cambios en flujo se justifica cuando una decisión depende de lo que pasó hace minutos, o cuando la carga completa ya tarda demasiado y el origen no tiene una fecha de modificación confiable ([ingesta](../../Ingesta-y-transformacion/ingesta.md#la-latencia-que-hace-falta-decide)).
+Fowler sostiene que «many reporting needs work perfectly well with yesterday's data». En un BI de gestión suele ser cierto: el margen del mes o la antigüedad de saldos no cambian de decisión por unas horas (lectura de esta base). Si hacen falta datos de hace minutos, suele alcanzar una carga incremental frecuente. La copia de cambios se justifica cuando importan los borrados, o cuando la carga completa ya tarda demasiado y el origen no tiene una fecha de modificación confiable ([ingesta](../../Ingesta-y-transformacion/ingesta.md#la-latencia-que-hace-falta-decide)).
 
 ## Cómo falla la extracción
 

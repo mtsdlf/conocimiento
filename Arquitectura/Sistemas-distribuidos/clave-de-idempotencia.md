@@ -44,7 +44,9 @@ borrador sugiere 400 si falta una clave obligatoria, 422 si se reutiliza con otr
 el primer request sigue en curso.
 
 Si el efecto vive en la misma base, la clave se guarda en la misma transacción. Si se guarda
-después, una caída en el medio deja el efecto hecho y la clave sin registrar.
+después, una caída en el medio deja el efecto hecho y la clave sin registrar. La clave se busca en el
+nodo que acepta la escritura: una [réplica atrasada](replicacion.md) puede no tenerla todavía, y el
+reintento repetiría el efecto (lectura de la base).
 
 ## Dos POST con la misma clave
 

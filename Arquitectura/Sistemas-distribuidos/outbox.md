@@ -36,7 +36,7 @@ El relay se arma de dos formas, según Richardson:
 | **Polling publisher** | consulta la tabla cada tanto y publica las filas nuevas | carga de consultas sobre la base y algo de demora |
 | **Transaction log tailing** | lee el log de transacciones de la base con captura de cambios (CDC) | una pieza más que operar, atada al motor de base |
 
-La columna de costos es inferencia de esta base. Morling describe la segunda: el log de la base se lee con CDC y el ID del agregado (el pedido) va como clave de partición, para que los eventos de un mismo pedido lleguen en orden. AWS da como ejemplo los streams de cambios de una base NoSQL. Qué herramienta implementa cada variante es dato de la capa operativa.
+La columna de costos es inferencia de esta base. Morling describe la segunda: el log de la base se lee con CDC y el ID del agregado (el pedido) va como clave de partición, para que los eventos de un mismo pedido lleguen en orden. AWS da como ejemplo los streams de cambios de una base NoSQL. Cómo funciona esa lectura del log, qué le exige a la base y cuándo capturar las tablas en lugar de un outbox está en [captura de cambios](../../Ingenieria-de-datos/Eventos/captura-de-cambios.md). Qué herramienta implementa cada variante es dato de la capa operativa.
 
 ## Al menos una vez, y por eso consumidores idempotentes
 

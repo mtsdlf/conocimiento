@@ -13,6 +13,11 @@ fuentes:
   - "DuckDB, FAQ: https://duckdb.org/faq.html"
   - "PostgreSQL, About y License: https://www.postgresql.org/about/ y https://www.postgresql.org/about/licence/"
   - "ClickHouse, pricing: https://clickhouse.com/pricing; repo: https://github.com/ClickHouse/ClickHouse"
+  - "Snowflake, Understanding compute cost, fragmentos; leído el 2026-12-26: https://docs.snowflake.com/en/user-guide/cost-understanding-compute"
+  - "AWS, Amazon Athena pricing, fragmentos; leído el 2026-12-26: https://aws.amazon.com/athena/pricing/"
+  - "Google Cloud, BigQuery, control de costos, fragmentos; leído el 2026-12-26: https://docs.cloud.google.com/bigquery/docs/best-practices-costs"
+  - "AWS Price List, transferencia desde us-east-1, publicada el 2026-12-16: https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSDataTransfer/current/us-east-1/index.json"
+  - "AWS, Free data transfer out to internet when moving out of AWS: https://aws.amazon.com/blogs/aws/free-data-transfer-out-to-internet-when-moving-out-of-aws/"
   - "Datos/.investigacion/modelado-e-ingesta.md (sección 6)"
 aliases: [warehouses en la nube, precios de data warehouse]
 creado: 2026-11-27
@@ -27,7 +32,9 @@ warehouses en la nube a los motores gratis que corren en una sola máquina, leí
 Implementan los [almacenes analíticos](almacenes-analiticos.md). Los warehouses en la nube guardan
 por columnas, como explica [OLTP y OLAP](oltp-y-olap.md); PostgreSQL, en cambio, guarda por filas
 (lectura de la base). Si un negocio chico necesita uno está en
-[modelado y almacenamiento](modelado-y-almacenamiento.md).
+[modelado y almacenamiento](modelado-y-almacenamiento.md). Cómo ejecuta cada motor, qué hace si algo
+falla y sus valores por defecto están en la ficha de
+[motores de procesamiento](../../Ingenieria-de-datos/Procesamiento/motores-de-procesamiento.md).
 
 Copiado de la página de precios o de licencia de cada proveedor el 2026-11-27. Son precios de lista
 en USD, en la región US East salvo que se diga otra; cambian por región y por contrato, y la región
@@ -45,6 +52,24 @@ de Sudamérica no se buscó.
 
 El PDF de Snowflake no muestra la fecha de vigencia de la versión en USD; según el buscador, la
 versión en EUR dice «Pricing Updated: January 5, 2026».
+
+## Mínimos de cobro y egreso
+
+Leído el 2026-12-26, después que el resto de la ficha. Cómo cambian la cuenta está en
+[costo de una plataforma](../../Ingenieria-de-datos/Arquitectura-de-datos/costo-de-una-plataforma.md).
+
+| Qué | Regla | Fuente |
+|---|---|---|
+| Snowflake, cómputo | por segundo, «with a 60-second (1-minute) minimum» en cada arranque | [doc](https://docs.snowflake.com/en/user-guide/cost-understanding-compute) |
+| Athena (consultas SQL de AWS sobre archivos), por bytes leídos | mínimo de 10 MB por consulta | [precios](https://aws.amazon.com/athena/pricing/) |
+| BigQuery, `LIMIT` | en tablas sin agrupar por clave (*non-clustered*), «won't reduce compute costs» | [doc](https://docs.cloud.google.com/bigquery/docs/best-practices-costs) |
+| AWS, salida a internet desde us-east-1 | 0,090 por GB los primeros 10 TB del mes y 0,085 los 40 TB siguientes, después del tramo gratuito | [lista de precios](https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSDataTransfer/current/us-east-1/index.json) |
+
+Con esos precios, mandar 50 TB a internet sale unos 4.400 USD, sin contar el tramo gratuito (cuenta
+propia, con TB de 1.024 GB). AWS ofrece no cobrarlo a quien se va, con pedido previo y
+[condiciones](https://aws.amazon.com/blogs/aws/free-data-transfer-out-to-internet-when-moving-out-of-aws/).
+Cuánto pesa en la decisión está en
+[warehouse o lakehouse](../../Ingenieria-de-datos/Arquitectura-de-datos/warehouse-o-lakehouse.md).
 
 ## Motores gratis para empezar
 

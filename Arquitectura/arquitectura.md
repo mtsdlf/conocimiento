@@ -62,6 +62,7 @@ flowchart LR
   servicios, microservicios) y cómo se elige entre ellas.
 - [Sistemas distribuidos](Sistemas-distribuidos/sistemas-distribuidos.md) — los patrones para cuando
   el sistema se reparte entre servicios que se llaman por la red: fallas, consistencia y bordes.
+  También cubre los datos que viven en varias copias y nodos.
 - [Decisiones](Decisiones/decisiones.md) — cómo se decide, se registra y se dibuja una arquitectura,
   empezando por lo más simple.
 - [Fundamentos](Fundamentos/fundamentos-de-arquitectura.md) — las escuelas, lo que pierde peso y por
@@ -99,6 +100,9 @@ Cada patrón vive en la vertical de su problema; esta tabla los junta.
 | Una operación toca varios servicios con base propia | Saga | [Saga](Sistemas-distribuidos/saga.md) |
 | Un reintento no debe repetir el efecto | Clave de idempotencia | [Clave de idempotencia](Sistemas-distribuidos/clave-de-idempotencia.md) |
 | Guardar un cambio y publicar su evento sin perder ninguno | Outbox | [Outbox](Sistemas-distribuidos/outbox.md) |
+| La base tiene que seguir si cae un nodo, o repartir lecturas | Replicación | [Replicación](Sistemas-distribuidos/replicacion.md) |
+| Los datos o las escrituras no entran en una máquina | Particionado (sharding) | [Particionado](Sistemas-distribuidos/particionado.md) |
+| Un líder viejo sigue escribiendo después de perder el mando | Permiso con vencimiento y número creciente (fencing) | [Consistencia y consenso](Sistemas-distribuidos/consistencia-y-consenso.md) |
 | Lecturas y escrituras con necesidades muy distintas | CQRS | [CQRS](Sistemas-distribuidos/cqrs.md) |
 | Varios clientes (web, móvil) frente a muchos servicios | API gateway y BFF | [API gateway y BFF](Sistemas-distribuidos/api-gateway-y-bff.md) |
 | En qué capa va cada API | API-led connectivity | [API-led connectivity](Sistemas-distribuidos/api-led-connectivity.md) |

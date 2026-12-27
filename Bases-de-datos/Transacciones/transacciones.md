@@ -58,6 +58,8 @@ encontró 22 ataques críticos, como corromper el inventario o gastar de más un
 transacciones. La salida para el stock es escribir de forma que la base haga la comprobación (una
 actualización condicional o un bloqueo explícito), como explica [concurrencia](concurrencia.md).
 
+Con qué cumple el motor estas promesas está en [Interior del motor](../Interior-del-motor/interior-del-motor.md).
+
 ## Qué hay adentro de Transacciones
 
 Se leen en este orden: primero qué es una transacción, después qué ve de las otras y al final

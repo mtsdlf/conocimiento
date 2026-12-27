@@ -2,7 +2,7 @@
 resumen: >-
   Sistemas distribuidos es la parte de la arquitectura que se ocupa de lo que aparece cuando el sistema
   se reparte entre procesos que se llaman por la red: fallas parciales, datos repartidos en varias
-  bases y bordes frente a muchos clientes. Cada uno de esos problemas tiene sus patrones.
+  bases, copias y nodos, y bordes frente a muchos clientes. Cada uno de esos problemas tiene sus patrones.
 estado: vigente
 estabilidad: estable
 fuentes:
@@ -19,9 +19,9 @@ revisado: 2026-11-27
 
 # Sistemas distribuidos
 
-Sistemas distribuidos es la parte de la arquitectura que se ocupa de lo que aparece cuando el sistema se reparte entre procesos que se llaman por la red: fallas parciales, datos repartidos en varias bases y bordes frente a muchos clientes. Cada uno de esos problemas tiene sus patrones.
+Sistemas distribuidos es la parte de la arquitectura que se ocupa de lo que aparece cuando el sistema se reparte entre procesos que se llaman por la red: fallas parciales, datos repartidos en varias bases, copias y nodos, y bordes frente a muchos clientes. Cada uno de esos problemas tiene sus patrones.
 
-La vertical empieza donde un [estilo](../Estilos/estilos.md) reparte el sistema: [service-based](../Estilos/service-based.md), [event-driven](../Estilos/event-driven.md) o [microservicios](../Estilos/microservicios.md). Un [monolito modular](../Estilos/monolito-modular.md) no necesita casi nada de lo que sigue, y esa es una de las razones del tema para empezar por él. Qué servicios de nube transportan los mensajes está en [Mensajería](../../Cloud/Mensajeria/mensajeria.md), en Cloud, y cómo se mira un sistema repartido en producción, en [Observabilidad](../../DevOps/Operacion/observabilidad.md), en DevOps.
+La vertical empieza donde un [estilo](../Estilos/estilos.md) reparte el sistema: [service-based](../Estilos/service-based.md), [event-driven](../Estilos/event-driven.md) o [microservicios](../Estilos/microservicios.md). Un [monolito modular](../Estilos/monolito-modular.md) no necesita casi nada de lo que sigue, y esa es una de las razones del tema para empezar por él; sí necesita entender la [replicación](replicacion.md) en cuanto su base tiene una réplica. Qué servicios de nube transportan los mensajes está en [Mensajería](../../Cloud/Mensajeria/mensajeria.md), en Cloud, y cómo se mira un sistema repartido en producción, en [Observabilidad](../../DevOps/Operacion/observabilidad.md), en DevOps.
 
 ## Los tres costos de distribuir
 
@@ -30,6 +30,8 @@ Fowler resume en tres los costos de partir un sistema en servicios: la distribuc
 **Fallas parciales.** En un proceso, una función responde o tira una excepción. Por la red, una dependencia puede tardar, fallar a medias o no contestar, y esa falla se propaga a quien la llama. El [circuit breaker](circuit-breaker.md) deja de llamar a una dependencia que viene fallando; la [degradación controlada](degradacion-controlada.md) decide qué se responde mientras tanto.
 
 **Datos repartidos.** Cuando cada servicio tiene su base, una operación que toca varios no cabe en una transacción. La [saga](saga.md) la parte en transacciones locales con compensaciones; el [outbox](outbox.md) garantiza que cada paso publique su evento si y solo si confirmó su cambio; la [clave de idempotencia](clave-de-idempotencia.md) hace seguro el reintento, y [CQRS](cqrs.md) separa el modelo que escribe del que lee cuando las dos necesidades divergen.
+
+**Datos en varias copias y nodos.** Una misma base también se reparte. La [replicación](replicacion.md) copia los datos para sobrevivir a una caída o repartir lecturas; el [particionado](particionado.md) los divide cuando no entran o no se escriben en una sola máquina. Con copias aparecen tres preguntas. Qué puede devolver una lectura y quién manda cuando un nodo no contesta se responde en [consistencia y consenso](consistencia-y-consenso.md); qué escritura fue antes, en [orden y relojes](orden-y-relojes.md).
 
 **Bordes.** Muchos clientes frente a muchos servicios necesitan una puerta: el [API gateway y el BFF](api-gateway-y-bff.md). [API-led connectivity](api-led-connectivity.md) dice en qué capa va cada API, y [multi-tenancy](multi-tenancy.md), cómo se sirve a varios clientes desde una instancia sin mezclar sus datos.
 
@@ -63,6 +65,10 @@ Cada patrón de esta vertical es una pieza más que construir, probar y operar. 
 - [Outbox](outbox.md) — guardar el cambio y su evento en la misma transacción para no perder ni inventar eventos.
 - [Clave de idempotencia](clave-de-idempotencia.md) — un identificador que hace seguro reintentar una operación sin repetir el efecto.
 - [CQRS](cqrs.md) — modelos separados para escribir y para leer, con event sourcing como variante.
+- [Replicación](replicacion.md) — copias de los mismos datos con un líder, varios o ninguno; atraso y promoción.
+- [Particionado](particionado.md) — repartir los datos por clave entre nodos, qué consultas se encarecen y qué pasa con una clave caliente.
+- [Consistencia y consenso](consistencia-y-consenso.md) — qué puede ver un lector, CAP, Raft, y cómo frenar a un líder viejo con permisos que vencen y números crecientes.
+- [Orden y relojes](orden-y-relojes.md) — por qué la hora no alcanza para ordenar, y con qué se ordena.
 - [API gateway y BFF](api-gateway-y-bff.md) — la puerta única delante de los servicios y el backend dedicado a cada experiencia.
 - [API-led connectivity](api-led-connectivity.md) — las APIs en tres capas: System, Process y Experience.
 - [Multi-tenancy](multi-tenancy.md) — servir a varios clientes desde una instancia, con pool, bridge o silo.

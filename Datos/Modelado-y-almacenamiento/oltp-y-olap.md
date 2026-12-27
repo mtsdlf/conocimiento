@@ -73,7 +73,9 @@ analíticas.
 Para la consulta de ventas por mes, guardar por columnas significa leer dos columnas de veinte. Las
 columnas, además, se comprimen bien porque repiten valores (lectura de la base). Qué almacenes funcionan así está en
 [almacenes analíticos](almacenes-analiticos.md), y los motores concretos en la ficha de
-[motores analíticos](motores-analiticos.md).
+[motores analíticos](motores-analiticos.md). Por qué se lee de a páginas lo cuenta
+[página y buffer pool](../../Bases-de-datos/Interior-del-motor/pagina-y-buffer-pool.md), y cómo se procesan
+esas columnas una vez leídas, [ejecución vectorizada](../../Bases-de-datos/Interior-del-motor/ejecucion-vectorizada.md).
 
 ## Dónde se lee la versión larga
 

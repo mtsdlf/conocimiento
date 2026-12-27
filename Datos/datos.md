@@ -60,7 +60,8 @@ flowchart LR
   VB -->|deja ver qué dato falta y vuelve a| MA
 ```
 
-Las verticales de ingeniería, escritas como panorama:
+Las verticales de ingeniería, escritas como panorama (cómo se construye y se opera la plataforma por
+dentro está en [Ingeniería de datos](../Ingenieria-de-datos/ingenieria-de-datos.md)):
 
 - [Modelado y almacenamiento](Modelado-y-almacenamiento/modelado-y-almacenamiento.md) — cómo se guarda el dato: la base de la aplicación contra la base para analizar, el modelo relacional, el modelado dimensional, los almacenes analíticos y la tabla de eventos.
 - [Ingesta y transformación](Ingesta-y-transformacion/ingesta-y-transformacion.md) — cómo viaja el dato de los sistemas donde nace al almacén: ingesta, ETL y ELT, orquestación.

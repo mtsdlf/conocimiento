@@ -39,7 +39,7 @@ data».
 
 | Rol | Qué hace, según su fuente | Tramo del recorrido (construcción de la base) |
 |---|---|---|
-| Ingeniero de datos | «build systems to collect and process data»; arma «the foundation for all data work» (dbt Labs) | generar, ingerir y almacenar: [Modelado y almacenamiento](../Modelado-y-almacenamiento/modelado-y-almacenamiento.md) e [Ingesta y transformación](../Ingesta-y-transformacion/ingesta-y-transformacion.md) |
+| Ingeniero de datos | «build systems to collect and process data»; arma «the foundation for all data work» (dbt Labs) | generar, ingerir y almacenar: [Modelado y almacenamiento](../Modelado-y-almacenamiento/modelado-y-almacenamiento.md) e [Ingesta y transformación](../Ingesta-y-transformacion/ingesta-y-transformacion.md); cómo se construye y se opera, en [Ingeniería de datos](../../Ingenieria-de-datos/ingenieria-de-datos.md) |
 | Analytics engineer | «provide clean data sets to users»; pasa el tiempo «transforming, testing, deploying, and documenting data» (dbt Labs) | transformar y modelar hasta la tabla limpia; la [capa semántica](../Visualizacion-y-BI/capa-semantica.md) |
 | Analista de datos | «transform raw data into business insights»: problemas de negocio, tendencias, reportes (dbt Labs) | servir: [Análisis](../Analisis/analisis.md), [Analítica de producto](../Analitica-de-producto/analitica-de-producto.md) |
 | Analista BI | «deliver actionable insights by working with available data and applying domain expertise»; prepara, modela, visualiza y asegura en una herramienta de BI (Microsoft) | servir: [Visualización y BI](../Visualizacion-y-BI/visualizacion-y-bi.md) |
