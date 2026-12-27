@@ -103,7 +103,7 @@ que puede atrapar una prueba unitaria o de integración conviene atraparlo ahí.
 ## Volver atrás, y cuándo no alcanza con mover el puntero
 
 Volver a la versión anterior corta el daño mientras se busca la causa. Breck y otros recomiendan practicarlo cuando no
-hay emergencia. Antes de contar con eso, comprobá cuatro condiciones (lectura de la base):
+hay emergencia. Antes de contar con eso, comprobá cinco condiciones (lectura de la base):
 
 1. **La versión anterior todavía se puede alimentar.** Si se quitó una columna que la 12 usa, la 12 vuelve y recibe
    vacíos. No borres una variable hasta que ninguna versión a la que podrías volver la necesite.
@@ -111,6 +111,8 @@ hay emergencia. Antes de contar con eso, comprobá cuatro condiciones (lectura d
 3. **La causa está en el modelo.** Si lo que se rompió es una tabla, la 12 recibe los mismos datos malos.
 4. **Lo ya decidido se trata aparte.** Los puntajes de anoche siguen publicados hasta que se recalculen, y los
    créditos rechazados no se deshacen solos.
+5. **La versión no se retiró por un pedido de borrado.** Volver a ella trae de vuelta a la persona que se sacó del
+   entrenamiento ([retención y borrado](../../Datos/Gobierno-y-calidad/Control-y-ciclo-de-vida/retencion-y-borrado.md)).
 
 Si ninguna versión sirve, queda la respuesta de reserva que se define en [modos de predicción](modos-de-prediccion.md).
 

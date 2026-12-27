@@ -24,6 +24,10 @@ preguntas:
   - "El tablero de ventas no da lo mismo que el balance: ¿por dónde busco la diferencia?"
   - "Un grupo con dos empresas, una que factura en pesos y otra en dólares, quiere un tablero consolidado: ¿qué hago con las ventas entre ellas y con los tipos de cambio?"
   - "¿Cómo muestro la evolución de las ventas de cuatro años en la Argentina sin que la inflación la distorsione?"
+  - "¿Cómo borro a una persona de todas las copias?"
+  - "¿Quién vio este dato y para qué?"
+  - "Saqué el nombre y el email: ¿ya es anónimo?"
+  - "¿Cómo doy acceso a una tabla con datos personales sin mostrar todo?"
 aprobado: 2026-11-27
 ---
 
@@ -131,3 +135,31 @@ otras fuentes, convertir empresas y monedas y conciliarlos con el sistema y el b
 - Lo de la Argentina va en una nota aparte (`bi-de-gestion-en-argentina`), que enlaza a
   Contabilidad para la norma en lugar de repetirla.
 - Los informes de la investigación están en `.investigacion/bi-gestion-*.md`.
+
+## Ampliación: control y ciclo de vida del dato
+
+Tercera parte del pedido del 2026-12-26 de documentar de manera agnóstica las verticales de datos e
+IA. Gobierno y calidad ya decía quién responde por un dato y qué pide la ley; faltaba cómo se hace
+cumplir sobre los sistemas. Va como subcarpeta de Gobierno y calidad, porque sus notas se enlazan
+entre sí y las lee quien construye u opera la plataforma.
+
+```
+Gobierno-y-calidad/Control-y-ciclo-de-vida/
+  clasificacion-y-finalidad    qué dato es, para qué se juntó y para qué se puede usar
+  control-de-acceso-a-datos    permisos por tabla, fila, columna y finalidad, y por dónde se escapan
+  auditoria-de-acceso          quién vio qué dato, con un registro que sirva como prueba
+  retencion-y-borrado          plazos, y borrar a una persona de todas las copias
+  restaurar-sin-resucitar-borrados  reaplicar las supresiones después de restaurar un respaldo
+  anonimizacion                seudonimizar, agregar y agregar ruido: qué protege cada cosa
+  ficha: herramientas-de-gobierno-de-datos
+```
+
+Preguntas que suma: ¿cómo borro a una persona de todas las copias?; ¿quién vio este dato y para qué?;
+saqué el nombre y el email, ¿ya es anónimo?; ¿cómo doy acceso a una tabla con datos personales sin
+mostrar todo?
+
+Límites: la propiedad de un conjunto de datos sigue en `gobierno-y-calidad.md`; la ley argentina, en
+`privacidad-de-datos-personales.md`; permisos de un agente en nombre de su usuario, en
+`IA/Agentes/identidad-delegada.md`; el borrado dentro de una tabla abierta, en
+`Ingenieria-de-datos/Tablas-abiertas/`; los permisos funcionales de un sistema de gestión, en
+`Software-de-gestion/Columnas-tecnicas/`.

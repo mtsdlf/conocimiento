@@ -47,14 +47,15 @@ Puede ser la misma persona, y en un negocio de cinco personas casi siempre lo es
 > [!NOTE]
 > Sin fuente todavía: los roles de dueño y cuidador no se verificaron en una fuente primaria. La tabla y el criterio de proporcionalidad son una propuesta de la base.
 
-## Cómo se reparten las cuatro piezas
+## Cómo se reparten las cinco piezas
 
-Las cuatro piezas de la vertical contestan cuatro preguntas que aparecen en ese orden cuando un número no cierra:
+Las cinco piezas de la vertical contestan cinco preguntas. Las tres primeras aparecen en ese orden cuando un número no cierra; las otras dos, cuando el dato es de una persona:
 
 1. ¿El dato está bien? Es la [calidad de datos](calidad-de-datos.md): completo, único, consistente, a tiempo, válido y exacto, cada cosa comprobable con una consulta.
 2. ¿De dónde salió? Son los [metadatos y el linaje](metadatos-y-linaje.md): qué significa cada columna, quién la mantiene y por qué pasos pasó antes de llegar al tablero.
 3. ¿Cuál de los registros es el bueno? Son los [datos maestros](datos-maestros.md): un cliente o un producto tiene un solo registro que vale en todos los sistemas.
 4. ¿Lo puedo guardar y usar? Es la [privacidad de los datos personales](privacidad-de-datos-personales.md): en Argentina, la Ley 25.326.
+5. ¿Cómo se hace cumplir en los sistemas? Es el [control y ciclo de vida del dato](Control-y-ciclo-de-vida/control-y-ciclo-de-vida.md): permisos, registros de lectura y borrado.
 
 La calidad y la privacidad se tocan en un punto: la ley pide que los datos personales sean «ciertos, adecuados, pertinentes y no excesivos» (art. 4), o sea que la exactitud y la minimización son también obligaciones legales. Los datos maestros dependen del gobierno de manera directa: unir dos registros de un cliente exige que alguien decida cuál manda.
 
@@ -70,3 +71,4 @@ El error opuesto es dejar que cada planilla tenga su propia versión de «client
 - [Metadatos y linaje](metadatos-y-linaje.md) — el diccionario de datos, el catálogo y el camino que siguió cada número.
 - [Datos maestros](datos-maestros.md) — un registro que vale por cliente y por producto, y cómo se encuentran los duplicados.
 - [Privacidad de datos personales](privacidad-de-datos-personales.md) — lo que la Ley 25.326 pide a quien guarda datos de clientes en Argentina; ley, para revisar con un abogado.
+- [Control y ciclo de vida del dato](Control-y-ciclo-de-vida/control-y-ciclo-de-vida.md) — cómo se hacen cumplir esas reglas en los sistemas: clasificar, limitar quién lee, registrar quién leyó, borrar y anonimizar.

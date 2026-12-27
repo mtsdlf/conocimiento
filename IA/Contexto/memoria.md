@@ -97,7 +97,8 @@ documentación de la herramienta de memoria de Anthropic nombra cuatro riesgos:
 - **Rutas**: validar que el modelo no salga del directorio de memorias, por ejemplo con
   `/memories/../../secrets.env`.
 - **Tamaño**: limitar cuánto puede crecer cada archivo.
-- **Vencimiento**: borrar memorias viejas que ya no valen.
+- **Vencimiento**: borrar memorias viejas que ya no valen. Si alguien pide que se borren sus datos, la memoria es
+  una de las copias que recorre [retención y borrado](../../Datos/Gobierno-y-calidad/Control-y-ciclo-de-vida/retencion-y-borrado.md).
 - **Datos sensibles**: el modelo "usually refuses" a guardarlos, pero si hace falta una garantía,
   la validación va en el código.
 

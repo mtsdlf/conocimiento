@@ -15,6 +15,8 @@ fuentes:
   - "RG ARCA 5616/2024, Boletín Oficial: https://www.boletinoficial.gob.ar/detalleAviso/primera/318374/20250624 (leído a través de un resumen)"
   - "RG (CA) 11/2020, texto ordenado del SIRTAC: https://www.argentina.gob.ar/normativa/nacional/norma-341186/texto (leído a través de un resumen)"
   - "Ley 25.326, texto original: https://www.argentina.gob.ar/normativa/nacional/ley-25326-64790/texto (leído a través de un resumen)"
+  - "Bruchou & Funes de Rioja, Aumento sustancial de las multas (22-12-2026): https://bruchoufunes.com/aumento-sustancial-de-las-multas-por-infracciones-a-la-ley-de-proteccion-de-datos-personales/"
+  - "Palabras del Derecho, sanción del Presupuesto 2027 (23-12-2026): https://www.palabrasdelderecho.com.ar/articulo/7189/El-Congreso-sanciono-el-Presupuesto-2027-con-un-acuerdo-universitario-de-$9,3-billones-y-superavit-financiero-proyectado"
   - "Comercio-electronico/.investigacion/operaciones-canales-y-normativa.md"
 aliases: [botón de arrepentimiento, botón de baja, Disposición 954/2025, Res. 424/2020, art. 1110 CCyC, Ley 24.240, Ley de Defensa del Consumidor, SIRTAC, Ley 25.326, factura electrónica ARCA]
 creado: 2026-11-22
@@ -110,8 +112,11 @@ Texto original: sancionada el 4/10/2000, promulgada en parte el 30/10/2000 y pub
 | 14 | Derecho de acceso, con respuesta en 10 días corridos |
 | 16 | Rectificación o supresión en 5 días hábiles |
 | 21 | Registro de archivos de datos |
-| 31 | Sanciones; las multas del texto original (de $1.000 a $100.000) no están actualizadas |
+| 31 | Sanciones; las multas del texto original (de $1.000 a $100.000) no están actualizadas; hay un aumento sancionado, pendiente de publicación (ver el aviso) |
 
-Lo que la misma ley limita al juntar datos de competidores está en [ley argentina y competidores](../../Estrategia-competitiva/Analisis-de-competidores/ley-argentina-y-competidores.md). Lo que puede hacer con estos datos quien opera la tienda para el comercio, y las multas vigentes de la AAIP, está en [tratamiento de datos por cuenta de otro](../../Emprender/Legal-e-impuestos/tratamiento-de-datos-por-cuenta-de-otro.md).
+> [!WARNING] Multas, al 2026-12-26.
+> Hay un aumento grande sancionado, pendiente de publicación: el [detalle](../../Emprender/Legal-e-impuestos/tratamiento-de-datos-por-cuenta-de-otro.md#quién-controla-y-qué-arriesga). Mientras tanto, la última escala publicada que se encontró es la de la Res. AAIP 126/2024, con tope de $ 100.000.
 
-> [!NOTE] Sin fuente todavía: las modificaciones de la Ley 25.326. La autoridad de control (la AAIP), la escala de multas vigente (Res. AAIP 126/2024) y los proyectos de reemplazo están en [tratamiento de datos por cuenta de otro](../../Emprender/Legal-e-impuestos/tratamiento-de-datos-por-cuenta-de-otro.md#quién-controla-y-qué-arriesga).
+Lo que la misma ley limita al juntar datos de competidores está en [ley argentina y competidores](../../Estrategia-competitiva/Analisis-de-competidores/ley-argentina-y-competidores.md). Lo que puede hacer con estos datos quien opera la tienda para el comercio, y la escala de multas de la Res. AAIP 126/2024, está en [tratamiento de datos por cuenta de otro](../../Emprender/Legal-e-impuestos/tratamiento-de-datos-por-cuenta-de-otro.md).
+
+> [!NOTE] Sin fuente todavía: las modificaciones de la Ley 25.326. La autoridad de control (la AAIP), la escala de multas de la Res. AAIP 126/2024 y los proyectos de reemplazo están en [tratamiento de datos por cuenta de otro](../../Emprender/Legal-e-impuestos/tratamiento-de-datos-por-cuenta-de-otro.md#quién-controla-y-qué-arriesga).

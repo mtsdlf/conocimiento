@@ -93,11 +93,12 @@ fijar los datos:
 
 1. **Copiar el conjunto de entrenamiento** a un lugar que no se modifica y anotar su huella. Ocupa espacio y crea
    otra copia de datos personales, con sus [plazos de
-   borrado](../../Datos/Gobierno-y-calidad/privacidad-de-datos-personales.md).
+   borrado](../../Datos/Gobierno-y-calidad/Control-y-ciclo-de-vida/retencion-y-borrado.md).
 2. **Apuntar a una versión de la tabla**, si el [formato](../../Ingenieria-de-datos/Tablas-abiertas/formato-de-tabla.md)
    las guarda. Las versiones se vencen: la documentación de Iceberg recomienda expirarlas con regularidad. Hay que
    etiquetar esa versión para que el
-   [mantenimiento](../../Ingenieria-de-datos/Tablas-abiertas/mantenimiento-de-tablas.md) no la borre.
+   [mantenimiento](../../Ingenieria-de-datos/Tablas-abiertas/mantenimiento-de-tablas.md) no la borre, con
+   vencimiento y anotada en el inventario de copias: la etiqueta también retiene a quien pidió que lo borren.
 
 Si un pedido de borrado obliga a quitar a alguien de esos datos, el modelo ya no se podrá rehacer idéntico. Queda la
 trazabilidad (lectura de la base).

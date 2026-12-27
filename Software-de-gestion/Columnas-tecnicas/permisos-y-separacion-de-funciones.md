@@ -11,7 +11,7 @@ fuentes:
   - "Documentación de un ERP de un proveedor grande, Identify and resolve conflicts in segregation of duties (según resumen): https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/fin-ops/sysadmin/identify-resolve-conflicts-segregation-duties"
   - "Soh, Sia y Tay-Yap (2000), Enterprise resource planning: cultural fits and misfits: is ERP a universal solution?, CACM 43(4):47-51 (según extractos; la página dio 403): https://cacm.acm.org/research/enterprise-resource-planning-cultural-fits-and-misfits"
   - "Software-de-gestion/.investigacion/columnas-tecnicas-97.md y columnas-tecnicas-complemento.md (2026-11-27)"
-aliases: [permisos, roles, perfiles de acceso, control de acceso, access control, RBAC, permisos por rol, permisos por registro, record rules, row-level security, separación de funciones, segregation of duties, SoD, incompatibilidades]
+aliases: [permisos, roles, perfiles de acceso, control de acceso, access control, permisos por rol, permisos por registro, record rules, separación de funciones, segregation of duties, SoD, incompatibilidades]
 creado: 2026-11-27
 revisado: 2026-11-27
 ---
@@ -46,7 +46,7 @@ La nota de separación de funciones agrega dos exigencias: negar la combinación
 
 ## Lo que no es esta columna
 
-Hay otras dos capas de permisos que se confunden con esta. Quién puede cambiar el software y desplegarlo es separación de funciones en el desarrollo, y está en [trazabilidad de cambios](../../DevOps/Repositorios/trazabilidad-de-cambios.md). Quién accede a los recursos de la nube donde corre el sistema es [identidad y acceso](../../Cloud/Gobernanza-e-identidad/identidad-y-acceso-en-azure.md). Las dos protegen la plataforma; esta columna protege las operaciones del negocio.
+Hay otras tres capas de permisos que se confunden con esta. Quién puede cambiar el software y desplegarlo es separación de funciones en el desarrollo, y está en [trazabilidad de cambios](../../DevOps/Repositorios/trazabilidad-de-cambios.md). Quién accede a los recursos de la nube donde corre el sistema es [identidad y acceso](../../Cloud/Gobernanza-e-identidad/identidad-y-acceso-en-azure.md). Quién lee los datos por SQL o desde un tablero, sin pasar por las pantallas del sistema, es [control de acceso a datos](../../Datos/Gobierno-y-calidad/Control-y-ciclo-de-vida/control-de-acceso-a-datos.md). Las dos primeras protegen la plataforma y la tercera, los datos; esta columna protege las operaciones del negocio.
 
 ## Cómo fallan los permisos
 

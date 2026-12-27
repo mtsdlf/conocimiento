@@ -89,7 +89,7 @@ Para un primer modelo, el mínimo razonable es más corto (criterio de la base):
 2. Una compuerta automática lo compara con el que está y con una línea base.
 3. Volver a la versión anterior lleva minutos y ya se probó.
 4. Hay una respuesta definida para cuando el modelo no contesta.
-5. Se registran las variables usadas y el puntaje de cada predicción. Ese registro puede tener datos personales: definí quién accede, cuándo se borra y qué se omite ([privacidad](../../Datos/Gobierno-y-calidad/privacidad-de-datos-personales.md)).
+5. Se registran las variables usadas y el puntaje de cada predicción. Ese registro puede tener datos personales: definí quién accede, cuándo se borra y qué se omite ([retención y borrado](../../Datos/Gobierno-y-calidad/Control-y-ciclo-de-vida/retencion-y-borrado.md), y la ley en [privacidad](../../Datos/Gobierno-y-calidad/privacidad-de-datos-personales.md)).
 6. Está escrito cuándo llega la etiqueta y quién mira el resultado.
 
 ## Qué nota abrir según lo que pasó
