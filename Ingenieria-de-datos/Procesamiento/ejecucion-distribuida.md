@@ -3,7 +3,7 @@ resumen: >-
   La ejecución distribuida parte un cálculo en etapas, y cada etapa en tareas que corren a la vez en
   varias máquinas; entre una etapa y la siguiente, el shuffle mueve las filas para que las de una
   misma clave queden juntas.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Dean y Ghemawat, MapReduce (OSDI 2004), secciones 3, 3.6, 4 y 5.4-5.5, pasajes: https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf"
@@ -21,7 +21,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/fundamentos-y-posicion-contraria.md (sección 4.4)"
 aliases: [shuffle, etapa, stage, tarea, task, spill, volcado a disco, ejecución especulativa, adaptive query execution, MapReduce]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Ejecución distribuida

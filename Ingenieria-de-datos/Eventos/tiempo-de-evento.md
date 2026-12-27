@@ -3,7 +3,7 @@ resumen: >-
   El tiempo de evento es el momento en que algo ocurrió, distinto del momento en que se procesa;
   calcular con él obliga a decidir cuándo dar por completo un período y qué hacer con lo que llega
   después.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Akidau y otros, The Dataflow Model (PVLDB 8(12), 2015), introducción y disparadores: https://www.vldb.org/pvldb/vol8/p1792-Akidau.pdf"
@@ -15,7 +15,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/eventos.md (sección 5)"
 aliases: [event time, processing time, tiempo de procesamiento, watermark, watermarks, marca de agua, ventana, windowing, tardíos, late data, allowed lateness]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Tiempo de evento

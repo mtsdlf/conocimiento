@@ -3,7 +3,7 @@ resumen: >-
   Federar los datos es repartir su responsabilidad entre las áreas que los conocen, con reglas
   comunes y una plataforma compartida; data mesh es la propuesta más conocida, y la evidencia sobre
   sus resultados es escasa.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Dehghani, Data Mesh Principles and Logical Architecture (2020), introducción y primeros principios; resto por fragmentos: https://martinfowler.com/articles/data-mesh-principles.html"
@@ -16,7 +16,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/fundamentos-y-posicion-contraria.md (sección 4.6)"
 aliases: [data mesh, malla de datos, producto de datos, data product, gobierno federado, propiedad por dominio]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Dominios y federación

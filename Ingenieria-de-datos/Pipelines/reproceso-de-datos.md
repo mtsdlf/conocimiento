@@ -2,7 +2,7 @@
 resumen: >-
   Reprocesar es volver a calcular un período ya cargado, porque cambió la lógica o el dato de origen, y
   reemplazar el resultado viejo por el nuevo sin duplicar filas ni mostrar un estado a medias a quien lee.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Maxime Beauchemin, Functional Data Engineering (leído en la copia de web.archive.org): https://maximebeauchemin.medium.com/functional-data-engineering-a-modern-paradigm-for-batch-data-processing-2327ec32c42a"
@@ -18,7 +18,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/pipelines.md (sección 2)"
 aliases: [backfill, reprocesamiento, recálculo histórico, carga idempotente, idempotencia de cargas, write-audit-publish, WAP]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Reproceso de datos

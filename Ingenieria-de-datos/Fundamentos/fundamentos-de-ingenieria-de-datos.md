@@ -3,7 +3,7 @@ resumen: >-
   Fundamentos reúne lo que cruza toda la ingeniería de datos: qué problema trajo cada generación de
   sistemas, dónde el campo no se pone de acuerdo, qué ideas muy repetidas no se sostienen y qué no
   midió nadie.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Stonebraker y Pavlo, What Goes Around Comes Around... And Around... (SIGMOD Record 53(2), 2024), secciones de MapReduce y lagos por partes, y conclusiones: https://db.cs.cmu.edu/papers/2024/whatgoesaround-sigmodrec2024.pdf"
@@ -30,7 +30,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/fundamentos-y-posicion-contraria.md"
 aliases: [historia de la ingeniería de datos, mitos de ingeniería de datos, debates de ingeniería de datos, fundamentals of data engineering]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Fundamentos de ingeniería de datos

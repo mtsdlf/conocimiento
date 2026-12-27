@@ -3,7 +3,7 @@ resumen: >-
   Un commit concurrente ocurre cuando dos escritores preparan cambios sobre la misma versión de una
   tabla: solo uno puede publicar la siguiente, y el otro tiene que comprobar si su cambio todavía vale
   antes de reintentar.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Apache Iceberg, Table Spec, Optimistic Concurrency y Commit Conflict Resolution and Retry: https://iceberg.apache.org/spec/"
@@ -18,7 +18,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/tablas-abiertas.md (sección 4)"
 aliases: [control optimista de tablas, optimistic concurrency control, OCC, conflicto de commit, commit conflict, escritores concurrentes]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Commit concurrente

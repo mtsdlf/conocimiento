@@ -3,7 +3,7 @@ resumen: >-
   Un almacenamiento de objetos guarda archivos enteros bajo una clave, por HTTP: garantiza que cada
   objeto se escribe completo o no se escribe, pero no ofrece un cambio atómico sobre varios objetos
   ni carpetas que se puedan renombrar.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Amazon S3, User Guide, What is Amazon S3, modelo de consistencia: https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html"
@@ -18,7 +18,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/tablas-abiertas.md (sección 1)"
 aliases: [object storage, object store, blob storage, bucket, escritura condicional, conditional write, put-if-absent]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Almacenamiento de objetos

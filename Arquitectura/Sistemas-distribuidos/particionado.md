@@ -3,7 +3,7 @@ resumen: >-
   Particionar es repartir los datos entre nodos según una clave, para que entren y se escriban más de
   los que soporta uno solo. La clave decide qué consultas quedan baratas, cuáles tienen que preguntarle
   a todos y si la carga se reparte o se amontona.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Karger y otros, Consistent Hashing and Random Trees (STOC 1997), pasajes: https://www.cs.princeton.edu/courses/archive/fall09/cos518/papers/chash.pdf"
@@ -22,7 +22,7 @@ fuentes:
   - "Arquitectura/.investigacion/datos-repartidos.md, sección 2"
 aliases: [partición, partition, partitioning, sharding, shard, fragmentación, clave de partición, partition key, shard key, consistent hashing, hashing consistente, clave caliente, hot key, hot partition, rebalanceo, partición de red]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Particionado

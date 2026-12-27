@@ -2,7 +2,7 @@
 resumen: >-
   Versiones, modelo de ejecución, comportamiento ante fallas y valores por defecto de seis motores
   que procesan datos (Spark, Trino, Flink, DuckDB, Snowflake y BigQuery), leídos el 2026-12-26.
-estado: borrador
+estado: vigente
 estabilidad: volatil
 fuentes:
   - "Apache Spark, noticias y notas de la versión 4.3.0, pasajes: https://spark.apache.org/news/index.html y https://spark.apache.org/releases/spark-release-4-3-0.html"
@@ -29,7 +29,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/procesamiento.md (secciones 1 a 5)"
 aliases: [motores de cómputo, processing engines, Spark, Flink, Trino, DuckDB]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Motores de procesamiento

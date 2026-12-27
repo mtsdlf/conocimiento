@@ -2,7 +2,7 @@
 resumen: >-
   El registro de escrituras (WAL) es un archivo donde la base anota cada cambio, en orden, antes de
   modificar las tablas; con él se recupera de una caída y puede volver a un momento elegido.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "PostgreSQL Documentation, 28.3 Write-Ahead Logging: https://www.postgresql.org/docs/current/wal-intro.html"
@@ -19,7 +19,7 @@ fuentes:
   - "Bases-de-datos/.investigacion/interior-del-motor.md (sección 2)"
 aliases: [WAL, write-ahead log, write-ahead logging, redo log, log de transacciones, PITR, point-in-time recovery, recuperación a un punto, checkpoint de base de datos]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Registro de escrituras

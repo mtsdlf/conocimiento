@@ -3,7 +3,7 @@ resumen: >-
   Una carga incremental trae del origen solo lo que cambió desde la corrida anterior, guiada por una
   marca de avance; es más barata que copiar todo, y sin cuidados pierde filas confirmadas tarde,
   datos tardíos y borrados.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Celonis, The problem with delta loads from transactional systems (proveedor): https://careers.celonis.com/blog/engineering-problem-with-delta-loads"
@@ -19,7 +19,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/pipelines.md (sección 1)"
 aliases: [incremental load, delta load, carga delta, extracción incremental, high watermark, cursor, marca de avance]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Carga incremental

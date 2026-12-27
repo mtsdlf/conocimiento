@@ -4,7 +4,7 @@ resumen: >-
   la arquitectura de una plataforma: en cada uno, la idea que hay que tener en la cabeza, una
   predicción, un ejemplo resuelto, un caso modificado, un ejercicio para hacer solo y la prueba que
   dice si se puede seguir.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Ejercicios y cuentas propios, ejecutados el 2026-12-26 con Python 3.13.14 y SQLite 3.53.2"
@@ -17,7 +17,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/, Bases-de-datos/.investigacion/interior-del-motor.md y Arquitectura/.investigacion/datos-repartidos.md"
 aliases: [aprender ingeniería de datos, ejercicios de ingeniería de datos, curso de ingeniería de datos, data engineering roadmap]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Ruta de ingeniería de datos

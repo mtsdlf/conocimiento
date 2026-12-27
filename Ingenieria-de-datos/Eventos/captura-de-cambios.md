@@ -3,7 +3,7 @@ resumen: >-
   La captura de cambios lee el registro de escrituras de una base y publica cada alta, modificación
   y borrado como un evento, después de una foto inicial de lo que ya existía, para mantener una copia
   al día sin consultar las tablas una y otra vez.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Debezium, conector PostgreSQL, partes de snapshot, borrados y uso de disco del WAL: https://debezium.io/documentation/reference/stable/connectors/postgresql.html"
@@ -16,7 +16,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/eventos.md (sección 4)"
 aliases: [CDC, change data capture, copia de cambios, foto inicial, snapshot inicial, slot de replicación, replication slot]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Captura de cambios

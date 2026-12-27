@@ -2,7 +2,7 @@
 resumen: >-
   Un join distribuido une dos tablas repartidas entre máquinas; para que las filas que coinciden se
   encuentren, copia la tabla chica a todas las máquinas o redistribuye las dos por la clave del join.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Blanas y otros, A Comparison of Join Algorithms for Log Processing in MapReduce (SIGMOD 2010), secciones 3 y 4 y árbol de decisión, pasajes: https://pages.cs.wisc.edu/~jignesh/publ/hadoopjoin.pdf"
@@ -16,7 +16,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/procesamiento.md (sección 3)"
 aliases: [distributed join, broadcast join, join por difusión, shuffle join, join particionado, sort-merge join, unión distribuida]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Join distribuido

@@ -3,7 +3,7 @@ resumen: >-
   Un log de eventos es una secuencia de registros a la que solo se agrega al final, repartida en
   particiones y copiada en varias máquinas; leerla no borra nada, así que varios lectores la
   recorren a su ritmo y pueden volver atrás.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Jay Kreps, The Log (2013), leído por fragmentos: https://www.linkedin.com/blog/engineering/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying"
@@ -14,7 +14,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/eventos.md (secciones 1 y 2)"
 aliases: [event log, commit log, log particionado, tópico, topic, partición, offset, acks, réplicas sincronizadas, ISR, compactación de log, log compaction, tombstone]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Log de eventos

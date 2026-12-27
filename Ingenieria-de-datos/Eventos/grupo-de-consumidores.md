@@ -3,7 +3,7 @@ resumen: >-
   Un grupo de consumidores es un conjunto de procesos que se reparten las particiones de un tópico
   para leerlo en paralelo, y que anotan hasta qué posición llegaron para que otro pueda seguir si uno
   se cae.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Apache Kafka 4.3, Design, secciones de posición del consumidor, semántica de entrega y share groups: https://kafka.apache.org/43/design/design/"
@@ -15,7 +15,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/eventos.md (sección 2)"
 aliases: [consumer group, atraso, lag, consumer lag, rebalanceo, rebalance, commit de offsets, DLQ, dead letter queue, cola de mensajes muertos, share group, poison pill]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Grupo de consumidores

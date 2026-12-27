@@ -3,7 +3,7 @@ resumen: >-
   La evolución de tabla es cambiar las columnas o las particiones de una tabla modificando solo sus
   metadatos, sin reescribir los datos viejos; funciona porque cada columna se identifica por un número
   y no por su nombre o su posición.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Apache Iceberg, Evolution: https://iceberg.apache.org/docs/latest/evolution/"
@@ -14,7 +14,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/tablas-abiertas.md (sección 6)"
 aliases: [schema evolution, evolución de esquema, partition evolution, partición oculta, hidden partitioning, column mapping]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Evolución de tabla
