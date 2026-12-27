@@ -57,3 +57,4 @@ busca qué necesitan muchos equipos y lo resuelve una vez, como servicio.
 
 - [Platform team](../Organizacion-de-equipos/platform-team.md): tratar la plataforma como producto es la forma de trabajo que define a ese equipo.
 - [Internal Developer Platform](internal-developer-platform.md): la plataforma que se construye con este enfoque.
+- [Dominios y federación](../../Ingenieria-de-datos/Arquitectura-de-datos/dominios-y-federacion.md): lleva la misma idea a los datos, con un dueño y un contrato por producto de datos sobre una plataforma compartida.

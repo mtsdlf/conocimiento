@@ -31,9 +31,10 @@ celda y no sabe qué pasa si dos personas cambian la misma fila. Una base hace c
 campo es una fecha, este pedido tiene que tener un cliente que existe) y ordena las escrituras
 simultáneas. El paso de una a otra está en [cuándo pasar a una base](../Planillas-de-calculo/cuando-pasar-a-una-base.md).
 
-El tema se queda del lado de quien construye un sistema y tiene que elegir, consultar y modificar
-su base. Cómo está hecho el motor por dentro (páginas, árboles B, registro de escrituras) y la
-operación fina quedan afuera. El análisis de datos está en [Datos](../Datos/datos.md): el uso de
+El tema se pone del lado de quien construye un sistema y tiene que elegir, consultar y modificar
+su base. Cómo está hecho el motor por dentro (páginas, árboles B, registro de escrituras) tiene su
+vertical, [Interior del motor](Interior-del-motor/interior-del-motor.md); la operación fina queda
+afuera. El análisis de datos está en [Datos](../Datos/datos.md): el uso de
 SQL del analista, con el grano de cada tabla, en [SQL para análisis](../Datos/Analisis/sql-para-analisis.md);
 la teoría del modelo relacional, en [modelo relacional](../Datos/Modelado-y-almacenamiento/modelo-relacional.md);
 la base de la aplicación contra la base para analizar, en [OLTP y OLAP](../Datos/Modelado-y-almacenamiento/oltp-y-olap.md),
@@ -43,9 +44,10 @@ cómo varios clientes comparten una base, en [Multi-tenancy](../Arquitectura/Sis
 
 ## De qué está hecho trabajar con una base
 
-Cuatro partes. El modelo de datos decide la forma en que se guarda todo; SQL es cómo se le habla
+Cinco partes. El modelo de datos decide la forma en que se guarda todo; SQL es cómo se le habla
 a una base relacional; las transacciones hacen que varias operaciones cuenten como una aunque haya
-otros escribiendo al mismo tiempo; y elegir una base es juntar las tres con lo que cuesta operarla.
+otros escribiendo al mismo tiempo; el interior del motor es con qué se cumple todo eso; y elegir una
+base es juntar lo anterior con lo que cuesta operarla.
 
 ```mermaid
 flowchart LR
@@ -54,6 +56,8 @@ flowchart LR
   M -->|fijan qué garantías da| T
   M -->|son el primer criterio de| E[Elegir una base]
   T -->|son un requisito al| E
+  I[Interior del motor] -->|ejecuta las consultas de| S
+  I -->|hace cumplir| T
 ```
 
 - [Modelos de datos](Modelos-de-datos/modelos-de-datos.md) — relacional, documentos, clave-valor y los modelos
@@ -64,6 +68,8 @@ flowchart LR
 - [Transacciones](Transacciones/transacciones.md) — ACID (atomicidad, consistencia, aislamiento y
   durabilidad: lo que promete una [transacción](Transacciones/transaccion.md)), niveles de aislamiento y cómo evitar que dos
   personas compren el último producto.
+- [Interior del motor](Interior-del-motor/interior-del-motor.md) — cómo está hecho por dentro: páginas, árboles
+  B y LSM, registro de escrituras, versiones de fila, optimizador y ejecución.
 - [Elegir una base](Elegir-una-base/elegir-una-base.md) — los criterios, cuándo alcanza SQLite, propia contra
   administrada, y la ficha de motores con versiones.
 
@@ -98,7 +104,11 @@ caso del stock se resuelve con una escritura condicional o un bloqueo explícito
   [subconsultas y CTE](SQL/subconsultas-y-cte.md) (una CTE es una consulta con nombre al principio
   de otra), que lo resuelve de cuatro formas.
 - Si una consulta anda lenta: [índice](SQL/indice.md); si la lentitud viene de muchas consultas chicas desde la
-  aplicación, [SQL desde una aplicación](SQL/sql-desde-una-aplicacion.md).
+  aplicación, [SQL desde una aplicación](SQL/sql-desde-una-aplicacion.md); si tiene índice y el plan estima
+  mal, [optimizador de consultas](Interior-del-motor/optimizador-de-consultas.md).
+- Si una tabla crece sin datos nuevos, se llena el disco del registro o tenés que volver a un momento
+  anterior: [versiones de fila](Interior-del-motor/versiones-de-fila.md) y
+  [registro de escrituras](Interior-del-motor/registro-de-escrituras.md).
 - Si dos usuarios pueden pisarse al escribir (stock, saldo, turnos): [concurrencia](Transacciones/concurrencia.md) y
   [nivel de aislamiento](Transacciones/nivel-de-aislamiento.md); el `UPDATE` que descuenta stock sin
   vender lo que no hay está en [modificar datos](SQL/modificar-datos.md#descontar-stock-sin-vender-lo-que-no-hay).
@@ -116,6 +126,9 @@ Para quien viene de la planilla: esta entrada, [Modelos de datos](Modelos-de-dat
 [glosario](Fundamentos/glosario-de-bases-de-datos.md) a mano para los términos.
 [Transacciones](Transacciones/transacciones.md) se lee cuando el sistema tiene más de un usuario escribiendo, y
 [Elegir una base](Elegir-una-base/elegir-una-base.md) cuando hay que decidir.
+[Interior del motor](Interior-del-motor/interior-del-motor.md) va después de SQL y Transacciones; quien viene de
+infraestructura o va a construir una [plataforma de datos](../Ingenieria-de-datos/ingenieria-de-datos.md) puede
+empezar por ahí.
 
 - [Fundamentos](Fundamentos/fundamentos-de-bases-de-datos.md) — historia, enfoques en conflicto, ideas que no se
   sostienen, bibliografía y glosario.

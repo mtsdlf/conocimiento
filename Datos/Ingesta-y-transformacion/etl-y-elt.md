@@ -38,7 +38,8 @@ por ejemplo:
 
 Es el mismo trabajo que la [limpieza de datos](../Analisis/limpieza-de-datos.md) del análisis, pero
 escrito una vez y corrido siempre, en lugar de repetido a mano en cada planilla (lectura de la
-base).
+base). Cuando recalcular todo en cada corrida tarda demasiado, se pasa a una [carga
+incremental](../../Ingenieria-de-datos/Pipelines/carga-incremental.md), que procesa solo lo que cambió.
 
 ## Transformar antes o después de cargar
 
@@ -64,7 +65,8 @@ datos](../Fundamentos/roles-de-datos.md).
 ## Cuándo conviene cada uno
 
 ELT conviene cuando el almacén es potente y barato de consultar, y cuando se quiere poder rehacer
-una transformación sin volver al origen. ETL sigue teniendo sentido cuando no se puede guardar el
+una transformación sin volver al origen; cómo se rehace sin duplicar está en [reproceso de
+datos](../../Ingenieria-de-datos/Pipelines/reproceso-de-datos.md). ETL sigue teniendo sentido cuando no se puede guardar el
 dato crudo, por ejemplo porque trae datos personales que no deberían llegar al almacén y hay que
 quitarlos antes; qué datos personales se pueden guardar está en [privacidad de datos
 personales](../Gobierno-y-calidad/privacidad-de-datos-personales.md). Los dos criterios son

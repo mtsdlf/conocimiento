@@ -34,7 +34,7 @@ variados: la base de la aplicación, una API de pagos, la planilla de costos, lo
 | | Por lotes | En flujo | Copia de cambios (CDC) |
 |---|---|---|---|
 | Cuándo trae | cada cierto tiempo: una vez por noche, cada hora | cada evento apenas ocurre | cada alta, cambio o borrado en la base de origen |
-| Qué trae | todo o lo nuevo desde la última vez | un evento por vez | la fila antes y después del cambio |
+| Qué trae | todo o lo nuevo desde la última vez | un evento por vez | cómo quedó la fila y, si la base lo registra, cómo era antes |
 | Latencia | horas o minutos | segundos | segundos o minutos |
 | Complejidad | baja | alta | media |
 
@@ -51,8 +51,8 @@ un lote es un pedazo con principio y fin y un flujo no tiene fin (lectura de la 
 **La copia de cambios** (*change data capture*, CDC) escucha la base de la aplicación y emite un
 evento por cada inserción, actualización o borrado. Una plataforma abierta de CDC lo describe como
 la forma de que otras aplicaciones respondan a esos cambios sin modificar las que escriben en la
-base; cada evento registra el tipo de operación, el estado de la fila antes y después, y de dónde
-vino.
+base; cada evento registra el tipo de operación, de dónde vino y cómo quedó la fila. Si la base lo
+registra, también trae cómo era antes.
 
 Los cambios salen del registro de transacciones de la base, no de consultar las tablas. En
 PostgreSQL, la decodificación lógica en que se apoya la copia de cambios «is implemented by
@@ -60,7 +60,9 @@ decoding the contents of the write-ahead log», el registro que la base escribe 
 cambio, y lo devuelve como una secuencia de filas o de sentencias. Por eso, según la misma
 plataforma de CDC, capta los borrados y no obliga a cambiar el modelo de datos. Tiene un costo en el
 origen: mientras un lector lo necesite, la base no puede borrar ese registro, y un lector abandonado
-lo hace crecer; PostgreSQL pide dar de baja el que ya no se usa.
+lo hace crecer; PostgreSQL pide dar de baja el que ya no se usa. Cómo se empalma la foto inicial con
+los cambios, cómo se vigila ese lector y cómo viajan los borrados se explica en
+[captura de cambios](../../Ingenieria-de-datos/Eventos/captura-de-cambios.md).
 
 > [!NOTE]
 > Sin fuente todavía: una definición literal de lote contra flujo en la bibliografía canónica.
@@ -74,9 +76,12 @@ y Housley tiene secciones separadas para la ingesta por lotes y la de mensajes y
 estructura que muestra el buscador; que la plantee en términos de latencia contra complejidad es
 lectura de la base.
 
-En un comercio chico, un lote por noche alcanza para casi todo (lectura de la base). Se pasa a flujo o a CDC cuando una
-decisión depende de lo que pasó hace minutos, o cuando la carga completa ya tarda demasiado y la
-base de origen no tiene una fecha de modificación confiable para la incremental.
+En un comercio chico, un lote por noche alcanza para casi todo (lectura de la base). Se pasa a flujo
+cuando algo actúa sobre el dato en segundos; para minutos suele alcanzar un lote incremental
+frecuente. La copia de cambios conviene si importan los borrados, o si la carga completa tarda
+demasiado y no hay una fecha de modificación confiable para la incremental. Quien construye la
+plataforma decide por separado si calcula solo lo nuevo y con qué demora, como explica
+[lote o flujo](../../Ingenieria-de-datos/Procesamiento/lote-o-flujo.md).
 
 ## Cómo falla la ingesta
 

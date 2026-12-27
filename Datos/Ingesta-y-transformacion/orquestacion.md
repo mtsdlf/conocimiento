@@ -58,15 +58,19 @@ Lo de Airflow viene de su documentación; el resto de la lista es lectura de la 
 El orquestador no sabe qué pasa adentro de cada tarea: solo sabe si terminó bien o mal. Por eso una
 tarea que «termina bien» cargando datos vacíos pasa sin alarma, y hacen falta controles de
 [calidad de datos](../Gobierno-y-calidad/calidad-de-datos.md) como tareas propias del grafo
-(lectura de la base).
+(lectura de la base). Hay orquestadores que declaran las tablas en lugar de los pasos, y con eso pueden
+decir cuál quedó vieja: es la diferencia entre
+[tarea y asset](../../Ingenieria-de-datos/Pipelines/tarea-o-asset.md).
 
 ## Reintentar sin duplicar
 
 Los reintentos solo sirven si correr una tarea dos veces deja el mismo resultado que correrla una.
 A esa propiedad se la llama idempotencia. Una tarea que «agrega las ventas de ayer» duplica si se
-reintenta; una que «reemplaza las ventas de ayer» no. Diseñar cada tarea para que se pueda repetir
+reintenta; una que reemplaza las ventas del día que recibe como parámetro, no. Diseñar cada tarea para que se pueda repetir
 es lo que hace confiables los reintentos y permite volver a correr un día viejo cuando se corrige
-un error (lectura de la base).
+un error (lectura de la base). Cómo se escribe una carga repetible, y cómo se rehacen meses enteros
+mientras otros leen la tabla, está en
+[reproceso de datos](../../Ingenieria-de-datos/Pipelines/reproceso-de-datos.md).
 
 ## Cuándo hace falta un orquestador
 

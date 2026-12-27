@@ -49,13 +49,13 @@ Azure distingue tres formas de mover mensajes, que cambian lo que el estilo pued
 - **Pub/sub**: cada suscriptor recibe una copia del evento, pero no hay un log durable: quien se suscribe tarde no ve los eventos pasados.
 - **Event streaming**: un log ordenado por partición que se puede releer desde cualquier punto (replay).
 
-Qué servicio de nube implementa cada forma está en [Mensajería](../../Cloud/Mensajeria/mensajeria.md), en Cloud.
+Cómo está hecho ese log por dentro (particiones, réplicas y retención) se explica en [log de eventos](../../Ingenieria-de-datos/Eventos/log-de-eventos.md), y cómo se reparten la lectura varios procesos, en [grupo de consumidores](../../Ingenieria-de-datos/Eventos/grupo-de-consumidores.md). Qué servicio de nube implementa cada forma está en [Mensajería](../../Cloud/Mensajeria/mensajeria.md), en Cloud.
 
 ## Lo que cuesta operarlo
 
 Azure lista los problemas que aparecen en producción: consistencia eventual entre las piezas, orden y entrega exactamente una vez, errores que van a una cola de mensajes muertos, pérdida de datos, observabilidad, evolución de los esquemas de evento y tamaño del payload (mandar todos los atributos o solo las claves). Para la observabilidad pide un correlation ID en cada evento, que permite seguir un flujo entre servicios; cómo se arma eso está en [Observabilidad](../../DevOps/Operacion/observabilidad.md), en DevOps.
 
-Dos de esos problemas tienen patrón propio en la base. Publicar un evento después de escribir en la base sin perder ninguno es el [outbox](../Sistemas-distribuidos/outbox.md). Procesar dos veces el mismo evento sin repetir el efecto pide consumidores idempotentes, con la misma idea que la [clave de idempotencia](../Sistemas-distribuidos/clave-de-idempotencia.md).
+Dos de esos problemas tienen patrón propio en la base. Publicar un evento después de escribir en la base sin perder ninguno es el [outbox](../Sistemas-distribuidos/outbox.md). Procesar dos veces el mismo evento sin repetir el efecto pide consumidores idempotentes, con la misma idea que la [clave de idempotencia](../Sistemas-distribuidos/clave-de-idempotencia.md). Los otros dos que tocan los datos siguen en Ingeniería de datos: la evolución de la forma del evento, en [esquema de eventos](../../Ingenieria-de-datos/Eventos/esquema-de-eventos.md), y el alcance de «exactamente una vez», en [estado y checkpoints](../../Ingenieria-de-datos/Eventos/estado-y-checkpoints.md).
 
 ## Cuándo no conviene
 
