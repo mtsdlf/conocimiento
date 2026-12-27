@@ -2,7 +2,7 @@
 resumen: >-
   Fundamentos reúne lo que cruza todo machine learning: qué pregunta sumó cada época, dónde el campo no
   se pone de acuerdo, cuándo no hace falta un modelo y de dónde salen las cifras de fracaso que se repiten.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Hand, Classifier Technology and the Illusion of Progress (2006), abstract, partes de la sección 2 y conclusión: https://arxiv.org/pdf/math/0606441"
@@ -24,7 +24,7 @@ fuentes:
   - "Machine-learning/.investigacion/medicion-y-posicion-contraria.md (sección 5), aprendizaje.md y variables-y-operacion.md"
 aliases: [historia de machine learning, mitos de machine learning, debates de machine learning, cuándo no usar machine learning, 87 % de los proyectos de datos, tasa de fracaso de proyectos de IA]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Fundamentos de machine learning

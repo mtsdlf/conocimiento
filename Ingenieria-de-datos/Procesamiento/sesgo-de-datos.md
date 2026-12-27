@@ -3,7 +3,7 @@ resumen: >-
   Hay sesgo de datos cuando el trabajo se reparte de forma tan despareja que unas pocas tareas cargan
   con mucho más que las demás; como la etapa espera a la última, todo el cálculo tarda lo que tarda
   la peor.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "DeWitt, Naughton, Schneider y Seshadri, Practical Skew Handling in Parallel Joins (VLDB 1992), resumen, sección 2 y trabajos relacionados: https://www.vldb.org/conf/1992/P027.PDF"
@@ -20,7 +20,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/procesamiento.md (sección 2)"
 aliases: [data skew, skew, sesgo de partición, clave caliente, hot key, salting, salado de claves]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Sesgo de datos

@@ -2,7 +2,7 @@
 resumen: >-
   Cuántos pedidos atiende a la vez un modelo propio depende de la memoria que queda libre después de
   cargar los pesos, porque cada pedido en curso guarda ahí una caché que crece con cada token.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Austin y otros, How to Scale Your Model, capítulo de inferencia, pasajes: https://jax-ml.github.io/scaling-book/inference/"
@@ -18,7 +18,7 @@ fuentes:
   - "IA/.investigacion/servir-modelos-e-indice-vectorial.md (sección 1)"
 aliases: [continuous batching, agrupamiento continuo, chunked prefill, prefill por partes, preemption, desalojo de pedidos, autoescalado de inferencia, límites por tokens, dimensionar GPU, KV cache sizing]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Memoria y concurrencia

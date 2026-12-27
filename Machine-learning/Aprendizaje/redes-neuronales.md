@@ -2,7 +2,7 @@
 resumen: >-
   Una red neuronal es una función hecha de capas que alternan sumas ponderadas con una operación no
   lineal; se ajusta por descenso por gradiente y se justifica sobre todo con texto, imágenes o sonido.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Goodfellow, Bengio y Courville, Deep Learning, cap. 6, pasajes: https://www.deeplearningbook.org/contents/mlp.html"
@@ -12,7 +12,7 @@ fuentes:
   - "Machine-learning/.investigacion/aprendizaje.md (sección 5)"
 aliases: [red neuronal, neural network, deep learning, aprendizaje profundo, MLP, perceptrón multicapa, retropropagación, backpropagation, ReLU, función de activación]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Redes neuronales

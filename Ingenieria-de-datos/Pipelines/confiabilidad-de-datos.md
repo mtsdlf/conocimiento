@@ -3,7 +3,7 @@ resumen: >-
   La confiabilidad de datos es operar tablas y pipelines con objetivos medibles de frescura,
   completitud y corrección, con una respuesta preparada para cuando un dato sale mal y un lugar donde
   probar los cambios antes de publicarlos.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Google, SRE Workbook, cap. 13 Data Processing Pipelines, secciones de SLO, pruebas, causas de falla y caso Spotify: https://sre.google/workbook/data-processing/"
@@ -17,7 +17,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/pipelines.md (sección 5)"
 aliases: [data reliability, SLO de datos, frescura, freshness, observabilidad de datos, data observability, incidente de datos]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Confiabilidad de datos

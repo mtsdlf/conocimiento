@@ -2,7 +2,7 @@
 resumen: >-
   Aprendizaje es la parte de machine learning que ajusta una función a partir de ejemplos y busca
   que acierte en casos que no vio, sin memorizar los que sí vio.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "James y otros, An Introduction to Statistical Learning with Python (ISLP), secciones 2.2, 5.1, 6.2, 8.2 y 10.6 a 10.8: https://hastie.su.domains/ISLP/ISLP_website.pdf.download.html"
@@ -11,7 +11,7 @@ fuentes:
   - "Machine-learning/.investigacion/aprendizaje.md"
 aliases: [entrenamiento de modelos, entrenar un modelo, model training, aprendizaje estadístico]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Aprendizaje

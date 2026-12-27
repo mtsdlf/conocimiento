@@ -2,7 +2,7 @@
 resumen: >-
   Un modelo está calibrado cuando sus probabilidades se cumplen: de los casos a los que les pone
   0,7, ocurre cerca del 70 %.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Niculescu-Mizil y Caruana, Predicting Good Probabilities With Supervised Learning (ICML 2005), abstract, métodos y tamaño de muestra: https://www.cs.cornell.edu/~alexn/papers/calibration.icml05.crc.rev3.pdf"
@@ -15,7 +15,7 @@ fuentes:
   - "Machine-learning/.investigacion/medicion-y-posicion-contraria.md (sección 3)"
 aliases: [calibration, probabilidad calibrada, diagrama de fiabilidad, reliability diagram, calibration plot, Platt scaling, regresión isotónica, temperature scaling, Brier score, ECE, error de calibración esperado]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Calibración

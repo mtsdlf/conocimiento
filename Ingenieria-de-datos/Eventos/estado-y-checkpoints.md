@@ -3,7 +3,7 @@ resumen: >-
   El estado es lo que un cálculo sobre un flujo recuerda entre un evento y el siguiente; un
   checkpoint guarda una copia coherente de ese estado junto con la posición de lectura, para volver
   a ese punto después de una falla.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Chandy y Lamport, Distributed Snapshots (1985), regla de los marcadores: https://lamport.azurewebsites.net/pubs/chandy.pdf"
@@ -22,7 +22,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/eventos.md (sección 6) y fundamentos-y-posicion-contraria.md (sección 4.5)"
 aliases: [exactly-once, exactamente una vez, exactly once semantics, EOS, checkpoint, checkpointing, savepoint, estado de un flujo, stateful processing, contrapresión, backpressure]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Estado y checkpoints

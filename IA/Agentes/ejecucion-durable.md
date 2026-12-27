@@ -3,7 +3,7 @@ resumen: >-
   La ejecución durable guarda en un historial persistente cada paso que un flujo termina, para que otro
   proceso pueda seguir después de una caída sin volver a ejecutar los pasos anotados; hacia un servicio externo,
   no repetir el efecto depende además de que ese servicio descarte duplicados.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Temporal, Workflow Definition, sección de determinismo: https://docs.temporal.io/workflow-definition"
@@ -23,7 +23,7 @@ fuentes:
   - "IA/.investigacion/agentes-identidad-y-regulacion.md (sección 1)"
 aliases: [durable execution, workflow durable, flujo durable, replay, repetición determinista, reanudar un agente, aprobación humana, human-in-the-loop]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Ejecución durable

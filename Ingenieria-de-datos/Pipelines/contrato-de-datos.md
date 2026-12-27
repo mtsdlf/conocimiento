@@ -3,7 +3,7 @@ resumen: >-
   Un contrato de datos es un acuerdo escrito, versionado y verificable entre quien produce una tabla o
   un flujo de eventos y quien lo consume, sobre su estructura, su significado, su calidad y cuándo está
   disponible.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Bitol, Open Data Contract Standard v3.2.0, índice, Schema, Data Quality y SLA: https://bitol-io.github.io/open-data-contract-standard/latest/"
@@ -21,7 +21,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/fundamentos-y-posicion-contraria.md (sección 4.7)"
 aliases: [data contract, data contracts, contratos de datos, ODCS, Open Data Contract Standard]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Contrato de datos

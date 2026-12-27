@@ -3,7 +3,7 @@ resumen: >-
   En un sistema repartido, la hora de cada máquina no alcanza para saber qué pasó antes: los relojes se
   desvían y a veces retroceden. El orden se obtiene siguiendo quién se enteró de qué, con contadores, o
   haciendo pasar todo por un solo log.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Lamport, Time, Clocks, and the Ordering of Events in a Distributed System (CACM 1978), pasajes: https://lamport.azurewebsites.net/pubs/time-clocks.pdf"
@@ -22,7 +22,7 @@ fuentes:
   - "Arquitectura/.investigacion/datos-repartidos.md, sección 4"
 aliases: [orden de eventos, relojes, relojes lógicos, logical clocks, reloj de Lamport, Lamport clock, relojes vectoriales, vector clock, happens-before, causalidad, última escritura gana, last write wins, LWW, desvío de reloj, clock skew, reloj monótono, orden total, UUIDv7]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Orden y relojes

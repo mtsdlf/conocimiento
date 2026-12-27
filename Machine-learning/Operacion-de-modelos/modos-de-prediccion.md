@@ -2,7 +2,7 @@
 resumen: >-
   Los modos de predicción son las formas de poner a responder un modelo: por lote, calculando antes y
   guardando; en línea, al recibir el pedido; o sobre eventos, a medida que llegan.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Google, Machine Learning Crash Course, Static versus dynamic inference (proveedor): https://developers.google.com/machine-learning/crash-course/production-ml-systems/static-vs-dynamic-inference"
@@ -12,7 +12,7 @@ fuentes:
   - "Machine-learning/.investigacion/variables-y-operacion.md (sección 5)"
 aliases: [batch inference, online inference, inferencia por lote, inferencia en línea, static inference, dynamic inference, streaming inference, servir un modelo, model serving, respuesta de reserva, fallback]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Modos de predicción

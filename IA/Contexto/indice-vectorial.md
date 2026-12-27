@@ -2,7 +2,7 @@
 resumen: >-
   Un índice vectorial encuentra los vectores más parecidos a una consulta sin compararla con todos;
   a cambio de esa velocidad, a veces se saltea alguno de los verdaderos vecinos.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Malkov y Yashunin, HNSW, introducción y sección 4, pasajes: https://arxiv.org/abs/1603.09320"
@@ -19,7 +19,7 @@ fuentes:
   - "IA/.investigacion/servir-modelos-e-indice-vectorial.md (sección 4)"
 aliases: [vector index, base vectorial, vector database, vector store, ANN, vecinos más cercanos aproximados, approximate nearest neighbor, HNSW, IVF, product quantization]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Índice vectorial

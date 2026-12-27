@@ -3,7 +3,7 @@ resumen: >-
   Ingeniería de datos es construir y operar la plataforma que junta datos de muchos sistemas y los
   deja listos para que otros los analicen, entrenen modelos o alimenten productos, de forma
   repetible y con garantías conocidas.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Akidau y otros, The Dataflow Model (VLDB 2015), abstract e introducción: https://www.vldb.org/pvldb/vol8/p1792-Akidau.pdf"
@@ -13,7 +13,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/fundamentos-y-posicion-contraria.md"
 aliases: [data engineering, data platform engineering, plataforma de datos, data platform, ingeniero de datos]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Ingeniería de datos

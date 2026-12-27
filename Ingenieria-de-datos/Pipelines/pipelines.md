@@ -3,7 +3,7 @@ resumen: >-
   Un pipeline de datos es la secuencia de pasos que trae datos de un origen, los transforma y los
   publica en una tabla que otros leen; operarlo bien es poder repetir cualquier paso, sobre cualquier
   período, sin cambiar el resultado ni sorprender a quien lee.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Maxime Beauchemin, Functional Data Engineering (leído en la copia de web.archive.org): https://maximebeauchemin.medium.com/functional-data-engineering-a-modern-paradigm-for-batch-data-processing-2327ec32c42a"
@@ -12,7 +12,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/pipelines.md"
 aliases: [data pipeline, pipeline de datos, tubería de datos, canalización de datos]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Pipelines

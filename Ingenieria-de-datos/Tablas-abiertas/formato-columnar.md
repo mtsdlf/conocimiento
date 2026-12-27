@@ -3,7 +3,7 @@ resumen: >-
   Un formato columnar es un tipo de archivo que parte las filas en bloques y, dentro de cada bloque,
   guarda junta cada columna con sus estadísticas, para que el motor lea solo las columnas y los
   bloques que la consulta necesita.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Apache Parquet, README de parquet-format: https://github.com/apache/parquet-format/blob/master/README.md"
@@ -14,7 +14,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/tablas-abiertas.md (sección 2)"
 aliases: [columnar, archivo columnar, parquet, row group, predicate pushdown, zone map, columnar file format]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Formato columnar

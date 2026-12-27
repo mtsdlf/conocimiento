@@ -2,7 +2,7 @@
 resumen: >-
   El esquema de eventos es la definición de los campos y tipos de un evento, con reglas sobre qué
   cambios se aceptan para que productores y consumidores de versiones distintas se sigan entendiendo.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Apache Avro 1.12.0, especificación, secciones Schema Resolution y Aliases: https://avro.apache.org/docs/1.12.0/specification/"
@@ -12,7 +12,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/eventos.md (sección 3)"
 aliases: [event schema, schema registry, registro de esquemas, compatibilidad de esquemas, backward compatibility, forward compatibility, evento de estado, evento de cambio, fact event, delta event]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Esquema de eventos

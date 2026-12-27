@@ -3,7 +3,7 @@ resumen: >-
   Replicar es mantener copias de los mismos datos en varios nodos, para seguir funcionando si uno
   cae y para leer más cerca o repartir lecturas. Lo que distingue un esquema de otro es quién acepta
   escrituras y cuántas copias tienen que confirmar antes de responder.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "PostgreSQL 19, 26.2 Log-Shipping Standby Servers (26.2.6 a 26.2.9): https://www.postgresql.org/docs/current/warm-standby.html"
@@ -24,7 +24,7 @@ fuentes:
   - "Arquitectura/.investigacion/datos-repartidos.md, sección 1"
 aliases: [replicación, replication, réplica, replica, réplica de lectura, líder y seguidores, multi-líder, sin líder, leaderless, atraso de réplica, replication lag, failover, promoción, quórum, split-brain, cerebro dividido]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Replicación

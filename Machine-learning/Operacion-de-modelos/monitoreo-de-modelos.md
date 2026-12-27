@@ -2,7 +2,7 @@
 resumen: >-
   Monitorear un modelo es comprobar que recibe datos sanos, que calcula lo mismo que al entrenar y que
   sigue acertando, con señales indirectas mientras la respuesta verdadera no llega.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Breck y otros, The ML Test Score (2017), sección V; autores de Google: https://research.google.com/pubs/archive/aad9f93b86b7addfea4c419b9100c6cdd26cacea.pdf"
@@ -17,7 +17,7 @@ fuentes:
   - "Machine-learning/.investigacion/variables-y-operacion.md (secciones 6.1 a 6.3)"
 aliases: [model monitoring, monitoreo de ML, deriva, drift, data drift, concept drift, deriva de concepto, deriva de datos, PSI, population stability index, sesgo de predicción]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Monitoreo de modelos

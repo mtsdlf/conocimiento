@@ -2,7 +2,7 @@
 resumen: >-
   El umbral de decisión es el puntaje desde el que se actúa; lo fijan los costos de equivocarse o la
   capacidad para atender casos, y se puede cambiar sin volver a entrenar el modelo.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Elkan, The Foundations of Cost-Sensitive Learning (IJCAI 2001), secciones 1 y 2 y cierre: https://cseweb.ucsd.edu/~elkan/rescale.pdf"
@@ -13,7 +13,7 @@ fuentes:
   - "Machine-learning/.investigacion/medicion-y-posicion-contraria.md (sección 2)"
 aliases: [umbral, threshold, decision threshold, punto de corte, cutoff, cost-sensitive learning, matriz de costos, beneficio neto, net benefit, decision curve analysis, rebalanceo de clases, SMOTE]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Umbral de decisión

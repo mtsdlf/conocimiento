@@ -2,7 +2,7 @@
 resumen: >-
   El registro de modelos guarda cada versión entrenada con su origen, y la promoción es el camino con
   compuertas por el que una versión pasa a responder pedidos reales y puede volver atrás.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Breck y otros, The ML Test Score (2017), pruebas Model 6 e Infra 4 a 7: https://research.google.com/pubs/archive/aad9f93b86b7addfea4c419b9100c6cdd26cacea.pdf"
@@ -21,7 +21,7 @@ fuentes:
   - "Machine-learning/.investigacion/variables-y-operacion.md (sección 4)"
 aliases: [model registry, registro de modelos, promoción de modelos, champion challenger, despliegue de modelos, shadow deployment, sombra, rollback de un modelo, pickle, safetensors, deserialización insegura]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Registro y promoción

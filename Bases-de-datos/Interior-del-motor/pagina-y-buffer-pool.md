@@ -2,7 +2,7 @@
 resumen: >-
   Una base lee y escribe páginas, bloques de tamaño fijo con muchas filas adentro, y guarda las más
   usadas en el buffer pool, una caché en memoria que administra el propio motor.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "PostgreSQL Documentation, Database Page Layout: https://www.postgresql.org/docs/current/storage-page-layout.html (párrafos pertinentes)"
@@ -16,7 +16,7 @@ fuentes:
   - "Bases-de-datos/.investigacion/interior-del-motor.md (sección 1)"
 aliases: [página, page, bloque, buffer pool, buffer cache, shared buffers, caché de páginas, clock sweep]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Página y buffer pool

@@ -2,7 +2,7 @@
 resumen: >-
   Los requisitos de una plataforma de datos son los números de volumen, frescura, concurrencia y
   restricciones que un diseño tiene que cumplir; sirven para descartar opciones antes de construir.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Google, SRE Workbook, cap. 13 Data Processing Pipelines, apartado de SLO y caso Spotify: https://sre.google/workbook/data-processing/"
@@ -15,7 +15,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/fundamentos-y-posicion-contraria.md (sección 4.1)"
 aliases: [requisitos no funcionales de datos, dimensionar una plataforma de datos, frescura, freshness, RTO, RPO]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Requisitos de una plataforma

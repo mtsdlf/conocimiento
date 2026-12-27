@@ -3,7 +3,7 @@ resumen: >-
   Eventos es la parte de una plataforma de datos que trabaja con datos que no terminan: los guarda en
   un log a medida que ocurren, los reparte entre lectores independientes y calcula sobre ellos sin
   esperar a tener el conjunto completo.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Jay Kreps, The Log (2013), leído por fragmentos: https://www.linkedin.com/blog/engineering/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying"
@@ -13,7 +13,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/eventos.md"
 aliases: [streaming, procesamiento de flujos, stream processing, event streaming, datos en flujo]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Eventos

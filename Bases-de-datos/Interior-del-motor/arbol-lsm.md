@@ -2,7 +2,7 @@
 resumen: >-
   Un árbol LSM junta las escrituras en memoria, las baja al disco como archivos ordenados que no se
   modifican y los fusiona después; escribe barato a cambio de leer en varios lugares y compactar siempre.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "O'Neil y otros, The Log-Structured Merge-Tree (1996), abstract: https://www.cs.umb.edu/~poneil/lsmtree.pdf"
@@ -19,7 +19,7 @@ fuentes:
   - "Bases-de-datos/.investigacion/interior-del-motor.md (sección 4)"
 aliases: [LSM, LSM-tree, log-structured merge-tree, memtable, SSTable, tombstone, compactación LSM, amplificación de escritura, write amplification]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Árbol LSM

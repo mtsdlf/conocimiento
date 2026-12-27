@@ -2,7 +2,7 @@
 resumen: >-
   Medir un modelo es estimar, con casos que no usó para aprender, cuánto se equivoca, a quién le
   falla y qué decisión conviene tomar con su respuesta.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Van Calster y otros, guía del grupo STRATOS sobre medidas de desempeño para IA predictiva en medicina (preprint, primera versión de diciembre de 2024), abstract y pasajes: https://arxiv.org/pdf/2412.10288"
@@ -11,7 +11,7 @@ fuentes:
   - "Machine-learning/.investigacion/medicion-y-posicion-contraria.md (secciones 1 a 4)"
 aliases: [evaluación de modelos, model evaluation, métricas de modelos, desempeño de un modelo]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Medición de modelos

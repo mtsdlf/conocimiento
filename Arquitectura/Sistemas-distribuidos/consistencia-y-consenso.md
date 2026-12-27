@@ -3,7 +3,7 @@ resumen: >-
   La consistencia dice qué puede devolver una lectura cuando hay varias copias; el consenso es cómo
   varios nodos acuerdan un valor o un orden aunque algunos fallen. El segundo es la forma habitual de
   dar la consistencia más fuerte, y se paga con idas y vueltas a una mayoría.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Herlihy y Wing, Linearizability (TOPLAS 1990), pasajes: https://cs.brown.edu/~mph/HerlihyW90/p463-herlihy.pdf"
@@ -24,7 +24,7 @@ fuentes:
   - "Arquitectura/.investigacion/datos-repartidos.md, sección 3"
 aliases: [consistencia, consenso, consensus, linealizabilidad, linearizability, consistencia fuerte, consistencia eventual, eventual consistency, teorema CAP, CAP, PACELC, Raft, quórum, elección de líder, lease, permiso con vencimiento, fencing, fencing token, lock distribuido, distributed lock]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Consistencia y consenso

@@ -3,7 +3,7 @@ resumen: >-
   Procesamiento es la parte de una plataforma de datos que ejecuta los cálculos: divide el trabajo
   en pedazos que corren a la vez, mueve los datos entre ellos cuando hace falta y se recupera si un
   pedazo falla.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Dean y Ghemawat, MapReduce (OSDI 2004), secciones 3, 4 y 5.4-5.5, pasajes: https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf"
@@ -15,7 +15,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/fundamentos-y-posicion-contraria.md (sección 4.1)"
 aliases: [procesamiento distribuido, distributed processing, cómputo distribuido, big data]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Procesamiento

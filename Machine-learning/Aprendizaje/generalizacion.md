@@ -2,7 +2,7 @@
 resumen: >-
   Un modelo generaliza cuando acierta en casos que no vio; para saberlo hay que probarlo con datos
   apartados de una manera que imite cómo se va a usar.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "James y otros, ISLP, secciones 2.2, 5.1, 6.2 y 10.8: https://hastie.su.domains/ISLP/ISLP_website.pdf.download.html"
@@ -21,7 +21,7 @@ fuentes:
   - "Machine-learning/.investigacion/aprendizaje.md (sección 2)"
 aliases: [sobreajuste, overfitting, subajuste, underfitting, validación cruzada, cross-validation, partición temporal, partición por grupo, regularización, sesgo y varianza, doble descenso, double descent, train test split]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Generalización

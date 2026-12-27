@@ -2,7 +2,7 @@
 resumen: >-
   Ficha de plataformas de eventos: qué log, qué motor de flujo y qué captura de cambios hay, en qué
   versión estaban el 2026-12-26 y qué valores por defecto conviene revisar antes de producción.
-estado: borrador
+estado: vigente
 estabilidad: volatil
 fuentes:
   - "Apache Kafka, descargas: https://kafka.apache.org/community/downloads/"
@@ -30,7 +30,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/eventos.md (secciones 1 a 7)"
 aliases: [Kafka, Apache Kafka, Flink, Apache Flink, Debezium, Pulsar, Redpanda, Kinesis, Confluent, herramientas de streaming]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Plataformas de eventos

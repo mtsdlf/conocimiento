@@ -2,7 +2,7 @@
 resumen: >-
   Explicar un modelo es decir cuánto pesó cada variable en sus predicciones; describe cómo responde
   el modelo, y no prueba qué causa el resultado ni que la decisión sea justa.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Lundberg y Lee, A Unified Approach to Interpreting Model Predictions (SHAP, 2017), abstract: https://arxiv.org/abs/1705.07874"
@@ -17,7 +17,7 @@ fuentes:
   - "Machine-learning/.investigacion/aprendizaje.md (sección 6)"
 aliases: [explicabilidad, interpretabilidad, explainability, XAI, SHAP, valores de Shapley, importancia de variables, feature importance, importancia por permutación]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Explicabilidad de modelos

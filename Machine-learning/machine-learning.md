@@ -2,7 +2,7 @@
 resumen: >-
   Machine learning es ajustar una función a partir de ejemplos para que acierte en casos que
   todavía no vio, y mantenerla útil cuando esos casos cambian.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Zinkevich, Rules of ML, reglas citadas; practicante de Google: https://developers.google.com/machine-learning/guides/rules-of-ml"
@@ -13,7 +13,7 @@ fuentes:
   - "Machine-learning/.investigacion/variables-y-operacion.md"
 aliases: [ML, aprendizaje automático, aprendizaje supervisado, modelo predictivo, MLOps, ML engineering]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Machine learning

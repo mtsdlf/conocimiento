@@ -2,7 +2,7 @@
 resumen: >-
   El optimizador traduce una consulta SQL al plan que estima más barato: calcula cuántas filas saldrán de
   cada paso con estadísticas de una muestra, y casi todos sus errores graves vienen de esa estimación.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Leis y otros, How Good Are Query Optimizers, Really? (PVLDB 9(3), 2015), §3, §4 y conclusiones: https://www.vldb.org/pvldb/vol9/p204-leis.pdf"
@@ -19,7 +19,7 @@ fuentes:
   - "Bases-de-datos/.investigacion/interior-del-motor.md (sección 6)"
 aliases: [optimizador, planificador, query optimizer, query planner, estimación de cardinalidad, cardinalidad, plan flip, nested loop, hash join, merge join, estadísticas del planificador]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Optimizador de consultas

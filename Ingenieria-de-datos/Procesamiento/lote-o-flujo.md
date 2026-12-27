@@ -3,7 +3,7 @@ resumen: >-
   Lote o flujo son dos decisiones en una: si cada corrida calcula todo o solo lo nuevo, y con cuánta
   demora llega el resultado; un proceso continuo se justifica cuando alguien o algo actúa sobre el
   dato en segundos.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Akidau y otros, The Dataflow Model (PVLDB 8(12), 2015), secciones 1 y 2.3, pasajes; autores de Google: https://www.vldb.org/pvldb/vol8/p1792-Akidau.pdf"
@@ -19,7 +19,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/fundamentos-y-posicion-contraria.md (sección 4.3)"
 aliases: [batch o streaming, batch vs streaming, tiempo real, real time, streaming, microlote, micro-batch, arquitectura Lambda, arquitectura Kappa, procesamiento incremental]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Lote o flujo

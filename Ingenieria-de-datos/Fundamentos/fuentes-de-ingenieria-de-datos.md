@@ -2,7 +2,7 @@
 resumen: >-
   La bibliografía de ingeniería de datos ordenada por lo que se necesita resolver: qué parte leer de
   cada fuente, en qué fijarse, si es gratis y cuánto de ella se leyó para escribir este tema.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Cada fuente está enlazada en el cuerpo, con lo que se leyó de ella"
@@ -10,7 +10,7 @@ fuentes:
   - "Bases-de-datos/.investigacion/interior-del-motor.md y Arquitectura/.investigacion/datos-repartidos.md (2026-12-26)"
 aliases: [bibliografía de ingeniería de datos, qué leer de ingeniería de datos, libros de ingeniería de datos, papers de datos, data engineering reading list]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Fuentes de ingeniería de datos

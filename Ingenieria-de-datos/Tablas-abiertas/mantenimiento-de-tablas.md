@@ -3,7 +3,7 @@ resumen: >-
   El mantenimiento de tablas es el trabajo periódico que mantiene barata y rápida una tabla abierta:
   ordenar y compactar sus archivos, vencer versiones viejas y borrar restos, sin tocar lo que un lector
   o un escritor todavía necesita.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Apache Iceberg, Maintenance: https://iceberg.apache.org/docs/latest/maintenance/"
@@ -15,7 +15,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/tablas-abiertas.md (sección 7)"
 aliases: [compactación, compaction, small files, archivos chicos, vacuum, expirar snapshots, archivos huérfanos, orphan files, clustering, z-order, diseño físico, particionado de tablas]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Mantenimiento de tablas

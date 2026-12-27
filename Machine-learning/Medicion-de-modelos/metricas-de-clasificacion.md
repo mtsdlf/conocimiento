@@ -3,7 +3,7 @@ resumen: >-
   Las métricas de clasificación cuentan de qué maneras se equivoca un modelo que separa casos en
   clases: cuántos positivos encuentra, cuántas de sus alertas son ciertas y qué tan bien ordena los
   casos.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "scikit-learn, Metrics and scoring, secciones citadas: https://scikit-learn.org/stable/modules/model_evaluation.html"
@@ -16,7 +16,7 @@ fuentes:
   - "Machine-learning/.investigacion/medicion-y-posicion-contraria.md (sección 1)"
 aliases: [matriz de confusión, confusion matrix, acierto, accuracy, precisión, precision, exhaustividad, recall, sensibilidad, especificidad, F1, AUC, AUROC, AUPRC, curva ROC, curva precisión-exhaustividad, clases desbalanceadas, class imbalance]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Métricas de clasificación
