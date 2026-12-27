@@ -2,7 +2,7 @@
 resumen: >-
   Construir variables es convertir los datos de un caso en columnas que un modelo pueda aprovechar:
   categorías, fechas, historia y faltantes pasan a números con reglas que después se repiten igual al predecir.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "scikit-learn, Preprocessing data, secciones de categorías y Target Encoder: https://scikit-learn.org/stable/modules/preprocessing.html"
@@ -16,7 +16,7 @@ fuentes:
   - "Machine-learning/.investigacion/variables-y-operacion.md (sección 1)"
 aliases: [feature engineering, ingeniería de variables, ingeniería de características, one-hot, target encoding, codificación por la etiqueta, imputación, valores faltantes]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Construcción de variables

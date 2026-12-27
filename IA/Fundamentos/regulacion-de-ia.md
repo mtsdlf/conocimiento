@@ -3,7 +3,7 @@ resumen: >-
   La regulación de IA vigente más desarrollada, la de la Unión Europea, exige según el riesgo del uso y no
   según el modelo: prohíbe algunos usos, pide controles en los de alto riesgo y transparencia en otros, con
   fechas escalonadas hasta 2030; los marcos de NIST e ISO son voluntarios.
-estado: borrador
+estado: vigente
 estabilidad: volatil
 fuentes:
   - "Reglamento (UE) 2024/1689, texto original, considerando 12, arts. 2, 3, 5, 6, 12, 14, 25, 26, 50, 86, 99, 101, 111, 113 y anexo III: https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
@@ -19,7 +19,7 @@ fuentes:
   - "IA/.investigacion/agentes-identidad-y-regulacion.md (sección 3)"
 aliases: [AI Act, Reglamento de IA, ley de IA, EU AI Act, Digital Omnibus on AI, NIST AI RMF, SI RMF, ISO 42001, alto riesgo, regulación de inteligencia artificial]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Regulación de IA

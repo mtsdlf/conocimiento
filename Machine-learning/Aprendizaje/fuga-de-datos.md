@@ -2,7 +2,7 @@
 resumen: >-
   Hay fuga de datos cuando el modelo se entrena o se evalúa con información que no va a tener al
   predecir; los resultados de prueba salen inflados y en producción se caen.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Kapoor y Narayanan, Leakage and the reproducibility crisis in ML-based science, preprint v1 (2022), taxonomía y caso: https://arxiv.org/abs/2207.07048"
@@ -17,7 +17,7 @@ fuentes:
   - "Machine-learning/.investigacion/simulaciones.md (fuga.py y pruebas_fuga.py)"
 aliases: [fuga, data leakage, leakage, fuga del objetivo, target leakage, fuga temporal, contaminación entre entrenamiento y prueba, train-test contamination]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Fuga de datos

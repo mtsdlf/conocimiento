@@ -2,7 +2,7 @@
 resumen: >-
   Reentrenar es volver a ajustar el modelo con datos más nuevos; conviene cuando se midió que envejece, con
   etiquetas ya maduras y con las mismas compuertas que cualquier versión nueva.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Breck y otros, The ML Test Score (2017), pruebas Model 4 y Monitor 4: https://research.google.com/pubs/archive/aad9f93b86b7addfea4c419b9100c6cdd26cacea.pdf"
@@ -20,7 +20,7 @@ fuentes:
   - "Machine-learning/.investigacion/variables-y-operacion.md (secciones 6.3 a 6.5 y 7)"
 aliases: [retraining, reentrenar, model staleness, envejecimiento del modelo, delayed feedback, etiqueta demorada, etiquetas selectivas, selective labels, bucle de realimentación, feedback loop, performative prediction]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Reentrenamiento

@@ -2,7 +2,7 @@
 resumen: >-
   Servir modelos es operar un modelo de lenguaje en hardware propio o alquilado: decidir cuántos
   pedidos entran a la vez, cómo se reparte el modelo entre GPU y a qué réplica va cada pedido.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Austin y otros, How to Scale Your Model, capítulo de inferencia, pasajes: https://jax-ml.github.io/scaling-book/inference/"
@@ -13,7 +13,7 @@ fuentes:
   - "IA/.investigacion/servir-modelos-e-indice-vectorial.md"
 aliases: [model serving, LLM serving autoalojado, autoalojar un modelo, self-hosted LLM, servidor de modelos]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Servir modelos

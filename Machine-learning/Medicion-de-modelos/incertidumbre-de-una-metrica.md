@@ -3,14 +3,14 @@ resumen: >-
   La incertidumbre de una métrica es cuánto habría cambiado el número si al conjunto de prueba le
   hubieran tocado otros casos o si el modelo se hubiera entrenado otra vez; sin ella no se sabe si
   una mejora existe.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Bouthillier y otros, Accounting for Variance in Machine Learning Benchmarks (MLSys 2021), muestreo del conjunto de prueba, resultados y recomendaciones: https://arxiv.org/pdf/2103.03098"
   - "Machine-learning/.investigacion/medicion-y-posicion-contraria.md (sección 1)"
 aliases: [intervalo de confianza de una métrica, varianza de una métrica, ruido de evaluación, bootstrap, comparación de modelos, significancia de una mejora]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Incertidumbre de una métrica

@@ -2,7 +2,7 @@
 resumen: >-
   Medir por segmentos es repetir las métricas de un modelo en cada grupo de casos, para ver a quién
   le falla lo que el promedio da por bueno.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Buolamwini y Gebru, Gender Shades (FAT* 2018), abstract y tablas: http://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf"
@@ -16,7 +16,7 @@ fuentes:
   - "Machine-learning/.investigacion/medicion-y-posicion-contraria.md (sección 4)"
 aliases: [evaluación por segmentos, sliced evaluation, disaggregated evaluation, equidad algorítmica, fairness, sesgo algorítmico, algorithmic bias, equalized odds, paridad predictiva, COMPAS]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Medición por segmentos

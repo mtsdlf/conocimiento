@@ -2,7 +2,7 @@
 resumen: >-
   Versiones, licencias y valores por defecto de las herramientas para entrenar, registrar, servir y
   monitorear modelos, consultados el 2026-12-26.
-estado: borrador
+estado: vigente
 estabilidad: volatil
 fuentes:
   - "GitHub, último release y licencia de cada repositorio enlazado en las tablas (API, 2026-12-26)"
@@ -24,7 +24,7 @@ fuentes:
   - "Machine-learning/.investigacion/medicion-y-posicion-contraria.md (sección Volátil)"
 aliases: [herramientas de ML, herramientas de MLOps, MLOps tools, scikit-learn, XGBoost, LightGBM, CatBoost, MLflow, Feast, KServe, BentoML, Evidently, TabPFN]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Herramientas de machine learning

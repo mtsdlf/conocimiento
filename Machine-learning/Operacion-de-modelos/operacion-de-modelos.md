@@ -2,7 +2,7 @@
 resumen: >-
   La operación de modelos es lo que mantiene útil a un modelo después de entrenarlo: poder rehacerlo,
   publicarlo y volver atrás, hacerlo responder, vigilarlo y volver a entrenarlo cuando hay evidencia.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Sculley y otros, Hidden Technical Debt in ML Systems (NeurIPS 2015); experiencia de Google: https://proceedings.neurips.cc/paper_files/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf"
@@ -13,7 +13,7 @@ fuentes:
   - "Machine-learning/.investigacion/variables-y-operacion.md (secciones 0 y 3 a 7)"
 aliases: [MLOps, operación de ML, modelos en producción, ML Test Score, ciclo de vida del modelo]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Operación de modelos

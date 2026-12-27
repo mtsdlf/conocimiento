@@ -2,7 +2,7 @@
 resumen: >-
   El paralelismo de inferencia es usar varias GPU para atender un mismo modelo: repetirlo entero,
   partirlo para que entre o responda antes, o darle a cada fase de la respuesta sus propias GPU.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "vLLM, Parallelism and Scaling: https://docs.vllm.ai/en/latest/serving/parallelism_scaling/"
@@ -20,7 +20,7 @@ fuentes:
   - "IA/.investigacion/servir-modelos-e-indice-vectorial.md (sección 2)"
 aliases: [tensor parallelism, pipeline parallelism, data parallelism, expert parallelism, paralelismo por tensor, paralelismo por etapas, prefill y decode separados, disaggregated serving, inferencia distribuida]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Paralelismo de inferencia

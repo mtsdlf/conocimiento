@@ -2,7 +2,7 @@
 resumen: >-
   Una familia de modelos es la forma que puede tomar la función que se ajusta; para tablas se empieza
   por una línea base y un modelo lineal, y se pasa a conjuntos de árboles si la mejora lo justifica.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "James y otros, ISLP, secciones 6.2, 8.2 y 10.6: https://hastie.su.domains/ISLP/ISLP_website.pdf.download.html"
@@ -23,7 +23,7 @@ fuentes:
   - "Machine-learning/.investigacion/aprendizaje.md (sección 4)"
 aliases: [algoritmos de machine learning, línea base, baseline, regresión logística, árbol de decisión, bosque aleatorio, random forest, gradient boosting, boosting, GBDT, modelo fundacional tabular, tabular foundation model]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Familias de modelos

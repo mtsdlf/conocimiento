@@ -2,7 +2,7 @@
 resumen: >-
   La pérdida es el número que mide cuánto se equivoca un modelo sobre los ejemplos, y la optimización
   es el procedimiento que mueve sus parámetros para achicarlo.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "James y otros, ISLP, sección 10.7: https://hastie.su.domains/ISLP/ISLP_website.pdf.download.html"
@@ -14,7 +14,7 @@ fuentes:
   - "Machine-learning/.investigacion/aprendizaje.md (sección 1)"
 aliases: [función de pérdida, loss, loss function, función de costo, descenso por gradiente, gradient descent, SGD, tasa de aprendizaje, learning rate, log-loss, entropía cruzada]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Pérdida y optimización

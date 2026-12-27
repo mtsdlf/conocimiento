@@ -2,7 +2,7 @@
 resumen: >-
   El error de predicción es la distancia entre la cantidad que un modelo anunció y la que ocurrió;
   según cómo se promedien esas distancias, se premia a un modelo distinto.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Hyndman y Athanasopoulos, Forecasting: Principles and Practice (3.ª ed.), sección 5.8 y pasaje sobre medianas: https://otexts.com/fpp3/accuracy.html"
@@ -11,7 +11,7 @@ fuentes:
   - "Machine-learning/.investigacion/medicion-y-posicion-contraria.md (sección 1)"
 aliases: [error de regresión, regression error, MAE, RMSE, MSE, MAPE, sMAPE, MASE, error absoluto medio, raíz del error cuadrático medio, métricas de regresión]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Error de predicción

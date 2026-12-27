@@ -2,7 +2,7 @@
 resumen: >-
   El ruteo por caché de prefijo manda cada pedido a la réplica que ya leyó el comienzo de su prompt,
   para no pagar esa lectura otra vez, y lo desvía cuando esa réplica está demasiado cargada.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "vLLM, diseño de Automatic Prefix Caching: https://docs.vllm.ai/en/latest/design/prefix_caching/"
@@ -19,7 +19,7 @@ fuentes:
   - "IA/.investigacion/servir-modelos-e-indice-vectorial.md (sección 3)"
 aliases: [prefix-aware routing, prefix caching, caché de prefijo, KV-aware routing, cache-aware routing, RadixAttention, cache salt, sal de caché]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Ruteo por caché de prefijo

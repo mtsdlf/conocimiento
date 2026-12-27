@@ -2,7 +2,7 @@
 resumen: >-
   Las variables son los datos con los que un modelo ve cada caso: columnas calculadas a partir de la
   historia, con lo que se sabía en el momento de predecir y con la misma cuenta al entrenar y al responder.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Sculley y otros, Hidden Technical Debt in ML Systems (NeurIPS 2015); experiencia de Google: https://proceedings.neurips.cc/paper_files/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf"
@@ -11,7 +11,7 @@ fuentes:
   - "Machine-learning/.investigacion/variables-y-operacion.md (secciones 0 a 2)"
 aliases: [features, feature, atributos, predictores, ingeniería de variables]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Variables

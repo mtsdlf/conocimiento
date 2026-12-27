@@ -2,7 +2,7 @@
 resumen: >-
   Una variable es correcta en el tiempo cuando cada ejemplo de entrenamiento usa solo lo que el sistema
   sabía en el instante de predecir, y cuando producción calcula ese mismo valor de la misma manera.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Feast, Point-in-time joins: https://docs.feast.dev/getting-started/concepts/point-in-time-joins"
@@ -14,7 +14,7 @@ fuentes:
   - "Machine-learning/.investigacion/variables-y-operacion.md (sección 2)"
 aliases: [point-in-time join, point-in-time correctness, unión por instante, as-of join, training-serving skew, desvío entre entrenar y servir, feature store, almacén de variables, time travel]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Variables correctas en el tiempo

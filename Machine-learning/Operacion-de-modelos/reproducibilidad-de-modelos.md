@@ -2,7 +2,7 @@
 resumen: >-
   Un modelo es reproducible cuando se puede volver a obtener, o explicar por qué no sale igual, a partir
   del código, los datos, los parámetros, las semillas y el entorno con que se entrenó.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Breck y otros, The ML Test Score (2017), pruebas Model 1 e Infra 1: https://research.google.com/pubs/archive/aad9f93b86b7addfea4c419b9100c6cdd26cacea.pdf"
@@ -14,7 +14,7 @@ fuentes:
   - "Machine-learning/.investigacion/variables-y-operacion.md (sección 3)"
 aliases: [reproducibilidad, reproducibility, semilla, random seed, determinismo, linaje del modelo, seguimiento de experimentos, experiment tracking]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Reproducibilidad de modelos

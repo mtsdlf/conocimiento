@@ -2,14 +2,14 @@
 resumen: >-
   La bibliografía de machine learning ordenada por lo que se necesita resolver: qué parte leer de cada
   fuente, en qué fijarse y cuánto de ella se leyó para escribir este tema.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Cada fuente está enlazada en el cuerpo, con lo que se leyó de ella"
   - "Machine-learning/.investigacion/ (tres informes del 2026-12-26)"
 aliases: [bibliografía de machine learning, qué leer de machine learning, libros de machine learning, papers de machine learning, machine learning reading list]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Fuentes de machine learning

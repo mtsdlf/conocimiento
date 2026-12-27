@@ -3,7 +3,7 @@ resumen: >-
   Nueve pasos para aprender machine learning programando y viniendo de infraestructura: cada uno pide
   escribir una predicción antes de leer, se corre en una máquina común y el recorrido termina con un
   modelo chico promovido, vigilado y revertido.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Ejercicios y cuentas propios, ejecutados el 2026-12-26 con Python 3.14.7, scikit-learn 1.10.0, numpy 2.5.5 y scipy 1.18.1; datos generados con semilla fija"
@@ -13,7 +13,7 @@ fuentes:
   - "Machine-learning/.investigacion/ (tres informes del 2026-12-26)"
 aliases: [aprender machine learning, ejercicios de machine learning, curso de machine learning, machine learning roadmap, práctica de MLOps]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Ruta de machine learning
