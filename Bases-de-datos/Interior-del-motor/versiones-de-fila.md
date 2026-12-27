@@ -2,7 +2,7 @@
 resumen: >-
   Con versiones de fila (MVCC), modificar una fila crea una versión nueva y conserva la anterior para
   quien ya estaba leyendo; así leer no bloquea a escribir, a cambio de limpiar lo que ya nadie ve.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "PostgreSQL Documentation, Routine Vacuuming: https://www.postgresql.org/docs/current/routine-vacuuming.html (párrafos pertinentes)"
@@ -18,7 +18,7 @@ fuentes:
   - "Bases-de-datos/.investigacion/interior-del-motor.md (sección 5)"
 aliases: [MVCC, multiversion concurrency control, vacuum, autovacuum, bloat, hinchazón de tabla, undo log, HOT, wraparound, versión muerta, dead tuple]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Versiones de fila

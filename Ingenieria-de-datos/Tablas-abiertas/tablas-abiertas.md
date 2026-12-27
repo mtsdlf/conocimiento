@@ -3,7 +3,7 @@ resumen: >-
   Una tabla abierta es un conjunto de archivos en un almacenamiento barato, más una capa de metadatos
   que dice cuáles forman cada versión; con eso, varios motores pueden leerla y escribirla sin ver
   cambios a medio hacer.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Apache Iceberg, Table Spec, secciones Overview, Goals, Optimistic Concurrency y Commit Conflict Resolution: https://iceberg.apache.org/spec/"
@@ -14,7 +14,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/fundamentos-y-posicion-contraria.md (sección 4.2)"
 aliases: [open table formats, tablas de lakehouse, lakehouse por dentro, open tables]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Tablas abiertas

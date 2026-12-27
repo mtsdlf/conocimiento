@@ -3,7 +3,7 @@ resumen: >-
   La arquitectura de datos decide qué piezas tiene una plataforma, quién gobierna los datos que
   pasan por ellas, cuánto cuestan y cómo se cambian; empieza por requisitos con número y termina en
   un plan para migrar o recuperarse.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Databricks, What is the medallion lakehouse architecture?; parte interesada: https://docs.databricks.com/aws/en/lakehouse/medallion"
@@ -12,7 +12,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/fundamentos-y-posicion-contraria.md (secciones 4.1 a 4.8)"
 aliases: [data architecture, arquitectura de una plataforma de datos, medallón, medallion architecture]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Arquitectura de datos

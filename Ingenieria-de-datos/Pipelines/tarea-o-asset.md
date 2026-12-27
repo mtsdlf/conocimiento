@@ -3,7 +3,7 @@ resumen: >-
   Un orquestador puede recibir tareas, que son pasos que se ejecutan, o assets, que son datos que
   tienen que existir junto con la forma de producirlos; la elección decide si el sistema sabe que un
   paso terminó o que una tabla está al día.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Dagster, Assets (proveedor): https://docs.dagster.io/guides/build/assets"
@@ -17,7 +17,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/pipelines.md (sección 3)"
 aliases: [asset, software-defined asset, orquestación por assets, orquestación declarativa, data-aware scheduling]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Tarea o asset

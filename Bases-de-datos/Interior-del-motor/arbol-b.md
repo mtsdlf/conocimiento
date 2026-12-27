@@ -2,7 +2,7 @@
 resumen: >-
   Un árbol B es un índice ordenado hecho de páginas en niveles: cada página de arriba dice en qué página
   de abajo seguir, y así una búsqueda entre millones de claves lee tres o cuatro.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "PostgreSQL Documentation, B-Tree Indexes: https://www.postgresql.org/docs/current/btree.html (párrafos pertinentes)"
@@ -15,7 +15,7 @@ fuentes:
   - "Bases-de-datos/.investigacion/interior-del-motor.md (sección 3)"
 aliases: [B-tree, árbol B+, B+tree, btree, page split, división de página, índice clustered, índice agrupado]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Árbol B

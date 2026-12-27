@@ -3,7 +3,7 @@ resumen: >-
   La elección entre un warehouse integrado y un lakehouse abierto se decide por quién gobierna el
   catálogo y qué motores pueden escribir las tablas; que los archivos sean abiertos no alcanza para
   poder irse.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Stonebraker y Pavlo, What Goes Around Comes Around... And Around (SIGMOD Record 53(2), 2024), introducción y conclusión; resto por fragmentos: https://db.cs.cmu.edu/papers/2024/whatgoesaround-sigmodrec2024.pdf"
@@ -16,7 +16,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/fundamentos-y-posicion-contraria.md (sección 4.2)"
 aliases: [data warehouse vs lakehouse, lakehouse, encierro de proveedor, vendor lock-in, costo de salida]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Warehouse o lakehouse

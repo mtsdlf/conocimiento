@@ -3,7 +3,7 @@ resumen: >-
   Un formato de tabla es una especificación de metadatos que dice qué archivos forman cada versión de
   una tabla, de modo que publicar un cambio sea reemplazar una referencia y que cada lector vea una
   versión completa.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Apache Iceberg, Table Spec, versiones, Overview, Manifests, Scan Planning y apéndice E: https://iceberg.apache.org/spec/"
@@ -16,7 +16,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/tablas-abiertas.md (sección 3)"
 aliases: [table format, open table format, snapshot de tabla, time travel, manifiesto, log de transacciones de una tabla]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Formato de tabla

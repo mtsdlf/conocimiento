@@ -3,7 +3,7 @@ resumen: >-
   Migrar es cambiar de plataforma con la vieja todavía en pie; recuperarse es volver a un estado
   bueno después de una falla. Las dos dependen de comparar estados y de conservar un punto al que
   volver.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Uber, How Uber Migrated from Hive to Spark SQL for ETL Workloads (2025); leído solo por extracto, sin usar sus cifras: https://www.uber.com/en-GB/blog/how-uber-migrated-from-hive-to-spark-sql-for-etl-workloads/"
@@ -20,7 +20,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/arquitectura-de-datos.md (sección 6)"
 aliases: [migración de plataforma de datos, corrida en sombra, shadow run, recuperación ante desastres, disaster recovery, rollback de tablas]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Migración y recuperación

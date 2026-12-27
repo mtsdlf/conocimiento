@@ -2,7 +2,7 @@
 resumen: >-
   Los cambios por fila son la forma de borrar o corregir filas en archivos que no se modifican: se
   reescribe el archivo entero al escribir, o se anota qué filas ya no valen y se combina al leer.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Apache Iceberg, Table Spec, Row-level Deletes, Scan Planning, Delete Formats y apéndice E: https://iceberg.apache.org/spec/"
@@ -14,7 +14,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/tablas-abiertas.md (sección 5)"
 aliases: [copy-on-write, merge-on-read, CoW, MoR, deletion vector, vector de borrado, equality delete, position delete, upsert, row-level deletes]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Cambios por fila

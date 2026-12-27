@@ -2,7 +2,7 @@
 resumen: >-
   Versiones, soporte por motor, valores por defecto e interoperabilidad de los formatos de tabla y los
   catálogos abiertos, copiados de sus páginas oficiales el 2026-12-26.
-estado: borrador
+estado: vigente
 estabilidad: volatil
 fuentes:
   - "Apache Iceberg, spec, releases, status, matriz de motores y configuración: https://iceberg.apache.org/spec/, https://iceberg.apache.org/releases/, https://iceberg.apache.org/status/, https://iceberg.apache.org/multi-engine-support/, https://iceberg.apache.org/docs/latest/configuration/ y https://iceberg.apache.org/docs/latest/spark-procedures/"
@@ -14,7 +14,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/tablas-abiertas.md (secciones 4 a 9)"
 aliases: [iceberg, delta lake, hudi, ducklake, polaris, unity catalog, nessie, gravitino, uniform, soporte de iceberg por motor]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Formatos de tabla y catálogos

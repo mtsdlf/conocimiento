@@ -2,7 +2,7 @@
 resumen: >-
   La ejecución vectorizada corre un plan pasando lotes de unos mil valores por columna de un paso al
   siguiente, en lugar de una fila por vez; así reparte el costo de cada llamada y aprovecha el procesador.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Boncz, Zukowski y Nes, MonetDB/X100: Hyper-Pipelining Query Execution (CIDR 2005), abstract y §5.1.1: https://www.cidrdb.org/cidr2005/papers/P19.pdf"
@@ -14,7 +14,7 @@ fuentes:
   - "Bases-de-datos/.investigacion/interior-del-motor.md (sección 7)"
 aliases: [vectorización, vectorized execution, modelo Volcano, modelo iterador, tuple-at-a-time, compilación de consultas, query compilation, JIT, ejecutor]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Ejecución vectorizada

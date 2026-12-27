@@ -3,7 +3,7 @@ resumen: >-
   El interior del motor es cómo una base de datos guarda, protege y busca los datos por dentro:
   páginas e índices en el almacenamiento, registro de escrituras y versiones de fila en las
   transacciones, y un optimizador y un ejecutor para las consultas.
-estado: borrador
+estado: vigente
 estabilidad: estable
 fuentes:
   - "Hellerstein, Stonebraker y Hamilton, Architecture of a Database System (2007), §5.1 y 5.2: https://courses.cs.washington.edu/courses/cse544/20wi/papers/DBArchitecture.pdf"
@@ -13,7 +13,7 @@ fuentes:
   - "Bases-de-datos/.investigacion/interior-del-motor.md"
 aliases: [internals, database internals, motor de almacenamiento, storage engine, arquitectura de una base de datos]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Interior del motor

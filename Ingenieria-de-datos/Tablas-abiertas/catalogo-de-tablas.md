@@ -3,7 +3,7 @@ resumen: >-
   Un catálogo de tablas es el servicio que, dado el nombre de una tabla, dice cuál es su versión vigente
   y cambia esa referencia de forma atómica; en muchos diseños también decide quién accede y entrega las
   credenciales para leer los archivos.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Apache Iceberg, REST Catalog, OpenAPI (commit, credenciales, transacciones y cabeceras): https://github.com/apache/iceberg/blob/main/open-api/rest-catalog-open-api.yaml"
@@ -19,7 +19,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/fundamentos-y-posicion-contraria.md (sección 4.2)"
 aliases: [catálogo, table catalog, metastore, REST catalog, Iceberg REST catalog, credential vending, credenciales temporales, catálogo técnico]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Catálogo de tablas

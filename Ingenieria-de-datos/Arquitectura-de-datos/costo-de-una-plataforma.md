@@ -3,7 +3,7 @@ resumen: >-
   El costo de una plataforma de datos se entiende cuando se lo divide por algo que alguien usa, como
   un tablero servido o un millón de eventos, y se separa lo que gastan las consultas de lo que se
   paga sin que nadie lo use.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Snowflake, QUERY_ATTRIBUTION_HISTORY, notas de uso; leído el 2026-12-26: https://docs.snowflake.com/en/sql-reference/account-usage/query_attribution_history"
@@ -15,7 +15,7 @@ fuentes:
   - "Ingenieria-de-datos/.investigacion/fundamentos-y-posicion-contraria.md (sección 4.4)"
 aliases: [costo de la plataforma de datos, FinOps de datos, costo por consulta, cómputo ocioso, idle]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Costo de una plataforma

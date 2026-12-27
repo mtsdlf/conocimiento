@@ -2,14 +2,14 @@
 resumen: >-
   Los términos de ingeniería de datos en una línea cada uno, con su nombre en inglés y la nota que los
   explica, más las palabras que cambian de significado según quién las use.
-estado: borrador
+estado: vigente
 estabilidad: semi
 fuentes:
   - "Las notas que enlaza cada término, con sus propias fuentes; las definiciones de una línea son de esta base"
   - "Ingenieria-de-datos/.investigacion/, Bases-de-datos/.investigacion/interior-del-motor.md y Arquitectura/.investigacion/datos-repartidos.md"
 aliases: [glosario de datos, términos de ingeniería de datos, vocabulario de ingeniería de datos, data engineering glossary]
 creado: 2026-12-26
-revisado:
+revisado: 2026-12-27
 ---
 
 # Glosario de ingeniería de datos
