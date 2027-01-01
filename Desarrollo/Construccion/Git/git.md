@@ -16,6 +16,9 @@ Git es el sistema de control de versiones del desarrollo: guarda cada versión c
 una base de objetos direccionada por contenido, nombra commits con punteros baratos y combina
 historiales que divergieron.
 
+Si nunca lo usaste, alcanza con [Git para empezar](git-para-empezar.md): guardar versiones, subirlas y
+volver atrás, sin el modelo por dentro. Esta entrada explica lo demás.
+
 Dentro de [Construcción](../construccion.md), en [Desarrollo](../../desarrollo.md), versiona lo que sale de
 la [plantilla de proyecto](../plantilla-de-proyecto.md), y
 [Configuración](../Configuracion/configuracion.md) decide qué queda fuera del historial. Esta parte trata la
@@ -51,6 +54,7 @@ todas las refs del original, para respaldo, cache de CI o réplica.
 
 En orden de lectura, de lo de adentro a lo de afuera:
 
+- [Git para empezar](git-para-empezar.md) — los comandos de todos los días para quien nunca lo usó.
 - [Modelo de objetos de Git](modelo-de-objetos-de-git.md) — blobs, trees, commits y tags en una base direccionada por
   contenido; la base de todas las demás notas.
 - [Index de Git](index-de-git.md) — el área donde se arma el próximo commit; leerla para commitear solo una

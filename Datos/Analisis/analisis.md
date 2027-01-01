@@ -118,4 +118,5 @@ La mayoría de las fallas nacen antes de la consulta o después del gráfico, no
 - [SQL para análisis](sql-para-analisis.md) — el grano y para qué usa el analista cada pieza del lenguaje (joins y fan-out, agregación, NULL, ventanas); el lenguaje está en [SQL](../../Bases-de-datos/SQL/sql.md) de Bases de datos.
 - [Análisis exploratorio](analisis-exploratorio.md) — mirar los datos antes de resumirlos, para generar hipótesis.
 - [Segmentación de clientes](segmentacion-de-clientes.md) — agrupar clientes por lo que compran, con RFM, y en qué se diferencia de una cohorte.
+- [pandas](pandas.md) — leer, limpiar, cruzar y agrupar tablas en Python con pasos que otra persona puede repetir.
 - [Herramientas del analista](herramientas-del-analista.md) — ficha con planilla, SQL y Python, con versiones a 2026-11-27.
