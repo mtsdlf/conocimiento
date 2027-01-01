@@ -113,5 +113,8 @@ Con `lag` se calcula cuántos días pasan entre compras, que entra en la recenci
 el `acumulado` de esta consulta les da el mismo valor a las dos filas, por el marco por defecto que
 explica [funciones de ventana](../../Bases-de-datos/SQL/funciones-de-ventana.md#acumulados-y-el-marco-por-defecto).
 
+Para guardar cada consulta con sus versiones y poder mostrar cómo salió un número, [Git para
+empezar](../../Desarrollo/Construccion/Git/git-para-empezar.md).
+
 > [!NOTE]
 > Sin fuente todavía: un libro o curso de referencia sobre SQL para análisis como tema.

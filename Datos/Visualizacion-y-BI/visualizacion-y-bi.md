@@ -94,4 +94,6 @@ decisión asociada. Cómo se aplica está en [tablero](tablero.md).
 - [Capa semántica](capa-semantica.md) — donde cada métrica se define una sola vez para todas las herramientas.
 - [Contar con datos](contar-con-datos.md) — cómo se presenta un hallazgo a quien tiene que actuar, y qué afirma el número.
 - [BI sobre el software de gestión](BI-sobre-software-de-gestion/bi-sobre-software-de-gestion.md) — el BI que se arma con los datos de un sistema de gestión: extraer, hechos y dimensiones de gestión, historia, varias fuentes, empresas y monedas, la Argentina y la conciliación con el balance.
+- [DAX](dax.md) — las fórmulas de Power BI: medidas, contexto de filtro y comparación con el año anterior.
+- [Permisos por fila en Power BI](permisos-por-fila-en-power-bi.md) — que cada persona vea solo sus filas, y lo que eso no protege.
 - [Herramientas de BI](herramientas-de-bi.md) — ficha: licencias y precios públicos de cinco herramientas de BI, copiados el 2026-11-27.

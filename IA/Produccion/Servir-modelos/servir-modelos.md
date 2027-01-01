@@ -104,6 +104,7 @@ entre clientes, que se explica en [ruteo por caché de prefijo](ruteo-por-cache-
 - [Memoria y concurrencia](memoria-y-concurrencia.md): qué ocupa la GPU, cuántos pedidos entran, y qué hacer cuando no alcanza: agrupar, desalojar, partir el prefill, limitar y escalar.
 - [Paralelismo de inferencia](paralelismo-de-inferencia.md): réplicas, reparto por tensor, por etapas o de expertos, y cuándo separar la lectura de la escritura.
 - [Ruteo por caché de prefijo](ruteo-por-cache-de-prefijo.md): mandar cada pedido a la réplica que ya leyó su comienzo, sin saturarla ni filtrar datos.
+- [Reparto de GPU](reparto-de-gpu.md): cuotas, préstamo y devolución de placas entre equipos, y cuándo partir una.
 - Los valores por defecto y las versiones están en la ficha [APIs de batch y motores de inferencia](../apis-de-batch-y-motores-de-inferencia.md).
 
 Para estudiar la vertical con números, el capítulo de inferencia de [*How to Scale Your

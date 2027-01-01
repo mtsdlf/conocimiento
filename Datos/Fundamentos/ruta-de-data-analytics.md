@@ -36,8 +36,10 @@ este orden es lectura de la base.
 2. Análisis. [Limpieza de datos](../Analisis/limpieza-de-datos.md), [SQL para
    análisis](../Analisis/sql-para-analisis.md), [análisis
    exploratorio](../Analisis/analisis-exploratorio.md) y [segmentación](../Analisis/segmentacion-de-clientes.md).
+   Para guardar las consultas desde la primera, [Git para empezar](../../Desarrollo/Construccion/Git/git-para-empezar.md).
 3. Estadística. [Estadística descriptiva](../Estadistica/estadistica-descriptiva.md),
    [muestreo e inferencia](../Estadistica/muestreo-e-inferencia.md),
+   [tendencia y estacionalidad](../Estadistica/tendencia-y-estacionalidad.md),
    [correlación y causalidad](../Estadistica/correlacion-y-causalidad.md), [sesgos](../Estadistica/sesgos.md) y
    [significancia](../Estadistica/significancia.md).
 4. Analítica de producto. [Definición de métrica](../Analitica-de-producto/definicion-de-metrica.md),
@@ -45,7 +47,8 @@ este orden es lectura de la base.
    cohortes desde cero](recorrido-analisis-de-cohortes.md).
 5. Visualización y BI. [Elegir un gráfico](../Visualizacion-y-BI/elegir-un-grafico.md),
    [tablero](../Visualizacion-y-BI/tablero.md), [capa semántica](../Visualizacion-y-BI/capa-semantica.md)
-   y [contar con datos](../Visualizacion-y-BI/contar-con-datos.md).
+   y [contar con datos](../Visualizacion-y-BI/contar-con-datos.md). Si la herramienta es Power BI, [DAX](../Visualizacion-y-BI/dax.md).
+   Python va al final, con [pandas](../Analisis/pandas.md).
 6. La ingeniería, de panorama. Las entradas de [Modelado y
    almacenamiento](../Modelado-y-almacenamiento/modelado-y-almacenamiento.md), [Ingesta y
    transformación](../Ingesta-y-transformacion/ingesta-y-transformacion.md) y [Gobierno y

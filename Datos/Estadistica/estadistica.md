@@ -25,18 +25,19 @@ No es una etapa del recorrido del dato. El dato se guarda, se transforma, se ana
 
 El enfoque es el de quien analiza un comercio o un producto digital, no el de la estadística matemática: importa qué pregunta contesta cada herramienta y cómo falla, más que la demostración.
 
-## Cuatro preguntas antes de creerle a un número
+## Cinco preguntas antes de creerle a un número
 
-Casi todo error de lectura cae en una de cuatro preguntas. Cada una tiene su nota:
+Casi todo error de lectura cae en una de cinco preguntas. Cada una tiene su nota:
 
 | Pregunta | Qué la contesta | Dónde |
 |---|---|---|
 | ¿Este número representa a los datos? | El centro, la dispersión y la forma de la distribución | [Estadística descriptiva](estadistica-descriptiva.md) |
 | ¿Vale más allá de los casos que miré? | El intervalo, el p-valor, el tamaño de muestra | [Muestreo e inferencia](muestreo-e-inferencia.md) |
+| ¿Subió, o es la época del año? | La tendencia, la estacionalidad, la comparación con el mismo mes del año anterior | [Tendencia y estacionalidad](tendencia-y-estacionalidad.md) |
 | ¿Esto causó aquello? | El contrafactual, el grupo de control, los confusores | [Correlación y causalidad](correlacion-y-causalidad.md) |
 | ¿Los datos que tengo dicen lo que parece? | Simpson, supervivencia, selección, regresión a la media | [Sesgos](sesgos.md) |
 
-La quinta nota, [significancia](significancia.md), junta la inferencia con un diseño: cuándo una diferencia entre dos variantes de un experimento es real, y por qué mirar el resultado antes de tiempo o con poco tráfico lo arruina.
+Otra nota, [significancia](significancia.md), junta la inferencia con un diseño: cuándo una diferencia entre dos variantes de un experimento es real, y por qué mirar el resultado antes de tiempo o con poco tráfico lo arruina.
 
 El orden de las notas es el de los libros de texto. OpenIntro Statistics, el libro abierto que sirve de referencia, va de resumir datos a los fundamentos de la inferencia y de ahí a la inferencia sobre proporciones y medias. Los sesgos no son un capítulo aparte en el campo. Según la lectura de Pearl que recoge la Stanford Encyclopedia, son casos de inferencia causal: si hay que partir o no una población «depende del modelo causal». Por eso [sesgos](sesgos.md) se lee junto con [correlación y causalidad](correlacion-y-causalidad.md).
 
@@ -56,6 +57,7 @@ Diseñar y decidir un experimento A/B (qué probar, métricas de guarda, cuándo
 
 - [Estadística descriptiva](estadistica-descriptiva.md) — media, mediana, dispersión y forma de la distribución; el ticket promedio contra la mediana. Se lee primero.
 - [Muestreo e inferencia](muestreo-e-inferencia.md) — de una muestra a una población: qué es y qué no es un p-valor según la ASA, intervalos de confianza, tamaño de muestra y potencia.
+- [Tendencia y estacionalidad](tendencia-y-estacionalidad.md) — leer un número que se repite en el tiempo: qué es crecimiento, qué es la época del año y contra qué mes comparar.
 - [Correlación y causalidad](correlacion-y-causalidad.md) — por qué una relación no prueba una causa, el contrafactual, diferencias en diferencias y el caso de las ventas que suben después de una promoción.
 - [Sesgos](sesgos.md) — la paradoja de Simpson con el caso Berkeley, el sesgo de supervivencia, el de selección y la regresión a la media.
 - [Significancia](significancia.md) — leer un experimento: frecuentista y bayesiana, mirar antes de tiempo, comparaciones múltiples y tráfico bajo.

@@ -107,6 +107,11 @@ no aguanta (lectura de la base).
 - Si tenés que predecir algo de cada cliente o de cada caso (quién se va a ir, qué pago es fraude): [Machine learning](../Machine-learning/machine-learning.md), que empieza por probar si una regla alcanza.
 - Si te llegó una planilla sucia: [limpieza de datos](Analisis/limpieza-de-datos.md), y para ordenarla dentro de Excel o Sheets, [datos ordenados](../Planillas-de-calculo/Datos-en-la-planilla/datos-ordenados.md) de Planillas.
 - Si tenés que escribir una consulta SQL: [SQL para análisis](Analisis/sql-para-analisis.md) para el grano y las trampas que cambian un número sin error, y [SQL](../Bases-de-datos/SQL/sql.md) de Bases de datos para el lenguaje, con su [ruta de ejercicios](../Bases-de-datos/Fundamentos/ruta-de-sql.md).
+- Si tenés que guardar una consulta o un script con sus versiones, o compartirlo: [Git para empezar](../Desarrollo/Construccion/Git/git-para-empezar.md).
+- Si tenés que limpiar o cruzar tablas con Python: [pandas](Analisis/pandas.md).
+- Si un número subió o bajó contra otro mes: [tendencia y estacionalidad](Estadistica/tendencia-y-estacionalidad.md), antes de buscarle una causa.
+- Si tenés que escribir una medida en Power BI, o el total no es la suma de las filas: [DAX](Visualizacion-y-BI/dax.md).
+- Si cada persona tiene que ver solo su parte de un tablero: [permisos por fila en Power BI](Visualizacion-y-BI/permisos-por-fila-en-power-bi.md).
 - Si tenés que contar un hallazgo a alguien que no es de datos: [contar con datos](Visualizacion-y-BI/contar-con-datos.md) y [elegir un gráfico](Visualizacion-y-BI/elegir-un-grafico.md).
 - Si tenés que elegir entre la base de la aplicación, un data warehouse o un data lake: [OLTP y OLAP](Modelado-y-almacenamiento/oltp-y-olap.md) y [almacenes analíticos](Modelado-y-almacenamiento/almacenes-analiticos.md); antes, [cuánta infraestructura necesita un negocio chico](#cuánta-infraestructura-necesita-un-negocio-chico).
 - Si tenés que decidir qué eventos registrar en una tienda o una app: [tabla de eventos](Modelado-y-almacenamiento/tabla-de-eventos.md).
